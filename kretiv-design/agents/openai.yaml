@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kretiv Design"
+  short_description: "Apply Kretiv visual identity across UI and media"
+  default_prompt: "Use $kretiv-design to design a Kretiv interface or branded asset for the requested audience and format."

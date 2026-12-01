@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kretiv"
+  short_description: "Kretiv documents, outreach and agency work"
+  default_prompt: "Use $kretiv to draft a scoped proposal for a Kretiv project."

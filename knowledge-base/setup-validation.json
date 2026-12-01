@@ -1,0 +1,73 @@
+{
+  "review_date": "2026-12-01",
+  "timezone": "Asia/Calcutta",
+  "setup": "local Codex project",
+  "prior_report": "version-history/2026-12-01-before-project-refresh.zip",
+  "native_skills": {
+    "kretiv": {
+      "native_path": "C:\\Users\\karti\\.codex\\skills\\kretiv",
+      "project_and_native_match": true,
+      "quick_validate": "passed for project and native",
+      "implicit_invocation": true,
+      "sha256": {
+        "agents/openai.yaml": "93a7ff406833c11a8d1878c825e0cf1d4b075788dbbb0b0ff385af10f48d93a2",
+        "references/agency-foundation.md": "eea5e1cd7e2817bf73d760d15cc4c4e19d06f975903b60a9b9e320b3020aa0e2",
+        "references/agency-playbook.md": "4e865846bd6c6f27577132619f2d3cfc7c123fe1d7904e3873f2759d912964c2",
+        "references/project-context.md": "11d70a7344f158ec02d47cbd56503647ae25abb18313593b595a7b4f05f5ce57",
+        "SKILL.md": "ad34b492694b6481ff4ef1a65db00cf2571bad21a3611a5c16913ced5722e3fd"
+      }
+    },
+    "kretiv-design": {
+      "native_path": "C:\\Users\\karti\\.codex\\skills\\kretiv-design",
+      "project_and_native_match": true,
+      "quick_validate": "passed for project and native",
+      "implicit_invocation": true,
+      "sha256": {
+        "agents/openai.yaml": "a9f0795dd2c160874dfe7ba516cf422d81f77b78199ba814ad60152131f2d267",
+        "assets/Black.svg": "2fd49d3d088f50f7d1f587955931a28080b4cb6792d5fa0d4cdcfc32d3e7062f",
+        "assets/Lemon.svg": "f35dd7dc55a251a6ce206ec1983ffae6c7250df502b99fcca8b5cb0b5c894263",
+        "references/visual-design-guideline.md": "b512e7f37498f051677cc8449946390b1b43e331204c92659041aef184cf3574",
+        "SKILL.md": "e0944e4b4188cfa9f70aaec6ed453744f9bbb0720e4c304f6723aa9e77221d71"
+      }
+    }
+  },
+  "file_links_checked": 169,
+  "missing_file_targets": 0,
+  "invalid_markdown_anchors": 0,
+  "foundation_snapshot_files_verified": 10,
+  "source_manifest_entries_verified": 28,
+  "client_pack_copies_matching_agency_database_masters": 8,
+  "source_review": {
+    "local_project_chats": 4,
+    "other_project_chat_message_histories_reviewed": 3,
+    "current_chatgpt_history_page_size": 50,
+    "full_chatgpt_scan_repeated": false
+  },
+  "preserved_original_foundation": true,
+  "native_design_package": "already matched; validated without modification",
+  "current_business_decisions": [
+    "Three offers retained",
+    "Recurring minimum starts at kickoff; one strategy week; live social work in week two",
+    "Early exit allowed with 14 days notice; pack uses written calendar-day wording",
+    "CC01/PB01 price units and advances remain unresolved"
+  ],
+  "bundle": "../knowledge-base.zip",
+  "bundle_scope": "entrypoint, project instructions, current knowledge references, preserved foundation, both maintained skill packages and visual guideline PDF",
+  "bundle_excludes": [
+    "version-history archives",
+    "client document binaries",
+    "private app binaries and source packages",
+    "credentials and payment/signature payloads",
+    "publication staging checkouts",
+    "build/test files"
+  ],
+  "chatgpt_project_sources_or_settings_changed": false,
+  "external_communications_or_publication_in_this_refresh": false,
+  "client_documents_or_app_changed_in_this_refresh": false,
+  "limitations": [
+    "Separate ChatGPT project saved sources/settings remain unverified.",
+    "Source review of app v3.2 establishes recorded release verification, not physical phone outcome or Play Protect clearance.",
+    "Client acceptance, exact payment/exit/renewal/rights terms and public case-study permissions remain open.",
+    "Repository requests may advance in their originating chats; this refresh does not publish or resolve their pending approvals."
+  ]
+}

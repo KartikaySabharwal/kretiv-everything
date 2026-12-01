@@ -1,0 +1,5 @@
+# Preserve source bytes and recorded asset fingerprints.
+* -text
+*.docx binary
+*.pdf binary
+*.zip binary

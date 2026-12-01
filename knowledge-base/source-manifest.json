@@ -1,0 +1,210 @@
+{
+  "review_date": "2026-12-01",
+  "timezone": "Asia/Calcutta",
+  "entries": [
+    {
+      "source": "D:\\Projects\\Kretiv\\Branding\\Print Media\\LetterHead.pdf",
+      "bytes": 8192492,
+      "sha256": "5d102deac6b02db03e3e605c1e026b4bc8329c1267d408b7e9cd72965ede03b1",
+      "review": "user-selected A4 artwork for every page of the agency guide and Kretiv Client Pack"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Foundation\\commercial-notes.md",
+      "project_snapshot": "knowledge-base\\foundation\\commercial-notes.md",
+      "bytes": 3247,
+      "sha256": "de208598198140ea7b6382fa7e87ed46ae93dddcf4c501adcc88bab49b928221",
+      "review": "foundation import; substantive summaries reviewed; inventory is a locator"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Foundation\\kretiv\\agents\\openai.yaml",
+      "project_snapshot": "knowledge-base\\foundation\\kretiv\\agents\\openai.yaml",
+      "bytes": 187,
+      "sha256": "93a7ff406833c11a8d1878c825e0cf1d4b075788dbbb0b0ff385af10f48d93a2",
+      "review": "foundation import; substantive summaries reviewed; inventory is a locator"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Foundation\\kretiv\\references\\agency-foundation.md",
+      "project_snapshot": "knowledge-base\\foundation\\kretiv\\references\\agency-foundation.md",
+      "bytes": 4930,
+      "sha256": "73535064c293e6062793384cb05fcf1b3f345c3c9174bf56234d7138440e7f9c",
+      "review": "foundation import; substantive summaries reviewed; inventory is a locator"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Foundation\\kretiv\\references\\agency-playbook.md",
+      "project_snapshot": "knowledge-base\\foundation\\kretiv\\references\\agency-playbook.md",
+      "bytes": 7205,
+      "sha256": "908c6a77cbfb64d7231b10de3411008e20ebd14b02945dfb047ad0e9571a66be",
+      "review": "foundation import; substantive summaries reviewed; inventory is a locator"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Foundation\\kretiv\\SKILL.md",
+      "project_snapshot": "knowledge-base\\foundation\\kretiv\\SKILL.md",
+      "bytes": 3133,
+      "sha256": "e9aa228aed937c96a217c7ea113fcba44553c46e87f031097f46c03b27b28b13",
+      "review": "foundation import; substantive summaries reviewed; inventory is a locator"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Foundation\\merelyn-tracker-crosswalk.md",
+      "project_snapshot": "knowledge-base\\foundation\\merelyn-tracker-crosswalk.md",
+      "bytes": 8621,
+      "sha256": "7d54d3ae9415be255459053523b1e0eca516d0f349122a39c5a49584ad75a47a",
+      "review": "foundation import; substantive summaries reviewed; inventory is a locator"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Foundation\\notebook-extraction.md",
+      "project_snapshot": "knowledge-base\\foundation\\notebook-extraction.md",
+      "bytes": 4346,
+      "sha256": "6975883b6273708998339439000474a5eae617891285c8d65edbcfeb94a5830a",
+      "review": "foundation import; substantive summaries reviewed; inventory is a locator"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Foundation\\source-inventory.tsv",
+      "project_snapshot": "knowledge-base\\foundation\\source-inventory.tsv",
+      "bytes": 105946,
+      "sha256": "bf9be6a5d6fe64205a6e2b1f32507eed52a2f3864fc81ed0cee62e2bb6a28f2b",
+      "review": "foundation import; substantive summaries reviewed; inventory is a locator"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Foundation\\source-register.md",
+      "project_snapshot": "knowledge-base\\foundation\\source-register.md",
+      "bytes": 14482,
+      "sha256": "185e6407e04f3125a4d0531ac6dbe00b4322ce6c479c2d2f99bfaeb1248851cb",
+      "review": "foundation import; substantive summaries reviewed; inventory is a locator"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Foundation\\START HERE.md",
+      "project_snapshot": "knowledge-base\\foundation\\START HERE.md",
+      "bytes": 2842,
+      "sha256": "2471ebd950921dc9c4b745024c54610445f62d26a8057c26c1a579e54b8acbdd",
+      "review": "foundation import; substantive summaries reviewed; inventory is a locator"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Documents\\ENDDRIAGO\\Fallen Star\\ENDDRIAGO - Fallen Star - QUO - KR-QUO26-7Q4M.pdf",
+      "sha256": "6a8f67e861160d660deb88ac5281fb07d559f8b73a1e57d2d138fcf91a7ceff9",
+      "bytes": 3468195,
+      "review": "read text for quote version and scope; private original retained"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Documents\\ENDDRIAGO\\Fallen Star\\ENDDRIAGO - Fallen Star - SOW - KR-SOW26-7Q4M.pdf",
+      "sha256": "d03ddaeecb24499aa17508c7bb5b4689fcb6445f814ac6032fc6e4d1605ab5b2",
+      "bytes": 639979,
+      "review": "read text for quote version and scope; private original retained"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Documents\\ENDDRIAGO\\Fallen Star\\Old\\ENDDRIAGO - Fallen Star - QUO - KR-QUO26-7Q4M.pdf",
+      "sha256": "42cdd8f62151efd4f285a56408f7aac030fa382b180d236ef5337ae19a06525b",
+      "bytes": 18421094,
+      "review": "read text for quote version and scope; private original retained"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Documents\\ENDDRIAGO\\Fallen Star\\Old\\ENDDRIAGO - Fallen Star - SOW - KR-SOW26-7Q4M.pdf",
+      "sha256": "66707072591a8d28c21b5ca3ebdd4acd0262b4e52244d2c986112a1941daddc5",
+      "bytes": 1847672,
+      "review": "read text for quote version and scope; private original retained"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\meetings\\2026-11-30 - Agency Outreach and Production Specialization - Original.md",
+      "sha256": "c52029a9f320b9ea7b440d98dad6423b3bef244ebfac63e20ac6d574b43a9f15",
+      "bytes": 15100,
+      "review": "meeting content reviewed; private original retained"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Documents\\Kretiv Client Pack\\Kretiv - Agency Guide.docx",
+      "sha256": "6ef30933a9dad280350b524fb0c15306a398664cba69d33c6b163a64d120531b",
+      "bytes": 312177,
+      "review": "current user-approved letterhead client-pack master; source decisions reviewed in P7; no fresh render pass",
+      "source_record": "P7",
+      "checked_date": "2026-12-01"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Documents\\Kretiv Client Pack\\Kretiv - Agency Guide.pdf",
+      "sha256": "297f9461c5e6169180ce03c30965066cdafc30dbfd66db840abce3255b146b6c",
+      "bytes": 648523,
+      "review": "current user-approved letterhead client-pack master; source decisions reviewed in P7; no fresh render pass",
+      "source_record": "P7",
+      "checked_date": "2026-12-01"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Documents\\Kretiv Client Pack\\Kretiv - Client NDA.docx",
+      "sha256": "7428902032d3af4dd2c6a655b3e6c9913bf02149f92e224a3b1e03fea61524c5",
+      "bytes": 311856,
+      "review": "current user-approved letterhead client-pack master; source decisions reviewed in P7; no fresh render pass",
+      "source_record": "P7",
+      "checked_date": "2026-12-01"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Documents\\Kretiv Client Pack\\Kretiv - Client Services Agreement.docx",
+      "sha256": "e8def5c7dc931e581d985ecaacc5665a46899e79655fdb590e3b911d20087f7e",
+      "bytes": 314170,
+      "review": "current user-approved letterhead client-pack master; source decisions reviewed in P7; no fresh render pass",
+      "source_record": "P7",
+      "checked_date": "2026-12-01"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Documents\\Kretiv Client Pack\\Kretiv - Freelance Agreement.docx",
+      "sha256": "9eaf271cb4b1c80e16c35fa116fd5958ae84816d2767359c2beb26c156eee9e1",
+      "bytes": 313581,
+      "review": "current user-approved letterhead client-pack master; source decisions reviewed in P7; no fresh render pass",
+      "source_record": "P7",
+      "checked_date": "2026-12-01"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Documents\\Kretiv Client Pack\\Kretiv - Freelancer NDA.docx",
+      "sha256": "f399a515232c40bd40dd42a9daedef34de32f14781297b78b8afa375e05a6b40",
+      "bytes": 311897,
+      "review": "current user-approved letterhead client-pack master; source decisions reviewed in P7; no fresh render pass",
+      "source_record": "P7",
+      "checked_date": "2026-12-01"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Documents\\Kretiv Client Pack\\Kretiv - Onboarding and Welcome Letter.docx",
+      "sha256": "215d4bdcb43b4f7cd0f3d6ed6ff6ffc25042a41feac9734ead52227cfc5f93f8",
+      "bytes": 309766,
+      "review": "current user-approved letterhead client-pack master; source decisions reviewed in P7; no fresh render pass",
+      "source_record": "P7",
+      "checked_date": "2026-12-01"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Documents\\Kretiv Client Pack\\Kretiv - Thank-you Letter.docx",
+      "sha256": "8fd675b1208ccfbe96c497274e2e8674d5f81c3449dfd87aec9e2f1122ba8316",
+      "bytes": 309480,
+      "review": "current user-approved letterhead client-pack master; source decisions reviewed in P7; no fresh render pass",
+      "source_record": "P7",
+      "checked_date": "2026-12-01"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\Kretiv - Visual Design Guideline.pdf",
+      "sha256": "4ad10edad4c9249aea26a628d42f69647684554ab81d5b96db7c464987bfb904",
+      "bytes": 445459,
+      "review": "completed design-task artifact inspected for provenance/package consistency; design findings sourced to P9",
+      "source_record": "P9",
+      "checked_date": "2026-12-01"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\kretiv-design\\references\\visual-design-guideline.md",
+      "sha256": "b512e7f37498f051677cc8449946390b1b43e331204c92659041aef184cf3574",
+      "bytes": 14643,
+      "review": "completed design-task artifact inspected for provenance/package consistency; design findings sourced to P9",
+      "source_record": "P9",
+      "checked_date": "2026-12-01"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\kretiv-design\\assets\\Black.svg",
+      "sha256": "2fd49d3d088f50f7d1f587955931a28080b4cb6792d5fa0d4cdcfc32d3e7062f",
+      "bytes": 138655,
+      "review": "completed design-task artifact inspected for provenance/package consistency; design findings sourced to P9",
+      "source_record": "P9",
+      "checked_date": "2026-12-01"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\kretiv-design\\assets\\Lemon.svg",
+      "sha256": "f35dd7dc55a251a6ce206ec1983ffae6c7250df502b99fcca8b5cb0b5c894263",
+      "bytes": 138653,
+      "review": "completed design-task artifact inspected for provenance/package consistency; design findings sourced to P9",
+      "source_record": "P9",
+      "checked_date": "2026-12-01"
+    }
+  ],
+  "baseline_review_date": "2026-11-30",
+  "changes_detected_on_refresh": []
+}

@@ -1,0 +1,17 @@
+# Local state and generated artifacts
+.env
+.env.*
+!.env.example
+*.dpapi
+*.jks
+*.keystore
+*.pem
+*.key
+__pycache__/
+*.pyc
+*.class
+node_modules/
+.venv/
+tmp/
+Thumbs.db
+.DS_Store

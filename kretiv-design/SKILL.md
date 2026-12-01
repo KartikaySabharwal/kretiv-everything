@@ -1,0 +1,24 @@
+---
+name: kretiv-design
+description: Design, implement, or review Kretiv-branded websites, Document Studio UI, social graphics, presentations, print, and client documents. Apply Kretiv’s approved wordmark, Poppins and Kalam typography, and yellow-and-ink visual identity to the requested medium.
+---
+
+# Kretiv Design
+
+Read the relevant sections of the [Visual Design Guideline](references/visual-design-guideline.md). In Kretiv Backend, consult the knowledge base for current decisions, source versions and asset provenance. Follow the latest explicit design direction and use existing components and approved templates for changes to an established surface.
+
+## Make the design recognisable
+
+- Use **Poppins** for the visual hierarchy, body and interface. Use **Kalam** for the sign-off, a short annotation or a small editorial accent. Use the original hand-drawn wordmark artwork.
+- For new branded work, start with **Brand Yellow** `#F0E100`, **Ink** `#111111`, **Paper** `#FFFEF5` and **White** `#FFFFFF`. Choose the balance by medium. Use `#F3E733` for low-contrast decorative marks on yellow. Preserve the colour built into each logo asset.
+- Put one visual idea in charge. A public hero or social cover can combine a heavy Poppins headline, oversized cropped marks and a monochrome cutout. Keep typography and actions legible. Give product controls and document content a quiet, consistent reading surface.
+- Design around the work. On marketing surfaces, show editing and post-production through the footage, before/after, pacing, motion or production detail the brief can support. In the app, prioritize the person’s next action and the state of their work.
+
+## Apply it to the medium
+
+- **Public website** — Use existing brand assets and one clear primary action. Compare narrow and wide compositions, foreground contrast over imagery and any reduced-motion version.
+- **Document Studio and other app UI** — Inspect the actual target screen or its available source. Reuse the shell, tokens and components where they fit. Map existing values to semantic roles before adding variants. Design the relevant empty, loading, error, disabled and success states. Test keyboard focus, narrow layouts and contrast across states.
+- **Social and campaign assets** — Start with the hook, then choose a distinct object or gesture that supports it. Keep the post readable in isolation, including when it belongs to a continuous grid or carousel. Recompose the artwork for each crop.
+- **Documents, decks and print** — Start with the approved file family, page artwork and export requirements. Preserve project terms and editable structure as applicable. Check page breaks, table readability, typography and the exported result. Use blank paper for internal working pages unless the requested export calls for letterhead.
+
+The [bundled logo assets](assets/) are supplied Kretiv wordmark exports. See the guideline for additional lockups, the product and document exceptions, and examples. A source design or document is visual evidence. Changes to a live site, client terms or a public release depend on the current request.
