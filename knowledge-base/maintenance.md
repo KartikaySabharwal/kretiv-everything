@@ -12,6 +12,10 @@ Maintain this record during future Kretiv work when a new material source or exp
 
 ## Update record
 
+### 1 December 2026 · Combined repository publication
+
+Following the explicit “push everything” request, prepared and pushed the complete project snapshot to the private KartikaySabharwal/kretiv-everything repository. Included all eight Client Pack files, both skills, knowledge/history, visual guide, bundles and existing repair scripts. Excluded nested repositories, temporary build output and private app/credential payloads. Verified all committed bytes and remote main against the initial commit. Added P11 and the repository locator, then refreshed the bundle and committed publication bookkeeping. This is separate from earlier document/design repository requests and does not execute client terms or deploy the application.
+
 ### 1 December 2026 · Private GitHub copy of the client pack
 
 Verified the user-authorized upload of the eight current print-letterhead documents to private `main` after the README bootstrap. Verified the remote commit and the source file hashes. The Agency Database keeps the prior edition. [Client pack commit](https://github.com/KartikaySabharwal/kretiv-docs/commit/9691fe1262e1193ac55c3c93b988bf9a863eb351).
