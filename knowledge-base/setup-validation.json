@@ -13,8 +13,8 @@
         "agents/openai.yaml": "93a7ff406833c11a8d1878c825e0cf1d4b075788dbbb0b0ff385af10f48d93a2",
         "references/agency-foundation.md": "eea5e1cd7e2817bf73d760d15cc4c4e19d06f975903b60a9b9e320b3020aa0e2",
         "references/agency-playbook.md": "4e865846bd6c6f27577132619f2d3cfc7c123fe1d7904e3873f2759d912964c2",
-        "references/project-context.md": "11d70a7344f158ec02d47cbd56503647ae25abb18313593b595a7b4f05f5ce57",
-        "SKILL.md": "ad34b492694b6481ff4ef1a65db00cf2571bad21a3611a5c16913ced5722e3fd"
+        "references/project-context.md": "60ed6872174f03d467457ef20d7827e5df0e3455df27f1cde5c208cc8ba06e0f",
+        "SKILL.md": "2f10b26ccad6a3575c0e7b10c1571abe21ee68bf45ddcbd49965875f3b8f635d"
       }
     },
     "kretiv-design": {
@@ -27,7 +27,7 @@
         "assets/Black.svg": "2fd49d3d088f50f7d1f587955931a28080b4cb6792d5fa0d4cdcfc32d3e7062f",
         "assets/Lemon.svg": "f35dd7dc55a251a6ce206ec1983ffae6c7250df502b99fcca8b5cb0b5c894263",
         "references/visual-design-guideline.md": "b512e7f37498f051677cc8449946390b1b43e331204c92659041aef184cf3574",
-        "SKILL.md": "e0944e4b4188cfa9f70aaec6ed453744f9bbb0720e4c304f6723aa9e77221d71"
+        "SKILL.md": "73f857c5eb2417b7351697325a61ce1e24aea85be073217a81a60be86139a54f"
       }
     }
   },
@@ -78,5 +78,424 @@
     "initial_remote_main_verified": true,
     "scope": "49 initial files including all eight Client Pack files; subsequent publication bookkeeping",
     "note": "Earlier validation and no-publication fields describe the preceding knowledge refresh."
+  },
+  "founder_skills_review": {
+    "date": "2026-12-01",
+    "source_record": "P13",
+    "project_kretiv_skill_validation": "passed",
+    "coverage": "User-supplied working titles, highlighted skills and supporting skills. Responsibilities and delivery capacity remain open."
+  },
+  "wl01_prospect_research": {
+    "date": "2026-12-01",
+    "source_record": "P12",
+    "workbook": "outputs/01a23032-7df9-70e0-996b-7f5ebcaf6e18/Kretiv White-Label Agency Prospects.xlsx",
+    "prospects_by_tab": {
+      "India": 9,
+      "Dubai": 6,
+      "UK": 5
+    },
+    "indian_business_phone_coverage": {
+      "official": 4,
+      "historical_publication": 2,
+      "directory": 1,
+      "unverified": 2
+    },
+    "workbook_checks": [
+      "All tabs visually reviewed",
+      "Saved panes, filters, phone text and all hyperlink targets verified"
+    ],
+    "coverage": "Public hiring and production evidence. Current backlog and vendor fit remain open."
+  },
+  "leads_crm_update_2026_12_01": {
+    "report": "knowledge-base/leads-crm-update-2026-12-01.md",
+    "local_pc_installed": true,
+    "data_and_credential_hashes_preserved": true,
+    "lead_browser_regression": "passed",
+    "pipeline_browser_checks": "passed",
+    "hosted_browser_widths": [
+      390,
+      1440
+    ],
+    "service_tests_passed": 25,
+    "signed_dashboard": 27,
+    "minimum_native_build": 23,
+    "publication": "authorized and published",
+    "physical_phone": "not verified",
+    "new_live_database_roundtrip": "not verified",
+    "outreach_sent": false,
+    "private_commit": "e3e98ad641734eab879124c5477a095cdf7b8e9e",
+    "downloads_build": "910b037f-a24b-4068-8677-06c3f107d94c",
+    "workspace_build": "ab14317a-4c1c-480a-ba5a-5ea3792799a4",
+    "live_signed_feed": "verified exact manifest and ZIP",
+    "production_android_downloader": "passed over IPv4",
+    "authenticated_live_web_ui": "not inspected; member session unavailable"
+  },
+  "lead_location_research_2026_12_01": {
+    "date": "2026-12-01",
+    "timezone": "Asia/Calcutta",
+    "authoritative_leads": 25,
+    "local_pc_snapshot_leads": 15,
+    "local_pc_snapshot_used_for_writes": false,
+    "companies": 22,
+    "distinct_city_market_values": 14,
+    "updated": 25,
+    "unchanged": 0,
+    "conflicts": 0,
+    "backend": "existing owner-authenticated Kretiv service, Supabase record revisions and encrypted Cloudflare R2 objects",
+    "commit": "ad590934705a173acf1d47a5f8f7cabe3a8c2dca",
+    "workspace_build": "6589f2c2-96be-4f9d-a3c5-a9082d05790b",
+    "workspace_version": "05617289-6b0d-43a3-8abb-d5125e443adf",
+    "downloads_build": "0d72a991-04eb-451d-8396-57533fe50d0c",
+    "downloads_version": "8bfa0be4-a8d9-413f-9d45-7b98ea7950d4",
+    "github_main": "pushed and Cloudflare builds succeeded",
+    "live_verification": {
+      "backend_re_read": 25,
+      "locations_match_plan": 25,
+      "dated_public_source_notes_present": 25,
+      "revisions_advanced_exactly_once": 25,
+      "all_checks_passed": true
+    },
+    "changed_fields": [
+      "location",
+      "verificationNotes (append)",
+      "updated"
+    ],
+    "safeguards": [
+      "existing owner JWT and origin check",
+      "identity and expected-version checks",
+      "encrypted prior-object reference backups",
+      "small bounded batches",
+      "existing document and lead state retained"
+    ],
+    "tests": {
+      "service_suite_passed": 27,
+      "synthetic_owner_ui": "passed",
+      "worker_dry_run": "passed"
+    },
+    "scope_limits": [
+      "Some locations are company offices or registered business cities; notes explicitly distinguish these from independently confirmed professional bases.",
+      "Actual phone receipt was not inspected; normal private sync pulls the server revisions when the app is opened or reconnected.",
+      "No contact, call, email, credential change, D1 unlock or data import into GitHub."
+    ],
+    "research_sha256": "75d7ff25503aed18816bbf7b3352549d140a33d57cff75de35c4f9a5d82d7c50"
+  },
+  "lead_country_industry_update_2026_12_01": {
+    "date": "2026-12-01",
+    "dashboard": 28,
+    "native_apk": "v3.2 / build 23, unchanged",
+    "commit": "42b0d51d6e68c9c606761cd6db8d2e3f3866f05e",
+    "workspace_build": "ab2064f2-88e0-4565-86fe-b4518b1b8046",
+    "workspace_version": "fcc3173a-1e22-4e1a-bc53-2f69b9ae229d",
+    "downloads_build": "2a978fed-6eec-409f-a6d4-997471056da8",
+    "downloads_version": "90f8b206-ca54-4e29-93f3-9a1e9e806cce",
+    "both_cloudflare_builds": "success",
+    "live_signed_feed": {
+      "version": 28,
+      "minNative": 23,
+      "sha256": "9572d92235c3d13b4039eae9489aa86de23ed55a3c21c6fc2b08902c4bbd6348",
+      "signature": "VxmhpWAYoaBdCvKJMGEgFFm7kZAyWhZdBp7zzdvcPZ7x8mH2OZCTD5ZKVoo/nTPj2uRbMq2YFCK3p7JWUz0S6YQlkCKPnuzoGKkUPv2TBSNuvTMKz8exExxakxcFPgkJyJiGRqqqtA2DYkgK8yuuOb4tft4x0ov8GRg0bD0180ZzJB1Nw9wy23JwxfC7/8a1YiKH6Tr+1pl8zgsETPNytyu7nO+zUhmPRcsVo6AJkR//RBHPpUPBRJmZ/bHTQZw5Xx4Ln9pHSurzCavX/mCUCBsOspXZdWIGpVUmg06poxiJpL5qrRCrhHo2kwRJDtaasMW3qhC8v0IWWi13smLckE7MVsNtlgKGYn/BSR6N8OCmz72iEdL1SllMz9XhTgri5BKCbblIkFi1eMwsEbit7WJ5IqNrczAuAaMwDTX990FNbH5C8RrXj5NuSvXay2dZGeVq4pvCdYYlgc2GoXhyKVc6duBGDBz4tPlh08os8scefm9tj12ILXSbfKe5VFRQ"
+    },
+    "industry_records_updated": 25,
+    "conflicts": 0,
+    "industry_categories": {
+      "Marketing & advertising": 11,
+      "Consumer electronics": 4,
+      "Sports & recreation": 2,
+      "Health & fitness technology": 2,
+      "Real estate": 1,
+      "Food & beverage": 1,
+      "Financial services": 2,
+      "Retail": 1,
+      "Venture capital": 1
+    },
+    "backend_reread": {
+      "records": 25,
+      "industry_matches": 25,
+      "exact_locations_unchanged": 25,
+      "prior_notes_preserved": 25,
+      "dated_industry_evidence": 25,
+      "revision_increased_once": 25,
+      "all_passed": true
+    },
+    "country_filters": [
+      "India",
+      "Dubai / UAE",
+      "United Kingdom",
+      "United States"
+    ],
+    "country_method": "Canonical country inferred from final segment of researched exact location; optional explicit country supported; unknown city-only values remain Not set.",
+    "tests": {
+      "service_checks": 28,
+      "country_filter_browser": "passed",
+      "existing_lead_pipeline_browser": "passed",
+      "owner_industry_browser": "passed",
+      "worker_dry_run": "passed",
+      "signed_bundle_security": "passed",
+      "actual_shipping_downloader_live_release_28": "passed",
+      "pc_data_and_saved_credentials_hashes_unchanged": true
+    },
+    "limits": [
+      "Actual physical phone receipt and UI were not inspected.",
+      "No usable local member session for a direct authenticated web asset comparison; successful main build, signed feed bytes and owner backend data were verified.",
+      "Industry categories are research classifications inferred from public company descriptions, not claims of statutory registration."
+    ],
+    "private_research_sha256": "e03c6c9bf10699edd188244ccdd35b05b53ceb38026ef6e9be07e6c589d008a4"
+  },
+  "wl01_prospect_expansion": {
+    "date": "2026-12-01",
+    "source_record": "P17",
+    "workbook": "outputs/01a23032-7df9-70e0-996b-7f5ebcaf6e18/Kretiv White-Label Agency Prospects.xlsx",
+    "original_working_copy": "knowledge-base/version-history/2026-12-01-before-wl01-expansion.zip",
+    "prospects_by_tab": {
+      "India": 11,
+      "Dubai": 7,
+      "UK": 6,
+      "USA": 6,
+      "Australia": 4,
+      "Europe": 4
+    },
+    "indian_business_phone_coverage": {
+      "official": 6,
+      "historical_publication": 2,
+      "directory": 1,
+      "unverified": 2
+    },
+    "workbook_checks": [
+      "Original data, styles and targets preserved",
+      "Native filters, panes, phone text and new hyperlink targets verified",
+      "Six worksheets visually reviewed"
+    ]
+  },
+  "lead_excel_import_2026_12_01": {
+    "date": "2026-12-01",
+    "dashboard": 29,
+    "commit": "bdecc827ab86e7f15a4c58fefec92a44c5845bc9",
+    "builds": [
+      {
+        "name": "Workers Builds: kretiv-sync",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/16f83c6e-31ed-4b11-8f49-7b7838d55bcd",
+        "summary": "\nBuild ID: [16f83c6e-31ed-4b11-8f49-7b7838d55bcd](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/16f83c6e-31ed-4b11-8f49-7b7838d55bcd)\nScript: [kretiv-sync](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production)\nVersion ID: 65b7b69a-b1b7-4e1a-a044-bc2a6d5f82d1\n"
+      },
+      {
+        "name": "Workers Builds: kretiv-private-downloads",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/e8bc6063-b3bc-45b6-8232-290988f84fa3",
+        "summary": "\nBuild ID: [e8bc6063-b3bc-45b6-8232-290988f84fa3](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/e8bc6063-b3bc-45b6-8232-290988f84fa3)\nScript: [kretiv-private-downloads](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production)\nVersion ID: 61440ebf-87f8-4b95-873b-733423dea54e\n"
+      }
+    ],
+    "live_signed_manifest": {
+      "version": 29,
+      "minNative": 23,
+      "sha256": "6c490a35e90f00ecbbfa2b57ae6fe73400a02fd5327982385423f42c0485fc01",
+      "signature": "bJi4Su3UbWi07i2Y2qgKHrVka4MkELvxAnit1mKxcjcVljel/7ERX6HAeLLG8Je7HrC3iDONDNaVFuLAU7MV1NoZT2HmJYTKWQ60wSJevQCLBOGm16l8rBv/CSPVAQXyX7uzafQ9Io1DxGylHP9xOm0gWEscXsK0Vf145yXCOJNoCYbRKlAEyLgc1i15x+YDT0bn4uV7dD4oLRyGx/TstqEQYAgymaaPI3sHN/70dS2WqamufXip4+tzLyPWWLPw1JG1UALnFFobm2xMyoj4sFCTN5qOh4H3yRbNR0JIe8Fj1bh548hwjfkqv3Ab2s8mzLaWwhg6QTnvyhaNpHPmQ623jdbQ9dZnuPYORcqqvUrvHuEQtURJQ5bEygNadXpdzHmuvT1fSNPrz1b+4CS0ceZS7vyiB1dPV5ITxTP8BsEXpFvNESFivm5/Ym4wjvsSx3X/oVdiAJ47PSaE/UEAU9bACbrUtW9gTCPHXJdkElZZeJrB4H+9fY5AY3d8BKMi"
+    },
+    "tests": {
+      "service_and_import_checks": 32,
+      "actual_xlsx_and_xls_upload_browser": "passed",
+      "template_download_and_column_roundtrip": "passed",
+      "selection_validation_duplicates_and_atomic_rollback": "passed",
+      "country_and_pipeline_regressions": "passed",
+      "responsive_widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "signed_bundle_security": "passed",
+      "actual_shipping_android_downloader_live_29": "passed",
+      "pc_data_and_credentials_unchanged": true
+    },
+    "production_lead_data_imported": false,
+    "native_apk": "v3.2/build 23 unchanged",
+    "limits": [
+      "No physical Android import was inspected.",
+      "Only synthetic leads/workbooks were used for testing.",
+      "The current 25 production leads were not imported or changed.",
+      "A direct authenticated main web asset comparison was unavailable without a usable local member session."
+    ],
+    "desktop_package": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\Kretiv_Desktop_Update_29.zip",
+    "excel_parser": {
+      "name": "SheetJS CE",
+      "version": "0.20.3",
+      "license": "Apache-2.0",
+      "source": "https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js",
+      "sha256": "cc015130aa8521e7f088f88898eba949ccdcbfb38df0bd129b44b7273c3a6f41"
+    }
+  },
+  "lead_excel_import_repair_2026_12_01": {
+    "date": "2026-12-01",
+    "dashboard": 30,
+    "commit": "18d5f44506683a12179b0d51487314c300886bd7",
+    "builds": [
+      {
+        "name": "Workers Builds: kretiv-sync",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/b29482b9-ae01-4391-b8d7-b657fe8782b9",
+        "summary": "\nBuild ID: [b29482b9-ae01-4391-b8d7-b657fe8782b9](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/b29482b9-ae01-4391-b8d7-b657fe8782b9)\nScript: [kretiv-sync](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production)\nVersion ID: 66837bfe-0c92-429a-98bd-2244e07e05a3\n"
+      },
+      {
+        "name": "Workers Builds: kretiv-private-downloads",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/e87e8fb1-0cd0-44ab-b7ee-e57e7097f489",
+        "summary": "\nBuild ID: [e87e8fb1-0cd0-44ab-b7ee-e57e7097f489](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/e87e8fb1-0cd0-44ab-b7ee-e57e7097f489)\nScript: [kretiv-private-downloads](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production)\nVersion ID: 4b0c7ba2-9f79-4075-87a3-9f58a019b16a\n"
+      }
+    ],
+    "signed_manifest": {
+      "version": 30,
+      "minNative": 23,
+      "sha256": "b57d2eda20f06b517e7fa28a935d5061e1231fb93847d18d49813c03fec1dbf7",
+      "signature": "OX1KBCz13SepLNoGaQjQfNH83KDblCfNCDe0ALKvt5uU4oTIiUl/i0yYfVH6S8bOHMZK8EhT+F0w8yefYQ/JKTDfMmqvB7zV2DS7+0GOEmncgqGBwbc35tQx39mTJnzoVOxfGuuPT3bi2OTdoqH9gUW+MX193yzTbpesk5jG9iZMgTAji3gJlikQAYYyzlKM3q3CubhLfNS3Ekyce9tVlSdSm/lt0pWuZySBGMvx/FIfTpNtuOcQMjOo8RiGyIVJUPNx76YwTN1p7lh/zjBrCXeICCb3L871HqihmBKGW/4hNhKqMGefPTACSaa2oEzZIrBE66Wtu1rd+Tr05eAYv6S35GXt0gbHBI68Co/6fZ58vo9Bc7K9/+/DZbtBbDbiIzyFLmuSKXxNFVttMS8OXkbsNXVwTVjpwhGEbue5Myy607u1dsK3A3Y8yykbWx23bR74FlTMlHD6IlDryoqMOExZ0skTw3nxaCzaaUIvoeNyfxlGN4RNSA2yUR3lBCq2"
+    },
+    "workbook_validation": {
+      "sheets": [
+        {
+          "worksheet": "India",
+          "rows": 11,
+          "ready": 11,
+          "invalid": 0,
+          "links": 76,
+          "linksPreserved": 76
+        },
+        {
+          "worksheet": "Dubai",
+          "rows": 7,
+          "ready": 7,
+          "invalid": 0,
+          "links": 35,
+          "linksPreserved": 35
+        },
+        {
+          "worksheet": "UK",
+          "rows": 6,
+          "ready": 6,
+          "invalid": 0,
+          "links": 36,
+          "linksPreserved": 36
+        },
+        {
+          "worksheet": "USA",
+          "rows": 6,
+          "ready": 6,
+          "invalid": 0,
+          "links": 38,
+          "linksPreserved": 38
+        },
+        {
+          "worksheet": "Australia",
+          "rows": 4,
+          "ready": 4,
+          "invalid": 0,
+          "links": 23,
+          "linksPreserved": 23
+        },
+        {
+          "worksheet": "Europe",
+          "rows": 4,
+          "ready": 4,
+          "invalid": 0,
+          "links": 27,
+          "linksPreserved": 27
+        }
+      ],
+      "recordsSaved": 0,
+      "sourceWorkbookSha256": "fb34a0edccf00596f8684dbc384dd561604379edf058d37ef96f68cef8a3c1e4",
+      "totalRows": 38,
+      "originalWorkbookUnchanged": true,
+      "productionRecordsSaved": 0
+    },
+    "tests": {
+      "repository_checks": 33,
+      "browser_import_regression": "passed",
+      "shipping_downloader_live_30": "passed",
+      "signature_and_tamper_checks": "passed",
+      "pc_workspace_and_saved_credentials_unchanged": true
+    },
+    "limits": [
+      "Actual phone import has not been inspected.",
+      "Validation used an empty isolated workspace; real duplicate checks depend on current live leads.",
+      "No production leads were imported."
+    ]
+  },
+  "lead_industry_coverage_2026_12_01": {
+    "date": "2026-12-01",
+    "dashboard": 31,
+    "commit": "852c7ea104db029d115649eacab7efc520fc735c",
+    "builds": [
+      {
+        "name": "Workers Builds: kretiv-sync",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/032d610b-d31e-4d70-b7a7-91b75b98e495",
+        "summary": "\nBuild ID: [032d610b-d31e-4d70-b7a7-91b75b98e495](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/032d610b-d31e-4d70-b7a7-91b75b98e495)\nScript: [kretiv-sync](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production)\nVersion ID: 7d345e9d-b8fc-4e71-ac15-73eb191c7f86\n"
+      },
+      {
+        "name": "Workers Builds: kretiv-private-downloads",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/b6b8ee29-f67d-4ab7-8829-7e6e2491b5a6",
+        "summary": "\nBuild ID: [b6b8ee29-f67d-4ab7-8829-7e6e2491b5a6](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/b6b8ee29-f67d-4ab7-8829-7e6e2491b5a6)\nScript: [kretiv-private-downloads](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production)\nVersion ID: e14ecd96-ae67-4db3-bd39-4a50596dbab7\n"
+      }
+    ],
+    "signed_manifest": {
+      "version": 31,
+      "minNative": 23,
+      "sha256": "ead21ead32f386085d134e4c98cbe1688620e7b692cb1c37e2f770be38e5ffd2",
+      "signature": "m7y/MG5LagjNV4eId0EIymjeByHuScFD99FCbtIXcBEjgPcrvukT+CddsxEZCLS8i1OS+9qkTR7cQ+L6ff99HLcl6fG5+S6bRbrQqUuDHfR5OqK6b0wT5LKBWqT1AlQQKFMskJ2lJAUsas2shR9dspaCHrGA2f5lcI3MQRMmP3tCS+aYK17pWCc9nZoigIPJ7nOXNuwp6sgopd114nI1JfqSnreH2eDTB0Hmdv1zLNDIW45lxfnbj2K35aKIvs2iWG6l/YB/OWWK7utZQ9hZghqtEvwUqzN0+OEwBn9pUh3ATjRDj+JixRsLF3BsiROmR5QqZtHCH9xoIXKqZx+B0luBBLGMlT9cY5+yCH8+MXHmkBQ9gjuUcTeQ4MyfxnnkaeVxc8t1rqzMxreusd629vDz/E/BR7kvMZmgvNS8HnRokJL5Gbld3OlsqyXhbSNDHAzXXtzym8jKRu5O+kxlQd39GchXKfBLw1lqeIn8O3uOI+tuxabWwhJVrdCv4DZN"
+    },
+    "database_verification": {
+      "records": 62,
+      "updated": 37,
+      "previouslyClassifiedUnchanged": 25,
+      "allChecksPassed": true,
+      "categories": {
+        "Marketing & advertising": 36,
+        "Consumer electronics": 4,
+        "Retail": 1,
+        "Media production": 10,
+        "Health & fitness technology": 2,
+        "Venture capital": 1,
+        "Food & beverage": 1,
+        "Financial services": 2,
+        "Design & branding": 1,
+        "Sports & recreation": 2,
+        "Real estate": 1,
+        "Events & experiential": 1
+      }
+    },
+    "tests": {
+      "repository_checks": 35,
+      "industry_filter_browser": "passed",
+      "partial_industry_only_admin_browser": "passed",
+      "shipping_downloader_live_31": "passed",
+      "worker_dry_run": "passed",
+      "signed_bundle_security": "passed",
+      "pc_data_and_credentials_unchanged": true
+    },
+    "private_research_sha256": "9ed5c4ac499fa633536ce59ff14ccd87e738422ddc6e90d6033cb0b52b4649bb",
+    "limitations": [
+      "Physical phone behavior was not inspected.",
+      "CRM industry categories are inferences from official business descriptions, not certified industry codes.",
+      "Actual read-back compared industry, location, prior notes and revision; unrelated-field preservation is enforced by the narrow backend patch and synthetic service tests."
+    ]
+  },
+  "repository_sync_2026_12_01": {
+    "source_coverage": "Relevant recent messages from seven other active Codex project chats",
+    "existing_local_links_verified_in_reviewed_files": 163,
+    "client_pack_files_matching_database": 8,
+    "verified_specialist_remote_main": {
+      "kretiv-docs": "fb94442066a31376d959ae371f63b1a8268f5d87",
+      "kretiv-design-skills": "2d4b54a6d7d8a83e0f9e5f228736cc2161c6bdde"
+    },
+    "combined_visibility": "private; authenticated Git read succeeded and anonymous Git read denied",
+    "automation": "active in the repository chat at 20:00 Asia/Calcutta",
+    "limits": [
+      "Separate ChatGPT project saved sources and archive remained unverified",
+      "First scheduled run has not yet been observed"
+    ]
   }
 }

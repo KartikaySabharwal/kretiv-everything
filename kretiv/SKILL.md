@@ -7,7 +7,7 @@ description: Use for work on behalf of Kretiv, including agency documents, quote
 
 Read [agency foundation](references/agency-foundation.md) to ground the task in Kretiv's current positioning, service scope and brand. Read [agency playbook](references/agency-playbook.md) for the workflow relevant to the requested deliverable.
 
-Read [confirmed project context](references/project-context.md) for newer Kretiv decisions, acquisition direction, internal-note format and version conflicts. In the Kretiv Backend project, consult **Kretiv Agency Knowledge Base.md** and its source register for current evidence and assets. Explicit newer Kretiv decisions there take precedence over an older foundation snapshot; keep proposals and historical terms scoped to their sources.
+Read [confirmed project context](references/project-context.md) for newer Kretiv decisions, acquisition direction, founder titles, internal-note format and version conflicts. In the Kretiv Backend project, consult **Kretiv Agency Knowledge Base.md** and its source register for current evidence and assets. Explicit newer Kretiv decisions there take precedence over an older foundation snapshot. Keep proposals and historical terms scoped to their sources.
 
 Use this package's references and the current project knowledge base as the maintained guidance. `D:/Projects/Kretiv/Agency Database/Foundation/START HERE.md` and the project's `knowledge-base/foundation/` are historical foundation sources; use them for original notebook pricing, legacy methods and provenance. They do not override newer confirmed project decisions. Read `knowledge-base/commercial-notes.md` in Kretiv Backend for current commercial distinctions.
 
@@ -25,6 +25,6 @@ For branded visual work, use the project's `kretiv-design` skill and Visual Desi
 - **Documents and proposals.** Inspect the current Kretiv template or accepted source first. Match the document type and brand assets. Cover deliverables, dependencies, review, payment and handoff at the level needed. Use the relevant format tools for editable files and verify exports.
 - **Outreach and sales.** Match a verified prospect signal to one Kretiv offer. Write a specific opening, concrete outcome and one easy next step. Provide the message and any requested follow-ups or CRM notes. Drafting and sending are distinct user actions.
 - **Copywriting and creative direction.** Write for the audience, channel and next action. Use concrete observations and deliverables. Preserve the approved voice and artwork. Make claims and sample usage traceable.
-- **Production and agency operations.** Use the existing project record and workflow. Define ownership, stage, next action, acceptance criteria and source evidence. Add new fields or procedures only if the work requires them.
+- **Production and agency operations.** Use the existing project record and workflow. Verify the current assignee and capacity before promising a deadline or assigning work based on a founder title. Define the next action, acceptance criteria and source evidence.
 
 Before delivery, check names and IDs, dates, scope and payment math where relevant, proof attribution, and whether the copy or file is ready for its stated audience.

@@ -1,1 +1,17 @@
 # kretiv-docs
+
+The current Kretiv Client Pack contains the Agency Guide and editable templates for client and freelancer engagements. The print edition uses Kretiv’s full-page letterhead.
+
+| Document | File |
+|---|---|
+| Agency Guide | [PDF](Kretiv%20-%20Agency%20Guide.pdf) and [Word master](Kretiv%20-%20Agency%20Guide.docx) |
+| Client Services Agreement | [Editable Word template](Kretiv%20-%20Client%20Services%20Agreement.docx) |
+| Client NDA | [Editable Word template](Kretiv%20-%20Client%20NDA.docx) |
+| Freelance Agreement | [Editable Word template](Kretiv%20-%20Freelance%20Agreement.docx) |
+| Freelancer NDA | [Editable Word template](Kretiv%20-%20Freelancer%20NDA.docx) |
+| Onboarding and Welcome Letter | [Editable Word template](Kretiv%20-%20Onboarding%20and%20Welcome%20Letter.docx) |
+| Thank-you Letter | [Editable Word template](Kretiv%20-%20Thank-you%20Letter.docx) |
+
+Use the PDF when sharing the agency overview. Before issuing a template, complete the relevant parties, scope, payment, renewal, exit and usage-rights terms for that engagement. The editable agreements and NDAs are drafts. Keep signed agreements and client-specific records in their approved private locations.
+
+The source masters live in `D:/Projects/Kretiv/Agency Database/Documents/Kretiv Client Pack/`. Agency guidance and the source register live in [kretiv-everything](https://github.com/KartikaySabharwal/kretiv-everything). Brand guidance lives in [kretiv-design-skills](https://github.com/KartikaySabharwal/kretiv-design-skills).

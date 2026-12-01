@@ -108,7 +108,7 @@ Confirms the three baseline names/codes, editing differentiator, supporting soci
 
 **Sources:** Current “Create Kretiv client documents” and “Create Kretiv design guidelines” chat messages, plus read-only local Git status/log inspection on 1 December. This entry records a time-bounded status, not instructions to publish from the knowledge-base task.
 
-The client-document chat requested an initial push to `KartikaySabharwal/kretiv-docs`. Its latest reviewed message reports automatic approval review rejecting the full-pack push because the pasted commands stage only README.md; confirmation of all eight documents remains in that chat. The local `kretiv-docs/` copy contains eight pack files and a README, with local commit `9ec1c61` titled “first commit”. A local commit or copied document does not establish remote upload of all documents, client execution or public permission.
+The client-document chat's initial pasted commands staged only README.md. The user subsequently confirmed uploading all eight current Client Pack files to the private repository, and the upload was verified. [Client pack receipt](#p7-agency-guide-ongoing-social-policy-and-paperwork)
 
 The design chat requests a push to `KartikaySabharwal/kretiv-design-skills`. The local staging checkout at `tmp/kretiv-design-skills-publish/` has commit `3792a22` titled “Add Kretiv design skill and visual guideline”. That checkout is a publication copy; the maintained project skill remains `kretiv-design/`. Remote publication/access was not checked by this refresh. The originating task may advance independently; re-read it before relying on this status.
 
@@ -118,6 +118,26 @@ On 1 December 2026 the user explicitly requested pushing everything in this Kret
 
 The first commit is `26fc575fba65526ecfd49bd6cb827cd3fdd8c4e2` (“first commit”). `git push -u origin main` succeeded, and `git ls-remote` confirmed the same remote branch SHA. All committed bytes matched the staging snapshot and the recursive credential scan returned no matches. This authorizes and records this combined repository upload only; it does not execute the draft client documents, publish the private application, or resolve separate repository tasks. Follow-up bookkeeping records this receipt in the repository. Local checkout: `tmp/kretiv-everything-publish/`. Original project/Agency Database files remain the maintained working sources unless the workflow is explicitly changed.
 
+## P12 WL01 agency prospects by country
+
+**Sources:** [Archived 20-row workbook](version-history/2026-12-01-before-wl01-expansion.zip) and its original public links. The 1 December 2026 request prioritized larger Indian agencies and Indian business phone numbers. The user then selected an offline Excel deliverable. [P17](#p17-wl01-prospect-workbook-expansion) records the subsequent expansion.
+
+**Verified research outcome.** The shortlist contains nine Indian agencies, six Dubai agencies and five UK agencies. It records external freelancer networks, editor recruiting, prior external production or current production scale where evidenced. Apollo.io and RocketReach supplemented company discovery. LinkedIn and agency sources supported identity and role checks. Four Indian phone numbers come from current official pages, two from older publications and one from a directory. Two Indian phone fields remain unverified.
+
+**Open questions.** A freelance roster establishes an external staffing route within its stated eligibility rules. Vacancies and output volume support a prospecting hypothesis. Live backlogs, agency-to-agency supplier eligibility, and contact deliverability were not established by this research. The workbook contains no outreach or CRM import history.
+
+## P13 Founder titles and skills
+
+**Source.** The user's 1 December 2026 founder-responsibilities request and follow-up in this Kretiv Backend chat. The first block under each name lists highlighted skills. The block after the gap lists supporting skills.
+
+| Founder | Title supplied by the user | Highlighted skills | Supporting skills |
+|---|---|---|---|
+| Sahil | Co-Founder & CTO | Web design, video editing, design, event production, AI prompting, leadership | Basic content research, strategy and scripting, basic automation, basic motion editing, marketing, basic SEO |
+| Vishal | Co-Founder & CMO | Advanced marketing, lead generation, funnel design | Intermediate automation, video editing |
+| Kartikay | Founder & CEO | Branding, graphic design, motion graphics, video editing | Learning sales, CRM, team management, AI prompting, content research, strategy and scripting, strategy building, client research and handling |
+
+**Scope.** These are user-supplied working titles and skills. The task division is requested advice. Formal appointments, signatory authority, team capacity and the relationship between Sahil and the name Tahil in P1 remain unverified.
+
 ## Coverage and access limits
 
 The initial review read all foundation references and inspected the 735-row inventory as an index, with file-family summaries inherited from F6. P1–P6 capture that baseline. P7–P9 add client documents, recurring timing/notice, print letterhead, the mobile repair and visual-design work. On 1 December, relevant user/assistant message items from those three project chats were read, along with maintained files, source manifests, artifact hashes and project/native skill differences. P10 records current separate publication requests. Older underlying MisCut/Merelyn binaries and private Drive docs were not all reread; use F6/F7 to locate them when exact source detail matters.
@@ -125,3 +145,116 @@ The initial review read all foundation references and inspected the 735-row inve
 The initial 30 November ChatGPT history scan reached the end (495 active chats, one archived) without a match for ChatGPT project `g-p-6b0d4f750450819188074462f1f7d82c`. The 1 December refresh lists four local Codex Kretiv Backend chats: “Build Kretiv agency knowledge base”, “Create Kretiv client documents”, “Create Kretiv design guidelines” and “Update KretivStudio quote template”. The last chat's user explicitly requested moving it here, and its current project ID confirms the move. The current first 50-chat ChatGPT page contains no assigned project match; the older full scan was not repeated. Chat listing summaries select sources; material facts use message items or originals. The long app chat was reviewed for relevant recent turns, not all historical tool outputs.
 
 No project-source upload or project-settings write tool was exposed. The 30 November UI inventory/read succeeded but project control failed with “coordinate input geometry is unavailable”; that result was not retried here. Saved sources/settings in the separate ChatGPT project remain unverified. Local project files plus AGENTS.md provide persistence here. This refresh updates knowledge and native skill guidance, not the app, client documents or their remote repositories. [Validation report](setup-validation.json) records the checks for this refresh.
+
+## P14 Lead research fields and pipeline views
+
+**Source:** User's Kretiv Backend chat request, 1 December 2026, including a blank
+agency/contact/evidence table and explicit industry/location filtering and
+Trello-like PC stage movement. **Classification:** confirmed app requirement;
+no lead rows, contact verification, outreach authorization or client terms.
+
+The [implementation report](leads-crm-update-2026-12-01.md) separates the installed
+local PC patch and tested dashboard 27 package from pending GitHub/Cloudflare
+publication and unverified physical phone behavior. Existing records, history,
+credentials and private-sync architecture are preserved. Pipeline group names
+and stage membership are implementation choices described in that report.
+
+**P14 publication follow-up:** The user then said “push it to the main web app and
+android application.” That authorizes this release's publication. The report's
+publication addendum records the private main commit, successful Cloudflare builds
+and exact live signed feed verification. It does not establish actual phone use,
+signed-in live UI inspection, client acceptance or a commercial term.
+
+## P15 Current lead location enrichment
+
+**Source:** User's 1 December 2026 request to research every current lead, update
+locations in the app and push to main, followed by “do it from the backend.”
+**Classification:** explicit internal data-update/publication authorization.
+
+The [outcome report](lead-location-research-2026-12-01.md) records the authoritative
+25-lead inventory, public evidence qualifications, narrow owner-authenticated
+write, main commit/builds and all-row persistence checks. Findings are sourced
+business/professional locations, not confirmed personal whereabouts or outreach
+consent. Private row-level research stays in the original app and private output
+artifacts. Physical phone receipt remains unverified.
+
+## P16 Lead country filters and industries
+
+**Source:** User's request to filter by broad country/market and keep precise
+locations in company details, followed by the request to fill missing industries.
+**Classification:** confirmed UI and internal research-maintenance direction;
+publication continues the preceding explicit main web/Android authorization.
+
+The [verified outcome](lead-country-industry-update-2026-12-01.md) records dashboard
+28 publication, all 25 saved industry classifications, country grouping and
+all-row backend checks. Public business descriptions support the categories;
+they are research inferences, not certified industry codes. Physical phone
+receipt remains unverified. Private prospect payloads stay in the private app.
+
+## P17 WL01 prospect workbook expansion
+
+**Source:** The user asked to extend the same offline workbook to roughly 35–40 prospects across the USA, UK, Dubai/UAE, India, Australia and Europe.
+
+**Verified outcome.** The [expanded workbook](<C:/Users/karti/OneDrive/Documents/ChatGPT/Kretiv Backend/outputs/01a23032-7df9-70e0-996b-7f5ebcaf6e18/Kretiv White-Label Agency Prospects.xlsx>) preserves the original 20 leads and adds 18. It has 11 India, 7 Dubai, 6 UK, 6 USA, 4 Australia and 4 continental Europe prospects. The Europe rows cover the Netherlands, France and Germany. Nine Indian rows have listed business numbers: six current official pages, two older publications and one directory. The workbook links original public evidence and states relevant location and vendor-eligibility restrictions. Keep it in its private project output.
+
+**Open questions.** Confirm live requirements and whether an agency can onboard an India-based studio before treating an advertised freelance role or roster as a supplier opportunity. Contact deliverability, outreach and CRM import are outside this record.
+
+## P17 Excel lead import
+
+**Source:** User's 1 December request to upload Excel files using the previously
+supplied detailed lead columns. **Classification:** confirmed application feature
+request; implementation and publication separately verified in the
+[outcome report](lead-excel-import-2026-12-01.md).
+
+Dashboard 29 adds local workbook parsing, worksheet/column preview, selected-row
+import, duplicate protection and a blank Excel template. The existing Leads
+publication authorization continues. Only synthetic test rows were imported;
+the current 25 production leads were not changed. Physical phone import remains
+unverified. This is not outreach authorization or an automatic lead import.
+
+## P18 Prospect workbook import failure and repair
+
+**Source:** User's screenshot and “don't know whats happening” report after P17,
+plus read-only verification of the existing original prospect workbook.
+**Classification:** reported failure, diagnosed defect and verified repair.
+
+The [repair report](lead-excel-import-repair-2026-12-01.md) qualifies P17's earlier
+synthetic compatibility checks. Dashboard 30 fixes ranked priorities, B5-origin
+hyperlinks and preview separators. All 38 original rows and 235 mapped links
+were verified locally with no production import. Main publication and live signed
+download were verified; actual physical phone import remains unverified.
+
+## P19 Missing lead industries and filter coverage
+
+**Source:** User's missing-industry filter report and instruction to decide the
+classifications independently. **Classification:** authorized internal repair
+and research maintenance, followed by separately verified persistence/publication.
+
+The [coverage report](lead-industry-coverage-2026-12-01.md) distinguishes the
+37 newly imported blank industries from P16's earlier 25 classified leads.
+Official descriptions support CRM category inferences. All 62 current leads now
+have industries across 12 categories; earlier classifications were retained.
+Dashboard 31 adds missing-value filtering and an optional import default. Live
+signed download is verified; physical phone behavior remains unverified.
+
+## P20 Founder roles page draft
+
+**Source.** “Assign Kretiv team responsibilities”, local Codex chat `01a231ac-6c67-7843-9ff0-73493e983704`, 1 December 2026. The user requested a text page styled after an existing internal note. The handoff marked it Proposed · For Team Review.
+
+**Draft.** Vishal would qualify opportunities and own marketing, Kartikay would lead discovery and client creative direction, and Sahil would check capacity and lead delivery. The draft calls for one lead editor per job according to the brief and workload, and a first-month weekly review. Team adoption, capacity, signatory authority and publication of the page remain open. [Confirmed working titles and skills](#p13-founder-titles-and-skills)
+
+## P21 Repository routing and daily sync
+
+**Source.** “Update Kretiv repositories”, local Codex chat `01a232d1-1c4b-76d0-94cf-d897506eacb1`, 1 December 2026. The user identified the Agency Database source and authorized updates across three designated repositories, with skill updates first. A daily 8 p.m. India-time automation is attached to the chat.
+
+| Repository | Scope |
+|---|---|
+| [kretiv-everything](https://github.com/KartikaySabharwal/kretiv-everything) | Maintained knowledge, in-scope project data, both skills, design material and approved document copies |
+| [kretiv-docs](https://github.com/KartikaySabharwal/kretiv-docs) | Current reusable documents, agreements, NDAs and Client Pack index |
+| [kretiv-design-skills](https://github.com/KartikaySabharwal/kretiv-design-skills) | Design skill, guidelines and brand assets |
+
+GitHub reported `kretiv-everything` public at the start of the review. The user explicitly authorized making it private. GitHub then confirmed private visibility, and an anonymous Git read was denied. Authenticated Git reads succeeded for all three destinations and anonymous reads were denied. Prior exposure duration remains unknown. Preserve the established private boundaries for signed client records, credentials and row-level prospect material.
+
+**Verified specialist repository updates.** The Client Pack index was pushed to `kretiv-docs` and all eight files match the Agency Database masters byte for byte. The Document Studio review guidance was pushed to `kretiv-design-skills`. The existing visual assets, editorial guideline and PDF content match the maintained source, with text line-ending differences in the checkout. [Docs commit](https://github.com/KartikaySabharwal/kretiv-docs/commit/fb94442066a31376d959ae371f63b1a8268f5d87) · [Design commit](https://github.com/KartikaySabharwal/kretiv-design-skills/commit/2d4b54a6d7d8a83e0f9e5f228736cc2161c6bdde)
+
+The relevant messages in all seven other active local project chats were reviewed. The long app chat was read for its recent material decisions and outcomes. The available ChatGPT project list had no separate Kretiv Backend project, and its first history page had no matching assignment. Archived project content and saved sources in the separate ChatGPT project were outside this review.

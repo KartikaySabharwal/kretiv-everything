@@ -2,12 +2,14 @@
 
 Kretiv Backend project snapshot, updated 1 December 2026. Internal working knowledge, reusable skills, brand guidance, client document drafts and supporting repair scripts.
 
+The maintained source is `D:/Projects/Kretiv/Agency Database/Kretiv Backend/`. Use [kretiv-docs](https://github.com/KartikaySabharwal/kretiv-docs) for the Client Pack index and [kretiv-design-skills](https://github.com/KartikaySabharwal/kretiv-design-skills) for the design package. [Repository routing and current source coverage](knowledge-base/project-source-register.md#p21-repository-routing-and-daily-sync)
+
 ## Start here
 
 - [Kretiv Agency Knowledge Base](Kretiv%20Agency%20Knowledge%20Base.md): offers, positioning, sales, pricing uncertainties, production, systems and source evidence.
 - [Project instructions](AGENTS.md): how future work should use the knowledge and skills.
 - [Current commercial notes](knowledge-base/commercial-notes.md): confirmed recurring schedule versus unresolved payment, renewal and exit economics.
-- [Source register](knowledge-base/project-source-register.md) and [asset/version index](knowledge-base/asset-version-index.md): original records, source scope and versions.
+- [Source register](knowledge-base/project-source-register.md) and [asset/version index](knowledge-base/asset-version-index.md) for original records, source scope and versions.
 
 ## Included material
 

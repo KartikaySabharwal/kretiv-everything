@@ -203,6 +203,207 @@
       "review": "completed design-task artifact inspected for provenance/package consistency; design findings sourced to P9",
       "source_record": "P9",
       "checked_date": "2026-12-01"
+    },
+    {
+      "source": "knowledge-base/version-history/2026-12-01-before-wl01-expansion.zip",
+      "bytes": 23611,
+      "sha256": "1dcbf623061fd6fea143482ad8575b4beccd1d79b3b140a8e990ff1d69fdc49b",
+      "review": "Offline WL01 country prospect workbook with source links, business channels and qualification notes.",
+      "source_record": "P12",
+      "checked_date": "2026-12-01",
+      "initial_delivery_fingerprint": {
+        "bytes": 18817,
+        "sha256": "9adc9635ddaad7f797273139d6e3f563f1613502af5e6c49fb2f347f4ecc8f33"
+      },
+      "archive_member": "Kretiv White-Label Agency Prospects.xlsx"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\knowledge-base\\leads-crm-update-2026-12-01.md",
+      "bytes": 4793,
+      "sha256": "c2a751b85fdf5610976d2548aa7d75f9747a7d4c36544403716ec8461ae019d0",
+      "review": "P14 local leads update artifact; not evidence of live publication"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\Kretiv_Leads_Update_27.zip",
+      "bytes": 423637,
+      "sha256": "bee376c3599774b7778dd349eba081e78dc9b437bbbd3dbcd926c4cb3ed3089f",
+      "review": "P14 local leads update artifact; not evidence of live publication"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\Kretiv_Desktop_Leads27.zip",
+      "bytes": 10121421,
+      "sha256": "05704be98b29c06ec9ab0af95b061d052d4ed604981677af8609cdfe5db20d3c",
+      "review": "P14 local leads update artifact; not evidence of live publication"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\work\\update-feed\\27.zip",
+      "bytes": 292589,
+      "sha256": "d5bef73e9047a1d7e7af5a0fb99a35b21b9cd41d4450007058c1306a32ad3372",
+      "review": "P14 local leads update artifact; not evidence of live publication"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\work\\studio-next\\ai.js",
+      "bytes": 261444,
+      "sha256": "6b74136d039ba85351757a7ee773d906178884f040e19b6a349e9d6f085d1b6a",
+      "review": "P14 local leads update artifact; not evidence of live publication"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\KRETIV_LEADS_27_DEPLOYMENT.json",
+      "bytes": 2368,
+      "sha256": "a31031cf4d8cd191662e5f5040cd20d3eff990f02f605940682b52732fd3054a",
+      "review": "P14 explicitly authorized publication receipt; local verifier output and Cloudflare/GitHub build observations"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\knowledge-base\\lead-location-research-2026-12-01.md",
+      "bytes": 4325,
+      "sha256": "17690f9997e5f2053f91ccfd2bc10924222b8586b2787f4d45d06ca8435d9181",
+      "review": "P15 source artifact; private row payloads are not bundled or committed"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\Kretiv_Lead_Locations_2026-12-01.json",
+      "bytes": 9571,
+      "sha256": "75d7ff25503aed18816bbf7b3352549d140a33d57cff75de35c4f9a5d82d7c50",
+      "review": "P15 source artifact; private row payloads are not bundled or committed"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\KRETIV_LEAD_LOCATION_RESEARCH_RECEIPT_2026-12-01.json",
+      "bytes": 2257,
+      "sha256": "1057b9ce3bd3e7d94ca410f126374641971137494f86bd17c79367e6ef7646d0",
+      "review": "P15 source artifact; private row payloads are not bundled or committed"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\knowledge-base\\lead-country-industry-update-2026-12-01.md",
+      "bytes": 4123,
+      "sha256": "631f8e252608b831a076eb472d737a5f0bb378f3d0d25c893ec9e19636df7cdc",
+      "review": "P16; private row-level research is a locator only and not bundled"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\Kretiv_Lead_Industry_Research_2026-12-01.json",
+      "bytes": 15092,
+      "sha256": "e03c6c9bf10699edd188244ccdd35b05b53ceb38026ef6e9be07e6c589d008a4",
+      "review": "P16; private row-level research is a locator only and not bundled"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\KRETIV_COUNTRY_INDUSTRY_UPDATE_RECEIPT_2026-12-01.json",
+      "bytes": 3056,
+      "sha256": "58a311fe5aef339c157ce26244e134e5494f186129eb892c3f19fe5138e89bcf",
+      "review": "P16; private row-level research is a locator only and not bundled"
+    },
+    {
+      "source": "outputs/01a23032-7df9-70e0-996b-7f5ebcaf6e18/Kretiv White-Label Agency Prospects.xlsx",
+      "bytes": 35189,
+      "sha256": "fb34a0edccf00596f8684dbc384dd561604379edf058d37ef96f68cef8a3c1e4",
+      "review": "Expanded offline WL01 prospect workbook with six market tabs. The original 20 records are preserved.",
+      "source_record": "P17",
+      "checked_date": "2026-12-01"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\knowledge-base\\lead-excel-import-2026-12-01.md",
+      "bytes": 4445,
+      "sha256": "bb18ed4f6fc6964ef4feb1bbf63a99af897e38c642c8f5471bd6d5bbdef81dec",
+      "review": "P17 implementation/outcome; application payload is not bundled"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\KRETIV_EXCEL_IMPORT_RECEIPT_2026-12-01.json",
+      "bytes": 3627,
+      "sha256": "feda75638beba325a44169a61bf8c2396352e563e54e826959b8b030e75ca297",
+      "review": "P17 implementation/outcome; application payload is not bundled"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\knowledge-base\\lead-excel-import-repair-2026-12-01.md",
+      "bytes": 3486,
+      "sha256": "c39bb12b54f70853917fd8f3e8b80e45d254f39099635145872943749b032bda",
+      "review": "P18 repair evidence; original private prospect workbook is not bundled"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\KRETIV_EXCEL_IMPORT_REPAIR_RECEIPT_2026-12-01.json",
+      "bytes": 4004,
+      "sha256": "9bb5f018708f345977d77c64c650a152f8c661507d33b4dd6f1dd024a2b77d34",
+      "review": "P18 repair evidence; original private prospect workbook is not bundled"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\knowledge-base\\lead-industry-coverage-2026-12-01.md",
+      "bytes": 3814,
+      "sha256": "de33a249f41f0ee5fcc25d61f4643c4286ec9f11c2d0d2db119dadf74ab77805",
+      "review": "P19; private research payload is a locator only and not bundled"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\KRETIV_INDUSTRY_COVERAGE_RECEIPT_2026-12-01.json",
+      "bytes": 3600,
+      "sha256": "26d16a4074233ad9e69577450f3726a2e78e2610b9babcc0c6212dba1e898792",
+      "review": "P19; private research payload is a locator only and not bundled"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\Kretiv_Imported_Lead_Industry_Research_2026-12-01.json",
+      "bytes": 14135,
+      "sha256": "9ed5c4ac499fa633536ce59ff14ccd87e738422ddc6e90d6033cb0b52b4649bb",
+      "review": "P19; private research payload is a locator only and not bundled"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Kretiv Backend\\Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 30552,
+      "sha256": "ad699de938593fce78c63168da637710531f457737d10460ed28a2e94ea08e85",
+      "review": "P21 maintained source version from the repository refresh"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Kretiv Backend\\knowledge-base\\asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 11698,
+      "sha256": "98d79228cd30ded7820be1cde24ad61458dbd878070af690e47d552233e652e6",
+      "review": "P21 maintained source version from the repository refresh"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Kretiv Backend\\knowledge-base\\maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 13345,
+      "sha256": "f390c65f43aa16015be83c5c7a21dadd4e625f8dc7ba0f5a4fe0acef2fea506d",
+      "review": "P21 maintained source version from the repository refresh"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Kretiv Backend\\knowledge-base\\project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 34877,
+      "sha256": "23581c72926c66edff5792b47859c8fc4b9595f077172fe4a87bacb5b099394f",
+      "review": "P21 maintained source version from the repository refresh"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Kretiv Backend\\kretiv\\SKILL.md",
+      "project_snapshot": "kretiv/SKILL.md",
+      "bytes": 4004,
+      "sha256": "2f10b26ccad6a3575c0e7b10c1571abe21ee68bf45ddcbd49965875f3b8f635d",
+      "review": "P21 maintained source version from the repository refresh"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Kretiv Backend\\kretiv\\references\\project-context.md",
+      "project_snapshot": "kretiv/references/project-context.md",
+      "bytes": 5044,
+      "sha256": "60ed6872174f03d467457ef20d7827e5df0e3455df27f1cde5c208cc8ba06e0f",
+      "review": "P21 maintained source version from the repository refresh"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\Kretiv Backend\\kretiv-design\\SKILL.md",
+      "project_snapshot": "kretiv-design/SKILL.md",
+      "bytes": 3435,
+      "sha256": "73f857c5eb2417b7351697325a61ce1e24aea85be073217a81a60be86139a54f",
+      "review": "P21 maintained source version from the repository refresh"
+    }
+  ],
+  "chat_sources": [
+    {
+      "source": "Kretiv Backend founder-responsibilities request and follow-up",
+      "source_record": "P13",
+      "checked_date": "2026-12-01"
+    },
+    {
+      "source": "Assign Kretiv team responsibilities · 01a231ac-6c67-7843-9ff0-73493e983704",
+      "source_record": "P20",
+      "checked_date": "2026-12-01"
+    },
+    {
+      "source": "Update Kretiv repositories · 01a232d1-1c4b-76d0-94cf-d897506eacb1",
+      "source_record": "P21",
+      "checked_date": "2026-12-01"
     }
   ],
   "baseline_review_date": "2026-11-30",
