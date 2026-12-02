@@ -5,7 +5,7 @@ description: Design, implement, or review Kretiv-branded websites, Document Stud
 
 # Kretiv Design
 
-Read the relevant sections of the [Visual Design Guideline](references/visual-design-guideline.md). In Kretiv Backend, consult the knowledge base for current decisions, source versions and asset provenance. Follow the latest explicit design direction and use existing components and approved templates for changes to an established surface.
+Read the relevant sections of the [Visual Design Guideline](references/visual-design-guideline.md). Use D:/Projects/Kretiv/Agency Database/ChatGPT/ for the maintained Kretiv knowledge base, current design decisions, source versions and asset provenance. Follow the latest explicit design direction and use existing components and approved templates for changes to an established surface.
 
 ## Make the design recognisable
 
@@ -16,7 +16,7 @@ Read the relevant sections of the [Visual Design Guideline](references/visual-de
 
 ## Apply it to the medium
 
-- **Public website** — Use existing brand assets and one clear primary action. Compare narrow and wide compositions, foreground contrast over imagery and any reduced-motion version.
+- **Public website** — Use existing brand assets and one clear primary action. Compare narrow and wide compositions, foreground contrast over imagery and any reduced-motion version. For edits to the horizontal Kretiv homepage, review the local website source and verify the reading view, keyboard navigation and focus on return from case-study pages.
 - **Document Studio and other app UI** — Inspect the target screen and identify its version and platform. Reuse the shell, tokens and components where they fit. Map existing values to semantic roles before adding variants. Design the relevant empty, loading, error, disabled and success states. For data-heavy flows, check filter combinations, missing values, preview selections and readable row-level feedback where they affect the task. Test keyboard focus, narrow layouts and contrast across states. Report which screens and platforms were visually checked. Record source review, build verification and signed update availability as their own evidence.
 - **Social and campaign assets** — Start with the hook, then choose a distinct object or gesture that supports it. Keep the post readable in isolation, including when it belongs to a continuous grid or carousel. Recompose the artwork for each crop.
 - **Documents, decks and print** — Start with the approved file family, page artwork and export requirements. Preserve project terms and editable structure as applicable. Check page breaks, table readability, typography and the exported result. Use blank paper for internal working pages unless the requested export calls for letterhead.

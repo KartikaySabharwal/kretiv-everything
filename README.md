@@ -1,8 +1,8 @@
 # kretiv-everything
 
-Kretiv Backend project snapshot, updated 1 December 2026. Internal working knowledge, reusable skills, brand guidance, client document drafts and supporting repair scripts.
+Kretiv Backend project snapshot, updated 2 December 2026. Internal working knowledge, reusable skills, brand guidance, client document drafts and supporting repair scripts.
 
-The maintained source is `D:/Projects/Kretiv/Agency Database/Kretiv Backend/`. Use [kretiv-docs](https://github.com/KartikaySabharwal/kretiv-docs) for the Client Pack index and [kretiv-design-skills](https://github.com/KartikaySabharwal/kretiv-design-skills) for the design package. [Repository routing and current source coverage](knowledge-base/project-source-register.md#p21-repository-routing-and-daily-sync)
+The maintained source is `D:/Projects/Kretiv/Agency Database/ChatGPT/`. Use [kretiv-docs](https://github.com/KartikaySabharwal/kretiv-docs) for the Client Pack index and [kretiv-design-skills](https://github.com/KartikaySabharwal/kretiv-design-skills) for the design package. [Repository routing and current source coverage](knowledge-base/project-source-register.md#p21-repository-routing-and-daily-sync)
 
 ## Start here
 
@@ -32,3 +32,5 @@ The skill folders can be installed as `kretiv` and `kretiv-design` in a compatib
 Original paths and private Drive links remain locators; referenced external originals are not automatically part of this repository. Repair scripts depend on the original private application checkout and local tools, so this snapshot alone is not a runnable Document Studio application. The recorded release verification does not establish physical phone behavior or Play Protect clearance.
 
 This snapshot includes the material maintained in the Kretiv Backend project. It excludes nested Git histories, duplicate publication checkouts, temporary Java build output, private app installers, authentication/signing keys, credentials and live client/workspace payloads. Existing knowledge archives are preserved as historical versions. See the source register for evidence limits and originating publication-task status.
+
+The horizontal [website source](https://github.com/KartikaySabharwal/kretiv-site) follows its own repository workflow. The combined snapshot includes the website and app implementation summaries, and the generic CRM import research prompt. See the [2 December sync record](knowledge-base/project-source-register.md#p33-repository-sync-after-the-workspace-move).

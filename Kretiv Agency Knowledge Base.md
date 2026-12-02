@@ -1,6 +1,6 @@
 # Kretiv Agency Knowledge Base
 
-Internal working knowledge · updated 1 December 2026 · Asia/Calcutta
+Internal working knowledge · updated 2 December 2026 · Asia/Calcutta
 
 Kretiv is a creative media production agency with editing and post-production craft at its centre. Use three working offers: **CC01 Creative Content Strategy & Production**, **PB01 Personal Branding**, and **WL01 White-label Production**. This project brings the supplied foundation together with accessible Kretiv chat, meeting and operational records. The source register separates confirmed direction from proposals and historical material. [Current mandate](knowledge-base/project-source-register.md#p0-current-project-mandate), [foundation](knowledge-base/foundation/kretiv/references/agency-foundation.md)
 
@@ -23,13 +23,17 @@ Kretiv is a creative media production agency with editing and post-production cr
 
 ## Current project decisions
 
+The active workspace has moved to `D:/Projects/Kretiv/Agency Database/ChatGPT`. The move included all workspace files, source repositories and private research outputs. [Relocation record](knowledge-base/workspace-relocation-2026-12-02.md)
+
+The default storage root for future Kretiv work and deliverables is `D:/Projects/Kretiv/Agency Database/ChatGPT`, confirmed by the user on 2 December 2026. [Storage decision](knowledge-base/project-source-register.md#p29-future-kretiv-storage-location)
+
 | Area | Current record | Source/status |
 |---|---|---|
 | Ongoing social/content schedule | Kickoff after onboarding and required payment; three-month minimum starts at kickoff; one active strategy week; approved social work begins in week two | User's final replies in the client-document chat supersede the initial two-week strategy request. [P7](knowledge-base/project-source-register.md#p7-agency-guide-ongoing-social-policy-and-paperwork) |
 | Early exit | User permits early exit with 14 days' notice; the pack drafts at least 14 calendar days' written notice | Exit economics, renewal and exact billing remain open. [Current commercial notes](knowledge-base/commercial-notes.md) |
 | Visual identity | Primary Poppins, secondary Kalam, supplied handwritten wordmark; new-work yellow `#F0E100`, Ink `#111111`, Paper `#FFFEF5` | Font brief and reviewed artwork; type sizes, spacing and control colours are guideline starting values. Preserve existing template exceptions. [P9](knowledge-base/project-source-register.md#p9-visual-design-guideline) |
 | Document styling | Full-page print LetterHead.pdf throughout the approved Guide/Client Pack; plain internal meeting pages | Both preferences are scoped to their file family. [P7](knowledge-base/project-source-register.md#p7-agency-guide-ongoing-social-policy-and-paperwork), [P2](knowledge-base/project-source-register.md#p2-update-kretivstudio-quote-template) |
-| Leads CRM | Country/industry filters, stage views and reviewed Excel import | Dashboard 31 adds unassigned-industry filtering and an optional import default. All 62 current leads classified across 12 categories; 37 blanks filled, earlier 25 retained. Live signed download verified; physical phone behavior unverified. [P19](knowledge-base/project-source-register.md#p19-missing-lead-industries-and-filter-coverage) |
+| Leads CRM | Fixed category/country/position/employee-band choices, contact availability filters, 25-company pages, lazy details and a matching 29-column import prompt; individual contacts and call workflows retained | Dashboard 35 adds all-lead Excel/CSV exports and Website/LinkedIn preview buttons. All 403 active leads were normalized and read back. Unsupported titles/headcounts remain Unknown or Other. Physical phone behavior unverified. [P31](knowledge-base/project-source-register.md#p31-controlled-lead-categories-and-performance-repair), [P32](knowledge-base/project-source-register.md#p32-lead-export-and-preview-links) |
 | Lead location research | The 25 leads present at dashboard 27 had sourced city/market values and dated verification notes. Exact locations remain in company details. | All 25 were re-read from the shared database. Company-office versus professional-base qualifications are in the notes. [P15](knowledge-base/project-source-register.md#p15-current-lead-location-enrichment) |
 | Android login repair | v3.2/build 23 with dashboard 26 was tested and its signed live download verified in the repair task | Actual phone outcome and prior Play Protect warning remain unresolved. [P8](knowledge-base/project-source-register.md#p8--mobile-saved-login-repair) |
 
@@ -74,6 +78,12 @@ The founder story and “Do or Do” remain private creative context until selec
 Qualify a lead against an offer and an observed need. WL01 signals include an explicit editing backlog, an editor/freelancer vacancy, recurring shoots or client growth. Record evidence, observation date, owner, offer fit, next action and follow-up date. Growth or a job post alone does not prove willingness to outsource remotely. Check location, time-zone, roster and employment restrictions. [Playbook](kretiv/references/agency-playbook.md), [prospect research](knowledge-base/project-source-register.md#p4-find-outsourcing-agencies-and-agency-prospects)
 
 The offline WL01 prospect workbook contains 38 agencies across India (11), Dubai (7), the UK (6), the USA (6), Australia (4) and continental Europe (4). It records public production signals, published business channels, relevant people and a Kretiv pitch angle for each row. Actual bottlenecks and willingness to contract with an India-based studio remain to be confirmed. The workbook remains in its private project output. [Expanded workbook scope and locator](knowledge-base/project-source-register.md#p17-wl01-prospect-workbook-expansion)
+
+The subsequent India-only WL01 research contains 331 agency prospects with LinkedIn links, including 95 published phone numbers and 134 emails. A 40-row starting view prioritises contactability and relevant production evidence. Capacity gaps and outsourcing intent require discovery. [India-only research and coverage](knowledge-base/project-source-register.md#p27-indian-white-label-agency-prospect-research)
+
+The separate 2 December direct-client workbook has 63 revenue-screened prospects and 266 review candidates across six sectors and seven markets. It preserves the Excel import columns and records gaps in company revenue and contact verification. [Direct-client workbook scope and locator](knowledge-base/project-source-register.md#p22-direct-client-prospect-workbook)
+
+The user subsequently redirected first-client targeting toward approachable small businesses, emerging startups and entrepreneurs. Founder access and buying fit take priority, with undisclosed revenue recorded as unknown. The revised workbook contains 44 candidates and preserves the outstanding quantity and contact gaps. [Current targeting correction and shortlist](knowledge-base/project-source-register.md#p25-approachable-first-client-prospects)
 
 The 30 November [Kretiv Agency Prospects sheet](https://docs.google.com/spreadsheets/d/1yoe74My0dG2f7TC7etl1j3MDS0SMUjI1rdVP__b5dr0/edit) has ten research candidates. The originating chat prioritises Chasing Creative, SocialsGroup and J&R Marketing. The other seven are Round Social, 4AI, Social Spark, Lunr Launch, Gateway Marketing Digital, Pearmill and Onelink Digital. The two prospect lists document research activity. Outreach and CRM activity require their own records. [Sheet and chat review](knowledge-base/project-source-register.md#p4-find-outsourcing-agencies-and-agency-prospects)
 
@@ -161,6 +171,26 @@ These gaps do not block internal drafting with explicit placeholders. They do bl
 
 The 30 November review read the foundation reference package, selected Kretiv chats, the meeting original, safe local workspace fields, four current/Old Fallen Star PDFs and the prospect sheet. Its preserved inventory contains 735 entries: 114 Kretiv, 554 MisCut and 67 Merelyn, including 42 folders and 693 files. The inventory is a locator, not a fresh binary-by-binary review. Foundation summaries and all 40 tracker dispositions are retained. The 1 December refresh adds direct review of the client-document clarification/letterhead messages, design brief and completed guideline, mobile repair report and release messages, current project files and native skill differences. [Review register](knowledge-base/project-source-register.md), [inventory](knowledge-base/foundation/source-inventory.tsv)
 
-The initial 30 November scan returned 495 active ChatGPT chats and one archived chat, with none assigned to the listed ChatGPT Kretiv Backend project. The repository refresh reviewed relevant messages in all seven other active chats in the local Codex project on 1 December. The latest ChatGPT project listing did not include a separate Kretiv Backend project, and its first history page contained no assigned match. Saved sources and settings there remain unverified. [Review coverage](knowledge-base/project-source-register.md#p21-repository-routing-and-daily-sync)
+The initial 30 November scan returned 495 active ChatGPT chats and one archived chat, with none assigned to the listed ChatGPT Kretiv Backend project. The repository refresh reviewed relevant messages in all seven other active chats in the local Codex project on 1 December. That review did not find the separate ChatGPT project. On 2 December it was accessible, and the recent Lead Qualification System chat was reviewed. Saved sources and settings were outside this review. [Review coverage](knowledge-base/project-source-register.md#p21-repository-routing-and-daily-sync)
 
-The Agency Database source is `D:/Projects/Kretiv/Agency Database/Kretiv Backend/`. The Codex project remains attached to the OneDrive workspace and can hold newer work. The user designated three repositories for daily sync at 8 p.m. India time. The combined private repository carries the maintained Kretiv snapshot, the docs repository carries reusable documents and templates, and the design repository carries the brand and skill package. [Repository routing and current status](knowledge-base/project-source-register.md#p21-repository-routing-and-daily-sync)
+The maintained Agency Database source is `D:/Projects/Kretiv/Agency Database/ChatGPT/`. The Codex project’s older OneDrive path serves existing chats through compatibility redirects. The user designated three repositories for daily sync at 8 p.m. India time. The combined private repository carries the maintained Kretiv snapshot, the docs repository carries reusable documents and templates, and the design repository carries the brand and skill package. [Repository routing and current status](knowledge-base/project-source-register.md#p21-repository-routing-and-daily-sync)
+
+## Horizontal website draft
+
+The 2 December website brief uses the supplied Merelyn Figma compositions with Kretiv's Poppins/Kalam, yellow-and-ink system and original mark. The user explicitly confirmed **Kretiv** as the public name. The local draft includes random paired opening/reveal states, horizontal sections, a zooming work grid, case-study Back navigation, three placeholder people, testimonial slots, sample journal articles and the selected footer. Six tests and desktop/narrow browser checks passed. Cleared portfolio material, real endorsements and public publication remain pending. [P23](knowledge-base/project-source-register.md#p23-horizontal-agency-website) · [Source and coverage](knowledge-base/website-implementation-2026-12-02.md)
+
+### Website hosting update
+
+At the user's subsequent “host it” request, the website was successfully deployed privately through Sites. [Open Kretiv](https://kretiv-creative-agency.rompingmidge16.chatgpt.site). The current account is the sole allowed owner. [Hosting evidence](knowledge-base/website-implementation-2026-12-02.md#subsequent-authorized-hosting--2-december-2026). The earlier local-only record remains the pre-hosting snapshot; portfolio/team/testimonial/article placeholders remain drafts.
+
+Private CRM upkeep: [2 December user-supplied contact update](knowledge-base/lead-contact-report-update-2026-12-02.md). Exact contact data remains in private records.
+
+### Website preference correction
+
+The user clarified **local hosting only**, then selected “We Create Kretiv.” for the home headline and removal of the bottom presentation strip. These current instructions supersede cloud-hosting assumptions. [Current local refinement and coverage](knowledge-base/website-implementation-2026-12-02.md#local-only-correction-and-motion-refinement--2-december-2026). The earlier private hosted copy remains historical and has not been removed; no further cloud deployment is authorized.
+
+Private CRM follow-up: [three existing-contact call updates](knowledge-base/lead-call-outcomes-update-2026-12-02.md), including the verified 7 December 2026 noon India-time reminder. Exact contact details remain in private records.
+
+### Website source repository
+
+The user designated [kretiv-site](https://github.com/KartikaySabharwal/kretiv-site) for the website source. Latest local site changes were pushed and remote main verified on 2 December 2026. This source-publication instruction does not supersede localhost-only hosting. [P23 evidence](knowledge-base/website-implementation-2026-12-02.md#authorized-github-source-push--2-december-2026).

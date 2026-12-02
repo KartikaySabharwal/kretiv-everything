@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-01",
+  "review_date": "2026-12-02",
   "timezone": "Asia/Calcutta",
   "entries": [
     {
@@ -387,6 +387,579 @@
       "bytes": 3435,
       "sha256": "73f857c5eb2417b7351697325a61ce1e24aea85be073217a81a60be86139a54f",
       "review": "P21 maintained source version from the repository refresh"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\knowledge-base\\lead-filter-frame-repair-2026-12-02.md",
+      "bytes": 5971,
+      "sha256": "5be7295bbcd911d496733e72c7edd9f78acd2b32b15934cc836b0a650be42119",
+      "review": "P20; private row corrections are locators only and not bundled"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\KRETIV_FILTER_FRAME_REPAIR_RECEIPT_2026-12-02.json",
+      "bytes": 3977,
+      "sha256": "4d5ad7a416dbc393c1b2f4c7f18b826ac93f2268749624676d94f61f16a4ec8d",
+      "review": "P20; private row corrections are locators only and not bundled"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\Kretiv_Lead_Filter_Corrections_2026-12-02.json",
+      "bytes": 18696,
+      "sha256": "f1f3de86f06d4f7d3ab0dfb29fa19e76e3c6a9c76d2766ddf4cda28232fc9f10",
+      "review": "P20; private row corrections are locators only and not bundled"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "bytes": 30930,
+      "sha256": "9d056c91026c21c101fe029277ae838f3d9f391b6f3c6a66a633fb9e7abf0a35",
+      "review": "Maintained P22 workbook source context",
+      "source_record": "P22",
+      "checked_date": "2026-12-02"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "bytes": 12230,
+      "sha256": "7a68a6b69f4a078316213721d2beea0d1b4d11f645570cb3c839e917c04145de",
+      "review": "Maintained P22 workbook source context",
+      "source_record": "P22",
+      "checked_date": "2026-12-02"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "bytes": 14258,
+      "sha256": "a984278d4ea0b3388a54648c5ece9311f7be9707e813967f5673e5349c886d29",
+      "review": "Maintained P22 workbook source context",
+      "source_record": "P22",
+      "checked_date": "2026-12-02"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "bytes": 36830,
+      "sha256": "ce617221ec7b1b00112480fb73388f8fc95c555e18a0278974223133701ac230",
+      "review": "Maintained P22 workbook source context",
+      "source_record": "P22",
+      "checked_date": "2026-12-02"
+    },
+    {
+      "source": "outputs/direct-lead-research-2026-12-02/Kretiv Lead Import - Direct Prospects.xlsx",
+      "bytes": 83696,
+      "sha256": "15cb8173d68885ddde174c5fd95a0e87fe1b9b14fd648e8e98bc78584d741d6d",
+      "review": "Private workbook locator, excluded from the bundle",
+      "source_record": "P22",
+      "checked_date": "2026-12-02"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\knowledge-base\\website-implementation-2026-12-02.md",
+      "project_snapshot": "knowledge-base/website-implementation-2026-12-02.md",
+      "bytes": 8325,
+      "sha256": "8f50484d50ae3248b8d37c0c16827924f3c99e93c999f272c6fa314e9169957b",
+      "review": "P23 local-only revision; prior cloud deployment preserved as history"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\kretiv-website\\index.html",
+      "project_snapshot": "kretiv-website/index.html",
+      "bytes": 8966,
+      "sha256": "1f494069fe66ff34b671e2fb7afedb703673889648f22c1484bb883e12f92fb4",
+      "review": "P23 local-only revision; prior cloud deployment preserved as history"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\kretiv-website\\styles.css",
+      "project_snapshot": "kretiv-website/styles.css",
+      "bytes": 30292,
+      "sha256": "6ba195bca0af978fe4ef81c1c3e1ed012ce7fff3ad876f57c3f599891744bea3",
+      "review": "P23 local-only revision; prior cloud deployment preserved as history"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\kretiv-website\\app.js",
+      "project_snapshot": "kretiv-website/app.js",
+      "bytes": 15389,
+      "sha256": "39da970169c9401d770edcd5706f5d301cca23b0c8bea1f38a41b880ee15b858",
+      "review": "P23 local-only revision; prior cloud deployment preserved as history"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\kretiv-website\\content.js",
+      "project_snapshot": "kretiv-website/content.js",
+      "bytes": 6193,
+      "sha256": "b8cec6de9dfc8e26fab63f4e3606341ba8c61ddc36ce6bd639e7238304b20e0a",
+      "review": "P23 local-only revision; prior cloud deployment preserved as history"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\kretiv-website\\navigation.js",
+      "project_snapshot": "kretiv-website/navigation.js",
+      "bytes": 1635,
+      "sha256": "3afa09c445fe3d02c00f83610eef365b489b0e1c2397cc57cb2f2eac2f8b96c8",
+      "review": "P23 local-only revision; prior cloud deployment preserved as history"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\kretiv-website\\README.md",
+      "project_snapshot": "kretiv-website/README.md",
+      "bytes": 7643,
+      "sha256": "eb79c94d2fcb86ef191190080155668c364ab936d3c45e35777aac2a8717ef10",
+      "review": "P23 local-only revision; prior cloud deployment preserved as history"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\kretiv-website\\VERIFICATION.md",
+      "project_snapshot": "kretiv-website/VERIFICATION.md",
+      "bytes": 4430,
+      "sha256": "ca68e1d5af0502b8409d16464b36a95d97e72a444d4949836bba7993c994ff32",
+      "review": "P23 local-only revision; prior cloud deployment preserved as history"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\kretiv-website\\assets\\Black.svg",
+      "project_snapshot": "kretiv-website/assets/Black.svg",
+      "bytes": 138655,
+      "sha256": "2fd49d3d088f50f7d1f587955931a28080b4cb6792d5fa0d4cdcfc32d3e7062f",
+      "review": "P23 local-only revision; prior cloud deployment preserved as history"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\kretiv-website\\assets\\Lemon.svg",
+      "project_snapshot": "kretiv-website/assets/Lemon.svg",
+      "bytes": 138653,
+      "sha256": "f35dd7dc55a251a6ce206ec1983ffae6c7250df502b99fcca8b5cb0b5c894263",
+      "review": "P23 local-only revision; prior cloud deployment preserved as history"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\kretiv-website\\.openai\\hosting.json",
+      "project_snapshot": "kretiv-website/.openai/hosting.json",
+      "bytes": 106,
+      "sha256": "d953dc4efa30d7d275f4f35cff48061ed50c70c30a41132e5b1166a3a2d4cfd7",
+      "review": "P23 local-only revision; prior cloud deployment preserved as history"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\outputs\\kretiv-website-2026-12-02\\hosting-receipt.json",
+      "project_snapshot": "outputs/kretiv-website-2026-12-02/hosting-receipt.json",
+      "bytes": 603,
+      "sha256": "7a326bcf5e6732af23490d3fd795ed4b79d7cc7efa34e24c6d913b78acde3b15",
+      "review": "P23 authorized owner-private website hosting; native success verified"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\knowledge-base\\lead-company-call-workflow-2026-12-02.md",
+      "bytes": 5397,
+      "sha256": "a577970d6caeb8d45003c7636aad9348be463083e148b17e25c6399c9ebec373",
+      "review": "P24; implementation report and private deployment receipt locator"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\KRETIV_COMPANY_CALL_RECEIPT_2026-12-02.json",
+      "bytes": 3515,
+      "sha256": "7318b88d90eab2c3f664eb1ce1def60deff13d09bd86fcaf9e8474c44265f7a5",
+      "review": "P24; implementation report and private deployment receipt locator"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "bytes": 32632,
+      "sha256": "f9555a894adefd37f753f6328dd8c060b93b3dd3a084a244561ffffc884a4162",
+      "source_record": "P25",
+      "checked_date": "2026-12-02",
+      "review": "Current first-client targeting correction and research scope"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "bytes": 39868,
+      "sha256": "3243489da3ca22fbbc35cf5bba92c200599dcf16a99b5d651ac0b3fea2307782",
+      "source_record": "P25",
+      "checked_date": "2026-12-02",
+      "review": "Current first-client targeting correction and research scope"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "bytes": 13968,
+      "sha256": "cc404eaf1bb4b1c7e6b58f0405d106090c5fee75ac18aa00d02a1fd26de475bf",
+      "source_record": "P25",
+      "checked_date": "2026-12-02",
+      "review": "Current first-client targeting correction and research scope"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "bytes": 16355,
+      "sha256": "ff3ef3c556852156a90d74501de110d94179c28ed219df51750f24af833c96b3",
+      "source_record": "P25",
+      "checked_date": "2026-12-02",
+      "review": "Current first-client targeting correction and research scope"
+    },
+    {
+      "source": "outputs/approachable-prospects-2026-12-02/Kretiv - Founder Led Business Prospects.xlsx",
+      "bytes": 51709,
+      "sha256": "e04b66ade94fdfc55ca22acf9340e9d72636614d50e5071e2375d4e72a89f7e5",
+      "source_record": "P25",
+      "checked_date": "2026-12-02",
+      "review": "Private workbook locator, payload excluded from bundle"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\knowledge-base\\lead-contact-report-update-2026-12-02.md",
+      "bytes": 3258,
+      "sha256": "c5c879b64b68c6151c0126ded39a7cb03a103a1c85b5c703b88ca28a19b25e97",
+      "review": "P26; private payload is a locator/hash only, excluded from general bundle"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\KRETIV_CONTACT_REPORT_RECEIPT_2026-12-02.json",
+      "bytes": 4076,
+      "sha256": "8614fdf2c5ede74df3cf3821564ef47a07715bc3c22a30530915cbdd44bcf359",
+      "review": "P26; private payload is a locator/hash only, excluded from general bundle"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\Kretiv_Contact_Report_2026-12-02.private.json",
+      "bytes": 6842,
+      "sha256": "b73ab851b1a41bdb2881284403fbaae20114ab665b278c275d20fbcdc8e6ff89",
+      "review": "P26; private payload is a locator/hash only, excluded from general bundle"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "bytes": 33819,
+      "sha256": "49440d56aafbdcddd54c902d1461694208ed94f994ec664d152108c114d4bf23",
+      "source_record": "P27",
+      "checked_date": "2026-12-02",
+      "review": "India white-label agency research source context"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "bytes": 42100,
+      "sha256": "300a6379a2f90ee3c39d94b27af9d35b5e378c6202eb007bfc93ffd3c84e52be",
+      "source_record": "P27",
+      "checked_date": "2026-12-02",
+      "review": "India white-label agency research source context"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "bytes": 14564,
+      "sha256": "a2deb191df5e4addb458735e3b391c5556fd8d4b89a583c63bf6a0679fb6876c",
+      "source_record": "P27",
+      "checked_date": "2026-12-02",
+      "review": "India white-label agency research source context"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "bytes": 17658,
+      "sha256": "ef950616aabcd52484b3cd8cdc8e46ede9588aafcb7cf46e5385bf422fdf780a",
+      "source_record": "P27",
+      "checked_date": "2026-12-02",
+      "review": "India white-label agency research source context"
+    },
+    {
+      "source": "outputs/india-agencies-2026-12-02/Kretiv - India White Label Agency Prospects.xlsx",
+      "bytes": 98025,
+      "sha256": "eef3dc4e04fda985cbeffdae471dfb5ef34f5a05a6bc1240fba60f403344e006",
+      "source_record": "P27",
+      "checked_date": "2026-12-02",
+      "review": "Private prospect workbook locator, excluded from bundle"
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Documents\\ChatGPT\\Kretiv Backend\\knowledge-base\\lead-call-outcomes-update-2026-12-02.md",
+      "bytes": 3036,
+      "sha256": "36e5d76448f08ed0924fd6490dcdd79f917f1427de9ced34779e239c774cdc54",
+      "review": "P28; private source is locator/hash only and excluded from general bundle"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\KRETIV_CALL_REPORT_RECEIPT_2026-12-02.json",
+      "bytes": 4082,
+      "sha256": "1c9098d6a705a5d2c9afccedbd37a6e57e9ed37944f06af488fa621e0b2b9e46",
+      "review": "P28; private source is locator/hash only and excluded from general bundle"
+    },
+    {
+      "source": "C:\\Users\\karti\\Documents\\Codex\\2026-11-28\\referenced-chatgpt-conversation-this-is-an\\outputs\\Kretiv_Call_Report_2026-12-02.private.json",
+      "bytes": 2002,
+      "sha256": "6cb18c3bdee9e7f60c902920c158cc7fa4a739d9ef8dce21e3e78a425385b2c5",
+      "review": "P28; private source is locator/hash only and excluded from general bundle"
+    },
+    {
+      "source": "AGENTS.md",
+      "bytes": 3295,
+      "sha256": "2f16bb87782d7f0f06e16cc6223d98788dc9fb08ea79044a33b2c9f90ec5a977",
+      "source_record": "P29",
+      "checked_date": "2026-12-02",
+      "review": "Confirmed future Kretiv storage destination and maintained instruction context"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "bytes": 34732,
+      "sha256": "2e47839bd6f6b1659bc670cc2986e8ddc8f8b35a00611070da72e553e6960469",
+      "source_record": "P29",
+      "checked_date": "2026-12-02",
+      "review": "Confirmed future Kretiv storage destination and maintained instruction context"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "bytes": 43758,
+      "sha256": "db721052225fb8d955c836ec7b74af9a73af1997da0767cf19294b33e9e1ea8e",
+      "source_record": "P29",
+      "checked_date": "2026-12-02",
+      "review": "Confirmed future Kretiv storage destination and maintained instruction context"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "bytes": 15381,
+      "sha256": "a19fcd92a242f0457801e6c8d418238768d1f8669f811dba25f1dfd10b0f3738",
+      "source_record": "P29",
+      "checked_date": "2026-12-02",
+      "review": "Confirmed future Kretiv storage destination and maintained instruction context"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "bytes": 18804,
+      "sha256": "55c745981c3069f51bce61060bbdde399b0868600f50735248f9ad0130bf9488",
+      "source_record": "P29",
+      "checked_date": "2026-12-02",
+      "review": "Confirmed future Kretiv storage destination and maintained instruction context"
+    },
+    {
+      "source": "kretiv/references/project-context.md",
+      "bytes": 5333,
+      "sha256": "adb9982dc945d8e13193f9ac7c9eb34fd2b0ec6e869d53d53cd16a1e5399b9d3",
+      "source_record": "P29",
+      "checked_date": "2026-12-02",
+      "review": "Confirmed future Kretiv storage destination and maintained instruction context"
+    },
+    {
+      "source": "C:\\Users\\karti\\.codex\\skills\\kretiv\\references\\project-context.md",
+      "bytes": 5333,
+      "sha256": "adb9982dc945d8e13193f9ac7c9eb34fd2b0ec6e869d53d53cd16a1e5399b9d3",
+      "source_record": "P29",
+      "checked_date": "2026-12-02",
+      "review": "Confirmed future Kretiv storage destination and maintained instruction context"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\AGENTS.md",
+      "bytes": 793,
+      "sha256": "61faff7e254ab922f191bac31a15a32fb88e6fdf1cb522d6ac0aa0c6a3d69b9f",
+      "source_record": "P29",
+      "checked_date": "2026-12-02",
+      "review": "Confirmed future Kretiv storage destination and maintained instruction context"
+    },
+    {
+      "source": "AGENTS.md",
+      "bytes": 3466,
+      "sha256": "7993eeea5ef1032a388d1a84239d412634e29cb923d00e7e1dcb6bb0dec1e470",
+      "source_record": "P30",
+      "checked_date": "2026-12-02",
+      "review": "Active source after user-authorized workspace relocation"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "bytes": 34975,
+      "sha256": "4f3af0ee4e7af2985d93d568c2d6d4d28fd10d7a7a4de935cf2a117b491a5bea",
+      "source_record": "P30",
+      "checked_date": "2026-12-02",
+      "review": "Active source after user-authorized workspace relocation"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "bytes": 44197,
+      "sha256": "d2a8920898ad55ee7517c46fc62947241681fbfd48683d881b9c4ef0b134ce1c",
+      "source_record": "P30",
+      "checked_date": "2026-12-02",
+      "review": "Active source after user-authorized workspace relocation"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "bytes": 15566,
+      "sha256": "ddf6af6a43481ba14a454eef1dce22d7c8972f51a0ba91e7c9df7dc53e8a0934",
+      "source_record": "P30",
+      "checked_date": "2026-12-02",
+      "review": "Active source after user-authorized workspace relocation"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "bytes": 19251,
+      "sha256": "7b0bbe1ce7d50cd95a8dbf3b3d4262e7a22630a40f8366a26daf22a952df5ea9",
+      "source_record": "P30",
+      "checked_date": "2026-12-02",
+      "review": "Active source after user-authorized workspace relocation"
+    },
+    {
+      "source": "kretiv/references/project-context.md",
+      "bytes": 5684,
+      "sha256": "095c458d19dce1533a2e6e9ac76a4711653eea8e4f5f3cf1916d28a3012f7d93",
+      "source_record": "P30",
+      "checked_date": "2026-12-02",
+      "review": "Active source after user-authorized workspace relocation"
+    },
+    {
+      "source": "knowledge-base/workspace-relocation-2026-12-02.md",
+      "bytes": 1169,
+      "sha256": "45c8f18b4848cf8239a2cde2c9506f9a74049600a4ace88ade57c90a89784e2a",
+      "source_record": "P30",
+      "checked_date": "2026-12-02",
+      "review": "Active source after user-authorized workspace relocation"
+    },
+    {
+      "source": "outputs/india-agencies-2026-12-02/Kretiv - India White Label Agency Prospects.xlsx",
+      "bytes": 98025,
+      "sha256": "c3a17fecbcf494bda339cdfc0e4f9a3e62467c82b719f4ecf2426216bbc0036a",
+      "source_record": "P30",
+      "review": "Restored from saved research sources after finding the delivered file absent from the source inventory. Private payload excluded from bundle."
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "bytes": 34988,
+      "sha256": "822145d28d4cb08f36052bf885a31259d2f8fb5ca7787172bb8e3a9205ac7520",
+      "source_record": "P31",
+      "checked_date": "2026-12-02",
+      "review": "Current controlled lead schema, saved-record verification and authorized dashboard 34 release; prior entries preserved"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "bytes": 45452,
+      "sha256": "2a10ee9be3af3047ee18a506a24c35dccf45879f8881001e3a2b6034d18d93e8",
+      "source_record": "P31",
+      "checked_date": "2026-12-02",
+      "review": "Current controlled lead schema, saved-record verification and authorized dashboard 34 release; prior entries preserved"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "bytes": 16431,
+      "sha256": "1abe76a8b318284756ba07522e57b0ae0a7326bac115f600d91f06baf949038d",
+      "source_record": "P31",
+      "checked_date": "2026-12-02",
+      "review": "Current controlled lead schema, saved-record verification and authorized dashboard 34 release; prior entries preserved"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "bytes": 20108,
+      "sha256": "87d0e3da3be3a1e410ef22cb0746fe8eab742e451e0648367a7ba1d9e818b3bf",
+      "source_record": "P31",
+      "checked_date": "2026-12-02",
+      "review": "Current controlled lead schema, saved-record verification and authorized dashboard 34 release; prior entries preserved"
+    },
+    {
+      "source": "knowledge-base/setup-validation.json",
+      "bytes": 46856,
+      "sha256": "4d0df47aed56c96c9a58dfa88bbe93b5ddede548b9d247ac10aa6c9355e85df1",
+      "source_record": "P31",
+      "checked_date": "2026-12-02",
+      "review": "Current controlled lead schema, saved-record verification and authorized dashboard 34 release; prior entries preserved"
+    },
+    {
+      "source": "knowledge-base/lead-taxonomy-performance-2026-12-02.md",
+      "bytes": 7480,
+      "sha256": "dbac52ee907f9947301d4fbeaa4751c4082547e058c4ebac754b2ea5f7275f37",
+      "source_record": "P31",
+      "checked_date": "2026-12-02",
+      "review": "Current controlled lead schema, saved-record verification and authorized dashboard 34 release; prior entries preserved"
+    },
+    {
+      "source": "outputs/Kretiv-Lead-Research-Prompt.txt",
+      "bytes": 7372,
+      "sha256": "6bb9651614a654ae869d3f79f42f6cdd4493b2cdb9f40d9a685a098baec2246f",
+      "source_record": "P31",
+      "checked_date": "2026-12-02",
+      "review": "Current controlled lead schema, saved-record verification and authorized dashboard 34 release; prior entries preserved"
+    },
+    {
+      "source": "outputs/Kretiv_Dashboard_34_Release_Receipt.json",
+      "bytes": 7311,
+      "sha256": "ea8fd086ea82d0be0561c7bf1116f6dc28dcf07c17c44c296bca3cb635c70557",
+      "source_record": "P31",
+      "checked_date": "2026-12-02",
+      "review": "Current controlled lead schema, saved-record verification and authorized dashboard 34 release; prior entries preserved"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "bytes": 35131,
+      "sha256": "c13433438bedc3d9eaeea2361e251b6583018fc19e0f9a1a42321054a89b6888",
+      "source_record": "P32",
+      "checked_date": "2026-12-02",
+      "review": "All-lead exports and collapsed-card links; authorized combined dashboard 35 release. Prior versions retained."
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "bytes": 46011,
+      "sha256": "ec1db271a791ede23b27a9fb1be0da200236e5991dbb913229ebbd7f202be65a",
+      "source_record": "P32",
+      "checked_date": "2026-12-02",
+      "review": "All-lead exports and collapsed-card links; authorized combined dashboard 35 release. Prior versions retained."
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "bytes": 16812,
+      "sha256": "9d9b001119f491775db85110b400a96281b98987d2a77fb9a2cc372128f029d1",
+      "source_record": "P32",
+      "checked_date": "2026-12-02",
+      "review": "All-lead exports and collapsed-card links; authorized combined dashboard 35 release. Prior versions retained."
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "bytes": 20813,
+      "sha256": "f2cda8e64324d872421eba32cd3c421bc7e758c78d38b8e4861d69e18c703822",
+      "source_record": "P32",
+      "checked_date": "2026-12-02",
+      "review": "All-lead exports and collapsed-card links; authorized combined dashboard 35 release. Prior versions retained."
+    },
+    {
+      "source": "knowledge-base/setup-validation.json",
+      "bytes": 48016,
+      "sha256": "8d0b24c08aab9e96e4866800b4056605e282d5b23a309226338b2927d388d9ac",
+      "source_record": "P32",
+      "checked_date": "2026-12-02",
+      "review": "All-lead exports and collapsed-card links; authorized combined dashboard 35 release. Prior versions retained."
+    },
+    {
+      "source": "knowledge-base/lead-export-preview-links-2026-12-02.md",
+      "bytes": 3205,
+      "sha256": "ab45db6d68faadeedd8eb957d362c7a73d948522c56fd21d72f8f2ba536d5ff9",
+      "source_record": "P32",
+      "checked_date": "2026-12-02",
+      "review": "All-lead exports and collapsed-card links; authorized combined dashboard 35 release. Prior versions retained."
+    },
+    {
+      "source": "outputs/Kretiv_Dashboard_35_Release_Receipt.json",
+      "bytes": 3339,
+      "sha256": "747df9ecce939df6e81625c037a71969d89a2139bfc6205325acd93e39cf8ac3",
+      "source_record": "P32",
+      "checked_date": "2026-12-02",
+      "review": "All-lead exports and collapsed-card links; authorized combined dashboard 35 release. Prior versions retained."
+    },
+    {
+      "source": "kretiv/SKILL.md",
+      "project_snapshot": "kretiv/SKILL.md",
+      "bytes": 4045,
+      "sha256": "c8ddcbdbf44855a84f4aad777c4191b57de1fe6d9a2822f0e347c7e7cdaffe8f",
+      "source_record": "P33",
+      "review": "Maintained source after workspace move and repository refresh"
+    },
+    {
+      "source": "kretiv/references/project-context.md",
+      "project_snapshot": "kretiv/references/project-context.md",
+      "bytes": 5816,
+      "sha256": "123d94b228b42b0c0fc11007372626ce047274c2db88f5196174317caaed19f0",
+      "source_record": "P33",
+      "review": "Maintained source after workspace move and repository refresh"
+    },
+    {
+      "source": "kretiv/references/agency-playbook.md",
+      "project_snapshot": "kretiv/references/agency-playbook.md",
+      "bytes": 9114,
+      "sha256": "e0de6609c382b81f789d6055624dd9d494814631a95cb98bc7099c0b3835f1f8",
+      "source_record": "P33",
+      "review": "Maintained source after workspace move and repository refresh"
+    },
+    {
+      "source": "kretiv-design/SKILL.md",
+      "project_snapshot": "kretiv-design/SKILL.md",
+      "bytes": 3651,
+      "sha256": "a5e3a5a0f4309b5997d10636346d66ffa36af60d5238c3661f0c213bc2db4334",
+      "source_record": "P33",
+      "review": "Maintained source after workspace move and repository refresh"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 35153,
+      "sha256": "d0c21c050b30376b3ab4b0ac0dcd69977096db981f3fc79d5eb51f1bdac69735",
+      "source_record": "P33",
+      "review": "Maintained source after workspace move and repository refresh"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 47343,
+      "sha256": "ecedf95ff9a2b7c2b16f910cf7e05eea15a85c820ba6fd8085353cd4304849cb",
+      "source_record": "P33",
+      "review": "Maintained source after workspace move and repository refresh"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 21315,
+      "sha256": "40dbd4550a29380e0f775eb8ece82004a55827ae75156fa72681288fec70d7b4",
+      "source_record": "P33",
+      "review": "Maintained source after workspace move and repository refresh"
     }
   ],
   "chat_sources": [
@@ -404,6 +977,16 @@
       "source": "Update Kretiv repositories · 01a232d1-1c4b-76d0-94cf-d897506eacb1",
       "source_record": "P21",
       "checked_date": "2026-12-01"
+    },
+    {
+      "source": "Update Kretiv repositories · 01a232d1-1c4b-76d0-94cf-d897506eacb1",
+      "source_record": "P33",
+      "checked_date": "2026-12-02"
+    },
+    {
+      "source": "Lead Qualification System · 6b104795-5fe4-83ee-b9f8-e076a4c893c5",
+      "source_record": "P33",
+      "checked_date": "2026-12-02"
     }
   ],
   "baseline_review_date": "2026-11-30",

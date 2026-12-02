@@ -7,7 +7,7 @@ description: Use for work on behalf of Kretiv, including agency documents, quote
 
 Read [agency foundation](references/agency-foundation.md) to ground the task in Kretiv's current positioning, service scope and brand. Read [agency playbook](references/agency-playbook.md) for the workflow relevant to the requested deliverable.
 
-Read [confirmed project context](references/project-context.md) for newer Kretiv decisions, acquisition direction, founder titles, internal-note format and version conflicts. In the Kretiv Backend project, consult **Kretiv Agency Knowledge Base.md** and its source register for current evidence and assets. Explicit newer Kretiv decisions there take precedence over an older foundation snapshot. Keep proposals and historical terms scoped to their sources.
+Read [confirmed project context](references/project-context.md) for newer Kretiv decisions, acquisition direction, founder titles, internal-note format and version conflicts. Use D:/Projects/Kretiv/Agency Database/ChatGPT/ as the working root and consult its **Kretiv Agency Knowledge Base.md** and source register for current evidence and assets. Explicit newer Kretiv decisions there take precedence over an older foundation snapshot. Keep proposals and historical terms scoped to their sources.
 
 Use this package's references and the current project knowledge base as the maintained guidance. `D:/Projects/Kretiv/Agency Database/Foundation/START HERE.md` and the project's `knowledge-base/foundation/` are historical foundation sources; use them for original notebook pricing, legacy methods and provenance. They do not override newer confirmed project decisions. Read `knowledge-base/commercial-notes.md` in Kretiv Backend for current commercial distinctions.
 

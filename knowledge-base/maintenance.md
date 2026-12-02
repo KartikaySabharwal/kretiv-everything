@@ -124,3 +124,90 @@ Kept researched classifications, actual saved results and publication distinct.
 Preserved prior 25 categories and private prospect boundaries. Updated current
 CRM status, asset index, source hashes, validation and bundle with prior versions
 retained. Agency skills and commercial terms remain unchanged.
+
+### 2 December 2026 · Imported lead countries and fixed-frame repair
+
+Recorded P20 and qualified earlier filter coverage: P19 filled industries but
+left city-only imports without countries. Preserved prior source history and
+private row payloads. Recorded contact/company distinction, corrected countries,
+separate agency/production labels, local visual evidence and verified publication.
+Updated current CRM status, index, hashes, validation and bundle. No reusable
+agency commercial rule or credential changed.
+
+### 2 December 2026 · Direct-client prospect research
+
+Recorded [P22](project-source-register.md#p22-direct-client-prospect-workbook), the private workbook locator, the revenue-screening basis and the market-and-sector coverage gaps. Preserved the supplied template and verified the workbook headers, counts, links and filters. No prospect rows are included in the knowledge bundle.
+
+### 2 December 2026 · Horizontal website draft
+
+Recorded P23, the user-confirmed Kretiv name, supplied Figma reference and explicit brand adaptation. Preserved placeholder versus verified client/staff/endorsement distinctions, Figma access/tool-limit coverage, six passing tests and scoped desktop/narrow browser verification. Indexed the local editable source and handoff packages. Preserved earlier knowledge files before updating the manifest, validation and knowledge bundle. No reusable global skill, commercial rule, private client record, GitHub repository or production site was changed.
+
+### 2 December 2026 · Authorized website hosting
+
+Recorded the explicit “host it” instruction and verified owner-private Sites deployment. Preserved the pre-hosting local implementation record and checks, added the source commit/version/deployment receipt, and retained placeholder and physical-device verification boundaries. Updated the manifest, validation and bundle with previous knowledge files archived. No global skill, commercial rule, public audience or custom domain changed.
+
+### 2 December 2026 · Company contacts and team calls
+
+Recorded P24, preserved prior counts and release evidence, and updated current CRM status and asset locators. Distinguished display grouping from deleting/merging contact data and a user-reported call from a saved activity. Recorded service/browser/sync checks, verified publication and physical-phone/member-session limits. Refreshed hashes, validation and the explicit knowledge bundle. No private row payload, secret, commercial rule or reusable skill changed.
+
+### 2 December 2026 · First-client targeting correction
+
+Recorded P25 and the user's preference for approachable founders, small businesses and entrepreneurs, permitting undisclosed revenue. Created the revised private 44-candidate workbook and retained the earlier large-brand research with its historical scope. Checked every template header, LinkedIn link, country view and coverage count. Preserved the gap against the earlier market-and-sector quantity request.
+
+### 2 December 2026 · User contact report update
+
+Recorded P26, explicit encrypted-source approval, production read-back and completed updater cleanup. Preserved earlier inventory observations and excluded private contact payloads, provider keys and encrypted deployment artifacts from the general bundle. Updated source locators, hashes, validation and bundle. No reusable skill or commercial term changed.
+
+### 2 December 2026 · Local-only website clarification
+
+Recorded the local-only correction, exact home headline, bottom-strip removal, motion refinements and verified sign-in styling. Preserved the previous private deployment and failure to unpublish as unresolved history, distinct from successful localhost operation. Recorded seven passing tests/build and unavailable visual browser coverage. Refreshed packages and hashes without publishing or changing global agency skills.
+
+### 2 December 2026 · Indian white-label agency research
+
+Recorded P27 and the private 331-prospect workbook, public contact coverage, source links and discovery qualifications. Verified template columns, canonical LinkedIn uniqueness, phone and email formats, starting-view membership, summary counts, filters and worksheet structure. Row-level prospect data remains outside the knowledge bundle.
+
+### 2 December 2026 · Future storage location
+
+Recorded P29 and the user's prospective Kretiv storage root at `D:/Projects/Kretiv/Agency Database/ChatGPT`. Verified a destination instruction file and updated the current project instructions and both project/native Kretiv context references.
+
+### 2 December 2026 · Existing-contact call outcomes
+
+Recorded P28, confirmed identity, batch-specific encrypted-source approval, three verified updates and the Monday noon India-time reminder. Preserved the prior nine-contact source, private payload boundary and contact IDs. Recorded 48 checks, successful publication/cleanup and unverified phone receipt. Refreshed hashes, validation and bundle without changing reusable skills or terms.
+
+### 2 December 2026 · Dedicated website repository
+
+Recorded the user-specified kretiv-site destination and verified source push, existing-history preservation, commit-scoped identity and clean working tree. Preserved local-only hosting and unresolved earlier cloud removal. Updated hashes/validation/bundle; no deployment, repository visibility change, agency skill or commercial rule changed.
+
+### 2 December 2026 · Workspace relocation
+
+Recorded P30, verified all original file hashes during transfer, and moved the active workspace to the user-selected D: root. Preserved old destination instructions and earlier metadata versions, retained folder redirects for existing chats, updated live knowledge paths and matched project/native skill context. Restored and checked the absent latest agency workbook from saved research sources.
+
+
+### 2 December 2026 · Controlled lead filters and performance
+
+Recorded the explicit current filter schema and web/Android publication request
+as P31. Preserved the previous knowledge bundle before changes. Indexed dashboard
+34, the matching research prompt, safe PC patch, editable update sources and
+verification receipt. All 403 saved leads passed canonical read-back, retaining
+contacts, exact source descriptions and call/follow-up records. Unsupported role
+and size facts remain unknown; no outreach was sent. Recorded 52 passing checks,
+local browser/Android bridge coverage and live signed-byte verification separately
+from unverified physical-phone and signed-in live UI behavior. Removed the
+completed live maintenance invocation and retained encrypted backups. Reusable
+agency skills, offers and commercial terms did not change.
+
+
+### 2 December 2026 · All-lead exports and preview links
+
+Recorded the two app requests as P32, preserving the prior maintained knowledge.
+Added Excel/CSV export and available Website/LinkedIn preview controls. Recorded
+54 repository checks, 403-contact export tests, native/browser download fixtures,
+link routing and no-write checks, contact/filter/import regressions and the
+data-preserving PC patch. Dashboard 35 combines both features. Private main,
+Cloudflare and signed feed verification are retained in the release receipt.
+Physical phone behavior remains unverified. No live contact export, private key
+or signing asset enters general knowledge; no reusable agency skill changed.
+
+### 2 December 2026 · Repository sync after workspace relocation
+
+Updated both skills and set the existing 8 p.m. India-time heartbeat to use the moved Agency Database root. Reviewed the reachable Kretiv project chats and recorded the qualification discussion as advice. Verified current document masters, refreshed the two bundles and kept private research, CRM and relocation payloads out of the published snapshot. [P33](project-source-register.md#p33-repository-sync-after-the-workspace-move)

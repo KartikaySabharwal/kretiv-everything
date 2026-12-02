@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-01",
+  "review_date": "2026-12-02",
   "timezone": "Asia/Calcutta",
   "setup": "local Codex project",
   "prior_report": "version-history/2026-12-01-before-project-refresh.zip",
@@ -12,9 +12,9 @@
       "sha256": {
         "agents/openai.yaml": "93a7ff406833c11a8d1878c825e0cf1d4b075788dbbb0b0ff385af10f48d93a2",
         "references/agency-foundation.md": "eea5e1cd7e2817bf73d760d15cc4c4e19d06f975903b60a9b9e320b3020aa0e2",
-        "references/agency-playbook.md": "4e865846bd6c6f27577132619f2d3cfc7c123fe1d7904e3873f2759d912964c2",
-        "references/project-context.md": "60ed6872174f03d467457ef20d7827e5df0e3455df27f1cde5c208cc8ba06e0f",
-        "SKILL.md": "2f10b26ccad6a3575c0e7b10c1571abe21ee68bf45ddcbd49965875f3b8f635d"
+        "references/agency-playbook.md": "e0de6609c382b81f789d6055624dd9d494814631a95cb98bc7099c0b3835f1f8",
+        "references/project-context.md": "123d94b228b42b0c0fc11007372626ce047274c2db88f5196174317caaed19f0",
+        "SKILL.md": "c8ddcbdbf44855a84f4aad777c4191b57de1fe6d9a2822f0e347c7e7cdaffe8f"
       }
     },
     "kretiv-design": {
@@ -27,7 +27,7 @@
         "assets/Black.svg": "2fd49d3d088f50f7d1f587955931a28080b4cb6792d5fa0d4cdcfc32d3e7062f",
         "assets/Lemon.svg": "f35dd7dc55a251a6ce206ec1983ffae6c7250df502b99fcca8b5cb0b5c894263",
         "references/visual-design-guideline.md": "b512e7f37498f051677cc8449946390b1b43e331204c92659041aef184cf3574",
-        "SKILL.md": "73f857c5eb2417b7351697325a61ce1e24aea85be073217a81a60be86139a54f"
+        "SKILL.md": "a5e3a5a0f4309b5997d10636346d66ffa36af60d5238c3661f0c213bc2db4334"
       }
     }
   },
@@ -497,5 +497,441 @@
       "Separate ChatGPT project saved sources and archive remained unverified",
       "First scheduled run has not yet been observed"
     ]
+  },
+  "lead_filter_frame_repair_2026_12_02": {
+    "date": "2026-12-02",
+    "dashboard": 32,
+    "commit": "0217d3d8333a0070fd077f1530fbda16b987fac5",
+    "builds": [
+      {
+        "name": "Workers Builds: kretiv-sync",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/7b4587a7-5375-44c0-a321-71cdfe9e63a9",
+        "summary": "\nBuild ID: [7b4587a7-5375-44c0-a321-71cdfe9e63a9](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/7b4587a7-5375-44c0-a321-71cdfe9e63a9)\nScript: [kretiv-sync](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production)\nVersion ID: 9cf5636e-767e-46a7-85f6-bd42e75367c7\n"
+      },
+      {
+        "name": "Workers Builds: kretiv-private-downloads",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/15622c63-f0db-45af-b4f7-15a064dc29d5",
+        "summary": "\nBuild ID: [15622c63-f0db-45af-b4f7-15a064dc29d5](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/15622c63-f0db-45af-b4f7-15a064dc29d5)\nScript: [kretiv-private-downloads](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production)\nVersion ID: 177f95fb-e825-4972-b8ba-8b21e2758822\n"
+      }
+    ],
+    "signedManifest": {
+      "version": 32,
+      "minNative": 23,
+      "sha256": "b37327c1b3aaaafbc536ae280aa7eaa80ad5367cae7dcf3bd9374d76d3c1d680",
+      "signature": "imR82Dyj6f/z6nNDTGk3r+RSO5yZX4BFmWDOeaoz52mxR0naD1GghZUrkgmalY9R2/nHT9NhpUpw4rFk8qOemF3Tix7XEQUSGQ/NPaa2n3+GE+rGSpHKI0JYnBZkwN+VNhgCmkA3yoQSKqs5Dve1Tipvz/21EImJpEc8zfEOmCID/3gAgUJAnChnDZnVvirNHIfsmZ6KtJvcpEvgZYK3oyNqBA6t25WHw9vXFwQR+ZFlnxCgl1a3LEgtZElf0OxIKJqCCmBJjopjUyhf09ABpMj3hFRjAJxIuao7AEgvkCPCAn2qZ4qt+LCvnoi50SxcKpjhw+TxzCR3MuLFFrn1MRdexFyS2FZseJWRrDYG0IF4Q+GkVnWtWMo4btvGpltL6SKI6JlRiYvU4Wgt0aXLpWPtd/26BGeYFXTlX0fCichrXgBRP/daeTuAmv4TzfOBG+uT9nWIokhe+Ohg2ukrwee/17ILsWMw/vC3PWKyUd+pjt44DXvFwZ6L3JCWuJxY"
+    },
+    "dataVerification": {
+      "records": 62,
+      "updated": 37,
+      "unchanged": 25,
+      "companies": 58,
+      "allChecksPassed": true,
+      "countryCounts": {
+        "United Arab Emirates": 11,
+        "India": 25,
+        "United Kingdom": 10,
+        "Australia": 4,
+        "Netherlands": 2,
+        "France": 1,
+        "United States": 8,
+        "Germany": 1
+      },
+      "industryCounts": {
+        "Marketing agency": 35,
+        "Consumer electronics": 4,
+        "Retail": 1,
+        "Media production house": 11,
+        "Health & fitness technology": 2,
+        "Venture capital": 1,
+        "Food & beverage": 1,
+        "Financial services": 2,
+        "Design & branding": 1,
+        "Sports & recreation": 2,
+        "Real estate": 1,
+        "Events & experiential": 1
+      }
+    },
+    "tests": {
+      "repositoryChecks": 39,
+      "full62LeadFilterReconstruction": "passed",
+      "countryIndustryAndPipelineRegressions": "passed",
+      "actualExcelImportBrowser": "passed",
+      "aiApprovalAndWheelScrollRegression": "passed",
+      "ownerResearchForm": "passed",
+      "workerDryRun": "passed",
+      "signedBundleSecurity": "passed",
+      "shippingAndroidDownloaderLive32": "passed",
+      "pcDataAndCredentialsUnchanged": true
+    },
+    "privateResearchSha256": "f1f3de86f06d4f7d3ab0dfb29fa19e76e3c6a9c76d2766ddf4cda28232fc9f10",
+    "limits": [
+      "Visual and wheel-scroll checks were in local synthetic browser layouts, not the physical Android device.",
+      "Owner backend saved-record read-back was verified; a live signed-in main-workspace UI check was unavailable without a member session.",
+      "Separate people at the same company are retained; no contact was automatically deleted or merged."
+    ]
+  },
+  "direct_prospect_research": {
+    "date": "2026-12-02",
+    "source_record": "P22",
+    "workbook": "outputs/direct-lead-research-2026-12-02/Kretiv Lead Import - Direct Prospects.xlsx",
+    "revenue_screened": 63,
+    "review_candidates": 266,
+    "coverage_groups": 42,
+    "minimum_per_group": 10,
+    "checks": [
+      "All 26 template headers preserved in both lead worksheets",
+      "Unique organization LinkedIn link on every row",
+      "Checked all coverage counts, monthly-equivalent labels, frozen panes and filters",
+      "No outreach or CRM import performed"
+    ]
+  },
+  "horizontal_website": {
+    "date": "2026-12-02",
+    "source_record": "P23",
+    "source": "kretiv-website/",
+    "tests": {
+      "passed": 6,
+      "failed": 0
+    },
+    "build": "passed",
+    "javascript_syntax": "passed",
+    "browser_viewports": [
+      "1280x720",
+      "390x844",
+      "320x740"
+    ],
+    "project_skill_validation": "both passed; skills unchanged",
+    "publication": {
+      "status": "succeeded",
+      "audience": "owner-private",
+      "url": "https://kretiv-creative-agency.rompingmidge16.chatgpt.site",
+      "commit_sha": "7abbe981d40911924c053150d7a21d2243f58e52",
+      "deployment_id": "appgdep_6b0fc014a35c8191a55a93225e54ad3c",
+      "receipt": "outputs/kretiv-website-2026-12-02/hosting-receipt.json",
+      "checks": "Native deployment success and owner-private audience; no additional hosted-browser/device test."
+    },
+    "coverage": "kretiv-website/VERIFICATION.md",
+    "prior_record": "knowledge-base/version-history/2026-12-02-before-horizontal-website-record.zip",
+    "local_refinement": {
+      "local_only": true,
+      "tests_passed": 7,
+      "build": "passed",
+      "http_status": 200,
+      "visual_qa": "unavailable for this revision",
+      "previous_cloud_copy": "private; unpublishing unavailable"
+    },
+    "github_source": {
+      "repository": "https://github.com/KartikaySabharwal/kretiv-site",
+      "branch": "main",
+      "commit_sha": "e4f8d15cf69cc7e2ca57ffc78e7721fe2b9ca0d5",
+      "remote_matches_local": true,
+      "working_tree": "clean",
+      "deployment": "none"
+    }
+  },
+  "company_call_workflow_2026_12_02": {
+    "date": "2026-12-02",
+    "timezone": "Asia/Calcutta",
+    "dashboard": 33,
+    "commit": "42c78da991175b36da3b5380478c39707d64bdb6",
+    "builds": [
+      {
+        "name": "Workers Builds: kretiv-sync",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/e8c36a96-9cb3-40d8-8d36-0152dd707c1b",
+        "summary": "\nBuild ID: [e8c36a96-9cb3-40d8-8d36-0152dd707c1b](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/e8c36a96-9cb3-40d8-8d36-0152dd707c1b)\nScript: [kretiv-sync](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production)\nVersion ID: 0e6a24cb-5d8e-42a9-afd6-651eebf49893\n"
+      },
+      {
+        "name": "Workers Builds: kretiv-private-downloads",
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/ac42183b-e549-4f44-851d-183c15c2f215",
+        "summary": "\nBuild ID: [ac42183b-e549-4f44-851d-183c15c2f215](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/ac42183b-e549-4f44-851d-183c15c2f215)\nScript: [kretiv-private-downloads](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production)\nVersion ID: ac7e33fe-b580-4d0d-9ded-fd0681ba2590\n"
+      }
+    ],
+    "live": {
+      "webError": "PermissionError",
+      "publication": {
+        "ok": true,
+        "version": 33,
+        "sha256": "84d187f6526a0cef9b0caf5a9d0ec2facd846bf07d5db097f809666c5f2040eb"
+      },
+      "mobileManifestVersion": 33,
+      "mobileManifestMatches": true,
+      "mobileZipMatches": true
+    },
+    "signedManifest": {
+      "version": 33,
+      "minNative": 23,
+      "sha256": "84d187f6526a0cef9b0caf5a9d0ec2facd846bf07d5db097f809666c5f2040eb",
+      "signature": "BvkLqY9Uq97Pk356GrzJZjRmchJd952eUF6PkaFfZfA/LyUd5Frv1+QUkysB1xEhSVjZ70AOxJypYJeM0l4iEdjadIj/YhD9+4pZX2HYwdjHBt6wHSxjqJTpNn6c/G7vW2rIWT5VFCLBTMGmTRcUhojA9E4FF+7XcFsQGra0dgIm2omcy/JftKO3Yi3/rcOxkfLtpPJNswEC6sszOoy5V5cGMY1GPDt0vG29aYbPTrzVtVI7qo0Ni06QNX4M9KMVZB1rDTAomz0vh9R/y8XbViHAisP/zHkCjBPU1B+afN3/mP6EuWgY0wrnuNKvcm+uXemawg/pIIFcM/j89GgG9YNgbeESrNjJBRp/W39h/krde81/32JmtcPewYmkidkg4IUZ3hpEM2jdjOOuISj0hv6nBSmxH73FhowAcbMQgTFPWwtKELwDWMrOgqqKtjQjlrVYq3+8wZgkhMxvuMMAVc43sRnkVxZlvwbbCDrRinMHoVjdNbhFLlmtjU3iam94"
+    },
+    "checks": {
+      "repository": 43,
+      "companyContactBrowser": "passed",
+      "teamCallWorkflowBrowser": "passed",
+      "all62PriorLeadFilterReconstruction": "passed",
+      "existingLeadPipelineAndExcelImport": "passed",
+      "hostedBrowser390And1440": "passed",
+      "signedBundleTamperAndCompatibility": "passed",
+      "shippingAndroidDownloaderLive33": "passed",
+      "pcDataAndSavedCredentialsUnchanged": true
+    },
+    "inventoryObservation": {
+      "contacts": 64,
+      "companies": 58,
+      "basis": "Protected owner list read before publication; no row payload copied into general knowledge"
+    },
+    "limits": [
+      "Physical Android UI was not inspected.",
+      "The live main workspace had no usable authenticated member session for the verifier; build success and live signed bytes were checked separately.",
+      "No reported call was backfilled or assigned a guessed time/caller."
+    ]
+  },
+  "approachable_first_client_research": {
+    "date": "2026-12-02",
+    "source_record": "P25",
+    "workbook": "outputs/approachable-prospects-2026-12-02/Kretiv - Founder Led Business Prospects.xlsx",
+    "candidates": 44,
+    "markets": 7,
+    "template_headers": 26,
+    "linkedin_all_rows": true,
+    "revenue": "Unknown/private permitted by user",
+    "coverage": "Earlier 10-per-group quantity remains incomplete and is recorded in the workbook",
+    "checks": "Counts, original headers, unique company LinkedIn URLs, seven matching country views, source links, filters, worksheet XML and formula checks passed"
+  },
+  "user_contact_report_2026_12_02": {
+    "date": "2026-12-02",
+    "source": "User-supplied contact/call report and specific encrypted-source publication approval",
+    "privatePayloadSha256": "b73ab851b1a41bdb2881284403fbaae20114ab665b278c275d20fbcdc8e6ff89",
+    "result": {
+      "state": "verified",
+      "processed": 9,
+      "created": 9,
+      "updated": 0,
+      "verified": 9,
+      "receiptSha256": "d940178a4f0fe0c05e7cb72862a65b5e79638612457f0a1f310146a194e89977"
+    },
+    "deployment": {
+      "statuses": [],
+      "commit": "71e0c957c4334e7b73d3506bec4cbf623f72adb3",
+      "checks": [
+        {
+          "name": "Workers Builds: kretiv-sync",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/8ccd2a2b-1df2-4eba-a6a7-421495bc839d",
+          "summary": "\nBuild ID: [8ccd2a2b-1df2-4eba-a6a7-421495bc839d](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/8ccd2a2b-1df2-4eba-a6a7-421495bc839d)\nScript: [kretiv-sync](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production)\nVersion ID: ef3dd018-d8b7-4456-bc3d-db97295737c0\n"
+        },
+        {
+          "name": "Workers Builds: kretiv-private-downloads",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/a39302cc-d3bc-46e6-bf68-29644351973a",
+          "summary": "\nBuild ID: [a39302cc-d3bc-46e6-bf68-29644351973a](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/a39302cc-d3bc-46e6-bf68-29644351973a)\nScript: [kretiv-private-downloads](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production)\nVersion ID: 5e08d08b-6898-4e2c-bcd1-51be20b1176a\n"
+        }
+      ]
+    },
+    "cleanupDeployment": {
+      "statuses": [],
+      "commit": "fac9b862b9ecad5c593b1ee4dbc7a2f11d3266f3",
+      "checks": [
+        {
+          "name": "Workers Builds: kretiv-sync",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/293705d2-1da0-4cef-8d0c-539af0a9c105",
+          "summary": "\nBuild ID: [293705d2-1da0-4cef-8d0c-539af0a9c105](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/293705d2-1da0-4cef-8d0c-539af0a9c105)\nScript: [kretiv-sync](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production)\nVersion ID: c4a5fa38-7037-405c-a744-aec3394f39eb\n"
+        },
+        {
+          "name": "Workers Builds: kretiv-private-downloads",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/d8867ac1-ed64-4c73-95b3-979a729d3559",
+          "summary": "\nBuild ID: [d8867ac1-ed64-4c73-95b3-979a729d3559](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/d8867ac1-ed64-4c73-95b3-979a729d3559)\nScript: [kretiv-private-downloads](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production)\nVersion ID: e6d5aade-043a-4cb9-91be-084c267732f0\n"
+        }
+      ]
+    },
+    "repositoryTests": 46,
+    "dashboard": 33,
+    "dataOnly": true,
+    "outreachSent": false,
+    "limits": [
+      "Actual call times and caller were not supplied; imported history entries are dated report notes, not invented timestamped calls.",
+      "Live UI and physical phone receipt were not inspected. Alternatives are labelled in notes; the existing primary email/phone fields each hold one value."
+    ]
+  },
+  "india_white_label_agency_research": {
+    "date": "2026-12-02",
+    "source_record": "P27",
+    "workbook": "outputs/india-agencies-2026-12-02/Kretiv - India White Label Agency Prospects.xlsx",
+    "agency_candidates": 331,
+    "starting_view": 40,
+    "other_hiring_listings": 5,
+    "phone_coverage": 95,
+    "email_coverage": 134,
+    "organization_linkedin_coverage": 331,
+    "checks": "All 26 template headers, row values, canonical LinkedIn uniqueness, phone/email formats, links, summary totals, filters, worksheet XML and formula settings passed",
+    "open_qualification": "Budget, backlog, active hiring and willingness to outsource require discovery"
+  },
+  "three_call_outcomes_2026_12_02": {
+    "date": "2026-12-02",
+    "result": {
+      "state": "verified",
+      "processed": 3,
+      "created": 0,
+      "updated": 3,
+      "verified": 3,
+      "receiptSha256": "e96726847a65f98fb495329ec457d94e0345be1c8d31f36f85f04500d56e6312"
+    },
+    "deployment": {
+      "statuses": [],
+      "commit": "dafd7bfee1cd7fe62143bd2301d1450e62c2cd69",
+      "checks": [
+        {
+          "name": "Workers Builds: kretiv-sync",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/5004117a-0cf2-4f98-8a58-6194206ab3d4",
+          "summary": "\nBuild ID: [5004117a-0cf2-4f98-8a58-6194206ab3d4](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/5004117a-0cf2-4f98-8a58-6194206ab3d4)\nScript: [kretiv-sync](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production)\nVersion ID: 8bd1b6fd-c492-4ac4-b265-51772a56eef6\n"
+        },
+        {
+          "name": "Workers Builds: kretiv-private-downloads",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/43bbfd64-9499-4352-8946-36a0017867d5",
+          "summary": "\nBuild ID: [43bbfd64-9499-4352-8946-36a0017867d5](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/43bbfd64-9499-4352-8946-36a0017867d5)\nScript: [kretiv-private-downloads](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production)\nVersion ID: cc15d114-4c46-4bd5-8409-8621c5277ddb\n"
+        }
+      ]
+    },
+    "cleanupDeployment": {
+      "statuses": [],
+      "commit": "275608dd7486347c711a46db6f0b2300aa7fb152",
+      "checks": [
+        {
+          "name": "Workers Builds: kretiv-sync",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/82491cec-4f33-4d9d-a576-55473a42b5a2",
+          "summary": "\nBuild ID: [82491cec-4f33-4d9d-a576-55473a42b5a2](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/82491cec-4f33-4d9d-a576-55473a42b5a2)\nScript: [kretiv-sync](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production)\nVersion ID: b817144c-3c99-4a8b-9bc3-40e41b608966\n"
+        },
+        {
+          "name": "Workers Builds: kretiv-private-downloads",
+          "status": "completed",
+          "conclusion": "success",
+          "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/41fe3aac-d5eb-4ca0-967b-d4f505a87725",
+          "summary": "\nBuild ID: [41fe3aac-d5eb-4ca0-967b-d4f505a87725](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/41fe3aac-d5eb-4ca0-967b-d4f505a87725)\nScript: [kretiv-private-downloads](https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production)\nVersion ID: 272d9a6e-641e-414c-aa0a-62b07e5e27fc\n"
+        }
+      ]
+    },
+    "repositoryTests": 48,
+    "privatePayloadSha256": "6cb18c3bdee9e7f60c902920c158cc7fa4a739d9ef8dce21e3e78a425385b2c5",
+    "scheduledFollowUp": {
+      "local": "2026-12-07 12:00 Asia/Calcutta",
+      "utc": "2026-12-07T06:30:00.000Z"
+    },
+    "dataOnly": true,
+    "contactsCreated": 0,
+    "identitiesAndContactDetailsPreserved": true,
+    "actualCallTimesAndCaller": "Not invented; history entries are dated user-report notes",
+    "outreachSent": false,
+    "phoneReceipt": "not inspected",
+    "authorization": "User approved this three-update encrypted private-source batch; no broader future approval inferred"
+  },
+  "kretiv_future_storage": {
+    "date": "2026-12-02",
+    "source_record": "P29",
+    "default_root": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT",
+    "destination_write_verified": true,
+    "project_and_native_skill_files_match": {
+      "SKILL.md": true,
+      "agents/openai.yaml": true,
+      "references/agency-foundation.md": true,
+      "references/agency-playbook.md": true,
+      "references/project-context.md": true
+    },
+    "project_skill_validation": "passed",
+    "native_skill_validation": "passed"
+  },
+  "workspace_relocation": {
+    "date": "2026-12-02",
+    "source_record": "P30",
+    "destination": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT",
+    "files_moved": 745,
+    "bytes_moved": 65522877.0,
+    "all_original_hashes_verified_before_cleanup": true,
+    "compatibility": "Directory junctions plus AGENTS.md instructions redirect",
+    "latest_agency_workbook": "restored and checked",
+    "website_head": "e4f8d15cf69cc7e2ca57ffc78e7721fe2b9ca0d5"
+  },
+  "lead_taxonomy_update": {
+    "date": "2026-12-02",
+    "source_record": "P31",
+    "dashboard": 34,
+    "repository_checks": 52,
+    "canonical_leads": 403,
+    "unknown_details": {
+      "category": 0,
+      "position": 302,
+      "size": 72,
+      "country": 0
+    },
+    "live_signed_bundle_verified": true,
+    "normal_health_restored": true,
+    "final_commit": "87002ea46a6810574808656eed94a4998262f763",
+    "builds": [
+      {
+        "name": "Workers Builds: kretiv-sync",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/79dd60df-cfd3-42d8-b30b-7cdf03feaedc"
+      },
+      {
+        "name": "Workers Builds: kretiv-private-downloads",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/40804cd5-62b7-4fbf-96a4-eba091b9c1be"
+      }
+    ],
+    "pc_data_and_saved_credentials_unchanged": true,
+    "project_skill_validation": "both passed; skills unchanged",
+    "physical_phone_receipt": "not inspected",
+    "signed_in_live_workspace_ui": "not inspected; local hosted fixtures passed"
+  },
+  "lead_export_preview_update": {
+    "date": "2026-12-02",
+    "source_record": "P32",
+    "dashboard": 35,
+    "repository_checks": 54,
+    "synthetic_export_contacts": 403,
+    "excel_csv_and_native_browser_downloads": "passed",
+    "preview_link_routing_and_no_writes": "passed",
+    "pc_data_and_saved_credentials_unchanged": true,
+    "private_main": "7adf2dba617a48d15e58fa0a1c05ec38bf28050d",
+    "cloudflare_builds": [
+      {
+        "name": "Workers Builds: kretiv-sync",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/822297a7-32b3-4089-9be9-d7c737126a9b"
+      },
+      {
+        "name": "Workers Builds: kretiv-private-downloads",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/d8ffa26c-79a2-4d66-be7b-e8f5e9fd4163"
+      }
+    ],
+    "signed_live_download": "passed",
+    "physical_phone": "not inspected",
+    "signed_in_live_ui": "not inspected; local fixtures passed"
+  },
+  "repository_sync_2026_12_02": {
+    "working_root": "D:/Projects/Kretiv/Agency Database/ChatGPT/",
+    "skill_validation": "project and native both passed",
+    "document_masters_verified": 8,
+    "schedule": "existing heartbeat updated, daily 20:00 Asia/Calcutta",
+    "coverage": "Recent relevant Codex chats and Lead Qualification System in the ChatGPT project. Saved project sources and archives not inspected."
   }
 }

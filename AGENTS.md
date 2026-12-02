@@ -1,5 +1,7 @@
 # Kretiv project instructions
 
+Use `D:/Projects/Kretiv/Agency Database/ChatGPT` as the default storage root for all future Kretiv work and deliverables, unless the user specifies another destination. This is the user's confirmed instruction from 2 December 2026.
+
 For Kretiv documents, quotations, proposals, outreach drafts, copywriting, content plans, production and agency operations, consult [Kretiv Agency Knowledge Base](Kretiv%20Agency%20Knowledge%20Base.md) and use the `kretiv` skill. The project copy starts at [kretiv/SKILL.md](kretiv/SKILL.md); its foundation and playbook references and `agents/openai.yaml` are included. A native copy also exists at `C:/Users/karti/.codex/skills/kretiv/`.
 
 For Kretiv-branded website and application UI, campaigns, presentations, print and document styling, use [kretiv-design](kretiv-design/SKILL.md) and its [Visual Design Guideline](kretiv-design/references/visual-design-guideline.md). Follow the current surface and template when editing existing work.
@@ -13,3 +15,5 @@ For ongoing social/content engagements, use the confirmed kickoff policy: onboar
 Drafting and internal project upkeep are authorized. Ask the user before sending outreach, publishing, signing or committing to client terms. Keep credentials, payment details, signatures and private client data in their original private records; link to them where necessary.
 
 When a task establishes a material new decision or source, maintain the knowledge base using [the maintenance procedure](knowledge-base/maintenance.md). Preserve earlier records and update only confirmed reusable context in the skill. Do not turn a proposed action into completed work or a quotation into an accepted agreement. Report coverage gaps explicitly. No recurring monitoring or background automation is configured by these instructions.
+
+The active Kretiv workspace and maintained knowledge now live in this D: directory. The earlier OneDrive workspace contains compatibility redirects for existing chats.
