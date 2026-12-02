@@ -47,3 +47,7 @@ The prior GPT-hosted copy is still private and has NOT been unpublished. There i
 The user supplied Git init/commit/main/origin/push commands targeting [https://github.com/KartikaySabharwal/kretiv-site](https://github.com/KartikaySabharwal/kretiv-site). The existing local website history was retained. Connected origin to that exact repository and pushed the complete website source, including the latest local headline/strip/motion refinements. README now uses the requested `kretiv-site` name. Git lacked an author identity; the final commit used a command-scoped Codex identity without modifying global Git settings.
 
 Verified remote main and local HEAD both equal `e4f8d15cf69cc7e2ca57ffc78e7721fe2b9ca0d5` (commit message `first commit`). Working tree clean. Generated dist, reference downloads and node_modules remain ignored. This is a source push, not a new deployment; the localhost-only direction remains in effect. Repository visibility was not changed or independently checked. The prior private GPT copy remains unremoved as previously recorded.
+
+## Subsequent GitHub changes verified · 2 December 2026
+
+The GitHub branch subsequently advanced to 5084390 with navigation and horizontal presentation changes and a Vercel build configuration. The clean local checkout fast-forwarded to the verified remote commit and all seven existing website tests passed. The configuration records a build target. Live deployment and the latest visual behavior were outside this sync.

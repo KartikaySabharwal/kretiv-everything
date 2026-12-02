@@ -932,6 +932,12 @@
     "skill_validation": "project and native both passed",
     "document_masters_verified": 8,
     "schedule": "existing heartbeat updated, daily 20:00 Asia/Calcutta",
-    "coverage": "Recent relevant Codex chats and Lead Qualification System in the ChatGPT project. Saved project sources and archives not inspected."
+    "coverage": "Recent relevant Codex chats and Lead Qualification System in the ChatGPT project. Saved project sources and archives not inspected.",
+    "website_check": {
+      "verified_main": "5084390a974a48c1c4d5aac5b40d580371bc85f1",
+      "tests_passed": 7,
+      "working_tree_clean": true,
+      "live_deployment_and_visual_review": "outside this sync"
+    }
   }
 }

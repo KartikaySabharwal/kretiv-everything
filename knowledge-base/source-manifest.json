@@ -960,6 +960,22 @@
       "sha256": "40dbd4550a29380e0f775eb8ece82004a55827ae75156fa72681288fec70d7b4",
       "source_record": "P33",
       "review": "Maintained source after workspace move and repository refresh"
+    },
+    {
+      "source": "knowledge-base/website-implementation-2026-12-02.md",
+      "project_snapshot": "knowledge-base/website-implementation-2026-12-02.md",
+      "bytes": 8753,
+      "sha256": "2675c06a0297557de6cfccaf7b5e9090f2128d1f3bf5c75817b05faa0b726e2e",
+      "source_record": "P33",
+      "review": "Website remote fast-forward verification"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 47857,
+      "sha256": "89fc7c0cb9c0cf486188f8738c58a5967d043da157037c98d893648f1921e5d9",
+      "source_record": "P33",
+      "review": "Website remote fast-forward verification"
     }
   ],
   "chat_sources": [
