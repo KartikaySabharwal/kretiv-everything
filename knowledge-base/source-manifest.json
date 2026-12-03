@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-02",
+  "review_date": "2026-12-03",
   "timezone": "Asia/Calcutta",
   "entries": [
     {
@@ -976,6 +976,166 @@
       "sha256": "89fc7c0cb9c0cf486188f8738c58a5967d043da157037c98d893648f1921e5d9",
       "source_record": "P33",
       "review": "Website remote fast-forward verification"
+    },
+    {
+      "source": "AGENTS.md",
+      "bytes": 3806,
+      "sha256": "010747a440a7ec507525dfdb59e40901e203b0021a047bafaadc5a638abbe8b2",
+      "source_record": "P35",
+      "checked_date": "2026-12-03",
+      "review": "Explicit three-company lead retention and current baseline precedence; previous hashes/history retained"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "bytes": 35573,
+      "sha256": "839c03b0e7323b169a2535584f2b0a6549f8980d35074c494a78357c5546806d",
+      "source_record": "P34",
+      "checked_date": "2026-12-03",
+      "review": "Explicit three-company lead retention and current baseline precedence; previous hashes/history retained"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "bytes": 49111,
+      "sha256": "42aaa912541eb2ce589ab83a3516c1a3718cc7691d0406f7c3910f633b4824f7",
+      "source_record": "P34",
+      "checked_date": "2026-12-03",
+      "review": "Explicit three-company lead retention and current baseline precedence; previous hashes/history retained"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "bytes": 17341,
+      "sha256": "40e7c96d6f3c839d62a628012e2c0d5439000b4056de646567507725a86296b8",
+      "source_record": "P34",
+      "checked_date": "2026-12-03",
+      "review": "Explicit three-company lead retention and current baseline precedence; previous hashes/history retained"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "bytes": 22482,
+      "sha256": "565dbcee8b29cc8b48e691c3eba3b2b86a3ad65c95e59aa619b2e1aeea11a544",
+      "source_record": "P34",
+      "checked_date": "2026-12-03",
+      "review": "Explicit three-company lead retention and current baseline precedence; previous hashes/history retained"
+    },
+    {
+      "source": "knowledge-base/setup-validation.json",
+      "bytes": 50394,
+      "sha256": "0932e021a966f0c8467647818171279ed1abcc3db5894dbd7bfb28809648a2bd",
+      "source_record": "P34",
+      "checked_date": "2026-12-03",
+      "review": "Explicit three-company lead retention and current baseline precedence; previous hashes/history retained"
+    },
+    {
+      "source": "knowledge-base/lead-retention-2026-12-03.md",
+      "bytes": 3179,
+      "sha256": "1e1fb9d68bd3446244d2defce7e8132987c1047be55952ec28006b782654bcfb",
+      "source_record": "P34",
+      "checked_date": "2026-12-03",
+      "review": "Explicit three-company lead retention and current baseline precedence; previous hashes/history retained"
+    },
+    {
+      "source": "Agency-Baseline.md",
+      "bytes": 1088,
+      "sha256": "f2283ed15e8558fa0917e9c7f373fd0e1ea95f4c79d0f7095e89d7c5b9f5eb87",
+      "source_record": "P35",
+      "checked_date": "2026-12-03",
+      "review": "Explicit three-company lead retention and current baseline precedence; previous hashes/history retained"
+    },
+    {
+      "source": "Agency-Baseline.md",
+      "project_snapshot": "Agency-Baseline.md",
+      "bytes": 1088,
+      "sha256": "f2283ed15e8558fa0917e9c7f373fd0e1ea95f4c79d0f7095e89d7c5b9f5eb87",
+      "source_record": "P37",
+      "review": "Maintained at the 3 December baseline sync"
+    },
+    {
+      "source": "AGENTS.md",
+      "project_snapshot": "AGENTS.md",
+      "bytes": 3806,
+      "sha256": "010747a440a7ec507525dfdb59e40901e203b0021a047bafaadc5a638abbe8b2",
+      "source_record": "P37",
+      "review": "Maintained at the 3 December baseline sync"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 3584,
+      "sha256": "80ce374da12e8083d88a1b3371195ad3648cc182582c142a0a0af3640041e7ad",
+      "source_record": "P37",
+      "review": "Maintained at the 3 December baseline sync"
+    },
+    {
+      "source": "kretiv/SKILL.md",
+      "project_snapshot": "kretiv/SKILL.md",
+      "bytes": 2072,
+      "sha256": "54452155072534f3cfb2261575eff7648036e0525c356b31830967065ce34ffb",
+      "source_record": "P37",
+      "review": "Maintained at the 3 December baseline sync"
+    },
+    {
+      "source": "kretiv/references/agency-foundation.md",
+      "project_snapshot": "kretiv/references/agency-foundation.md",
+      "bytes": 3715,
+      "sha256": "4109951b946079ae0a8ebe0678acd2c05542d593c5c93350e5d15f0a5565e9d2",
+      "source_record": "P37",
+      "review": "Maintained at the 3 December baseline sync"
+    },
+    {
+      "source": "kretiv/references/agency-playbook.md",
+      "project_snapshot": "kretiv/references/agency-playbook.md",
+      "bytes": 7132,
+      "sha256": "9613f5af73b71ab10923f083de7f121fab89c64a5f7811e2312df63d8784ece9",
+      "source_record": "P37",
+      "review": "Maintained at the 3 December baseline sync"
+    },
+    {
+      "source": "kretiv/references/project-context.md",
+      "project_snapshot": "kretiv/references/project-context.md",
+      "bytes": 2528,
+      "sha256": "5a86396466370c75097bf962d5e0fdbb6fbae36319b913ade1934ee2033fc545",
+      "source_record": "P37",
+      "review": "Maintained at the 3 December baseline sync"
+    },
+    {
+      "source": "kretiv-design/SKILL.md",
+      "project_snapshot": "kretiv-design/SKILL.md",
+      "bytes": 3713,
+      "sha256": "3aadc35f5bcb2d455f8f3027b1aab8777cd43fe38453118692762a715cf1f7bc",
+      "source_record": "P37",
+      "review": "Maintained at the 3 December baseline sync"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 51073,
+      "sha256": "458d17e9611017a4987efa90e910b068f484e15612c7edfd7ac81cc18ed9b31c",
+      "source_record": "P37",
+      "review": "Maintained at the 3 December baseline sync"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 23822,
+      "sha256": "9481ce1eb769f73a151aff91f22243aa1194c8e7ef7936ded000bb34c48af357",
+      "source_record": "P37",
+      "review": "Maintained at the 3 December baseline sync"
+    },
+    {
+      "source": "knowledge-base/lead-retention-2026-12-03.md",
+      "project_snapshot": "knowledge-base/lead-retention-2026-12-03.md",
+      "bytes": 3178,
+      "sha256": "e6b4f874909a70b52e4dba01e6f754fced672de57ef2e07e03d671be441d5a42",
+      "source_record": "P37",
+      "review": "Maintained at the 3 December baseline sync"
+    },
+    {
+      "source": "knowledge-base/lead-deletion-sync-repair-2026-12-03.md",
+      "project_snapshot": "knowledge-base/lead-deletion-sync-repair-2026-12-03.md",
+      "bytes": 3928,
+      "sha256": "01914b2b7f8d6e9b13b3cf06715bb67ce5d413aa0941d02a8fa694e23bcb9756",
+      "source_record": "P37",
+      "review": "Maintained at the 3 December baseline sync"
     }
   ],
   "chat_sources": [

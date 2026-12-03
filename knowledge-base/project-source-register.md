@@ -375,3 +375,46 @@ The qualification discussion proposed distinguishing research priority from buye
 Dedicated website and app source records remain in their scoped locations. The combined snapshot includes maintained implementation summaries and the generic lead-research prompt. Private prospect workbooks, contact reports’ raw payloads, exports, deployment inputs and the full workspace move receipt stay local.
 
 **Website follow-up.** The GitHub branch subsequently advanced to 5084390 with navigation and horizontal presentation changes and a Vercel build configuration. The clean local checkout fast-forwarded to the verified remote commit and all seven existing website tests passed. The configuration records a build target. Live deployment and the latest visual behavior were outside this sync. [Verified GitHub commit](https://github.com/KartikaySabharwal/kretiv-site/commit/5084390a974a48c1c4d5aac5b40d580371bc85f1)
+
+
+## P34 Three-company lead retention
+
+On 3 December 2026 the user explicitly requested removing every prospect/lead
+except three selected companies, identifying one by an existing contact. The
+earlier identity clarification applies; the saved contact name is preserved.
+[Scoped cleanup report](lead-retention-2026-12-03.md). Company/contact payloads,
+backup contents and temporary task credentials stay in private records. Keeping
+these prospects does not establish clients or an agency-wide offer/niche choice.
+
+## P35 Current agency baseline
+
+The updated compatibility-workspace instructions require the current main-repo
+[Agency-Baseline.md](../Agency-Baseline.md). Its Git blob SHA is
+44a0f3a0ec5215f9a45ed9ef73a8829352908556, retrieved and byte-verified on
+3 December 2026 from KartikaySabharwal/kretiv-everything main. The local copy and
+knowledge entrypoint now record the new marketing-agency/creative-partner baseline:
+three unprioritized offers, no clients/completed Kretiv projects, shoots as future
+capability, and past organisations/work outside current operating guidance and
+portfolio. Older records remain dated history. This is a user-confirmed baseline,
+not a new suggestion or a consequence of the CRM cleanup.
+
+
+## P36 Lead deletion conflict reconciliation
+
+The user's 3 December screenshot showed 338 cached contacts across 334 companies
+and 333 sync reviews, despite the verified seven-contact shared database after
+P34. Read-only inspection of the open app confirmed the pending-review banner.
+This is evidence that the prior database deletion had not fully reached this
+device. [Repair and verification record](lead-deletion-sync-repair-2026-12-03.md).
+The user's approved cleanup authorizes applying those cloud deletions while
+preserving other records and locally changed lead versions. No broader
+instruction to discard document/chat/settings conflicts is inferred from
+messages visible inside the app.
+
+## P37 Baseline repository sync and research scope
+
+3 December 2026. The user confirmed the standalone baseline now on GitHub main and instructed that prior organisations and work stay outside Kretiv operating guidance and portfolio. This supersedes earlier acquisition priorities, including dated research targets. The active skill references use the confirmed scope. Earlier records are retained for provenance.
+
+The accessible ChatGPT project discussions “Niche prioritization research” and “White Label Services Proposal” asked for research and suggestions for a prospect follow-up. The US$1,000 research criterion does not establish an agency price floor or adopted niche. The follow-up request does not establish engagement acceptance, authority to send or permission to use prior organisations’ work. “Combine All” did not establish a deliverable in the visible messages. The attachment contents and saved ChatGPT project sources were outside this review.
+
+The latest Codex app messages confirm the dashboard 36 repair and a stopped reload of the open Windows session. Windows session reconciliation and actual phone receipt remain unverified. Private lead records and backups stay in their original approved locations.

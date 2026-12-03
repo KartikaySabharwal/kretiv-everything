@@ -211,3 +211,40 @@ or signing asset enters general knowledge; no reusable agency skill changed.
 ### 2 December 2026 · Repository sync after workspace relocation
 
 Updated both skills and set the existing 8 p.m. India-time heartbeat to use the moved Agency Database root. Reviewed the reachable Kretiv project chats and recorded the qualification discussion as advice. Verified current document masters, refreshed the two bundles and kept private research, CRM and relocation payloads out of the published snapshot. [P33](project-source-register.md#p33-repository-sync-after-the-workspace-move)
+
+
+### 3 December 2026 · Three-company retention and current baseline
+
+Recorded the explicit lead cleanup as P34. Reviewed 403 current shared leads,
+verified the seven-contact keep-set before deletion, saved an encrypted snapshot,
+removed 396 other active leads and confirmed the final seven by read-back and
+database counts. Notes/follow-ups on retained records, history and unrelated
+collections were not rewritten. Recorded the protected temporary capability,
+58 passing checks and its post-run removal. Actual phone receipt is unverified.
+Private preview/receipt and backup contents stay outside the general bundle.
+
+Recorded the user-supplied current main-repo agency baseline as P35 and saved an
+exact byte-matched local copy. Updated the workspace instructions and knowledge
+entrypoint so the new baseline supersedes old positioning, acquisition and
+portfolio assumptions; retained prior records as dated history. No broader
+agency/niche selection is inferred from deleting prospects. Reusable skill files
+were not rewritten; current baseline/user instructions take precedence.
+Both maintained project skill packages still pass validation.
+
+
+### 3 December 2026 · Pending deleted-lead reviews
+
+Recorded screenshot and live-window evidence as P36, distinguishing the verified
+seven-contact database from a device still showing 338 contacts and 333 reviews.
+Published dashboard 36 with backed-up batched lead-deletion reconciliation,
+explicit-restore support and preservation of unrelated conflicts. Recorded
+64 checks, 390/1440 hosted stale-cache and recovery-download fixtures, unchanged
+PC data/credentials, both Cloudflare builds and the signed live Android download.
+Automatic approval review blocked confirming the open app's reload; cancelled
+that prompt and requested user approval after saving unfinished work. Actual PC
+window reconciliation and physical phone behavior remain unverified. No private
+UI contents, local recovery values or credentials enter general knowledge.
+
+### 3 December 2026 · Standalone agency baseline sync
+
+Reconciled the local and installed skills with the verified GitHub baseline. Updated the combined snapshot and the document catalogue’s guidance on the earlier Agency Guide. Reviewed the latest accessible Kretiv project chats, kept research recommendations scoped to those requests and included the two CRM outcome summaries. [Source coverage](project-source-register.md#p37-baseline-repository-sync-and-research-scope)

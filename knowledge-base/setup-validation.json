@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-02",
+  "review_date": "2026-12-03",
   "timezone": "Asia/Calcutta",
   "setup": "local Codex project",
   "prior_report": "version-history/2026-12-01-before-project-refresh.zip",
@@ -11,10 +11,10 @@
       "implicit_invocation": true,
       "sha256": {
         "agents/openai.yaml": "93a7ff406833c11a8d1878c825e0cf1d4b075788dbbb0b0ff385af10f48d93a2",
-        "references/agency-foundation.md": "eea5e1cd7e2817bf73d760d15cc4c4e19d06f975903b60a9b9e320b3020aa0e2",
-        "references/agency-playbook.md": "e0de6609c382b81f789d6055624dd9d494814631a95cb98bc7099c0b3835f1f8",
-        "references/project-context.md": "123d94b228b42b0c0fc11007372626ce047274c2db88f5196174317caaed19f0",
-        "SKILL.md": "c8ddcbdbf44855a84f4aad777c4191b57de1fe6d9a2822f0e347c7e7cdaffe8f"
+        "references/agency-foundation.md": "4109951b946079ae0a8ebe0678acd2c05542d593c5c93350e5d15f0a5565e9d2",
+        "references/agency-playbook.md": "9613f5af73b71ab10923f083de7f121fab89c64a5f7811e2312df63d8784ece9",
+        "references/project-context.md": "5a86396466370c75097bf962d5e0fdbb6fbae36319b913ade1934ee2033fc545",
+        "SKILL.md": "54452155072534f3cfb2261575eff7648036e0525c356b31830967065ce34ffb"
       }
     },
     "kretiv-design": {
@@ -27,7 +27,7 @@
         "assets/Black.svg": "2fd49d3d088f50f7d1f587955931a28080b4cb6792d5fa0d4cdcfc32d3e7062f",
         "assets/Lemon.svg": "f35dd7dc55a251a6ce206ec1983ffae6c7250df502b99fcca8b5cb0b5c894263",
         "references/visual-design-guideline.md": "b512e7f37498f051677cc8449946390b1b43e331204c92659041aef184cf3574",
-        "SKILL.md": "a5e3a5a0f4309b5997d10636346d66ffa36af60d5238c3661f0c213bc2db4334"
+        "SKILL.md": "3aadc35f5bcb2d455f8f3027b1aab8777cd43fe38453118692762a715cf1f7bc"
       }
     }
   },
@@ -939,5 +939,52 @@
       "working_tree_clean": true,
       "live_deployment_and_visual_review": "outside this sync"
     }
+  },
+  "lead_retention": {
+    "source_record": "P34",
+    "date": "2026-12-03",
+    "reviewed": 403,
+    "removed": 396,
+    "active_leads": 7,
+    "retained_company_groups": 3,
+    "backup": "encrypted in existing private cloud before deletion",
+    "retained_details": "not rewritten",
+    "other_collection_counts": "unchanged; active leadActivities 438",
+    "repository_checks": 58,
+    "temporary_access_removed": true,
+    "local_temporary_capability_deleted": true,
+    "final_main": "f09e86ce5943525cc35d611e65ef39eadcc52d21",
+    "cloudflare_builds": [
+      {
+        "name": "Workers Builds: kretiv-sync",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-sync/production/builds/472b13eb-a068-4509-9855-0150fd9e4f72"
+      },
+      {
+        "name": "Workers Builds: kretiv-private-downloads",
+        "conclusion": "success",
+        "url": "https://dash.cloudflare.com/e740917d74957542f2c1bf75b7e808b6/workers/services/view/kretiv-private-downloads/production/builds/e5768986-8158-4b53-8b83-ee58adbc77d7"
+      }
+    ],
+    "physical_phone": "not inspected",
+    "project_skill_validation": "both passed; skill files unchanged"
+  },
+  "current_agency_baseline": {
+    "source_record": "P35",
+    "date": "2026-12-03",
+    "local": "Agency-Baseline.md",
+    "remote": "https://github.com/KartikaySabharwal/kretiv-everything/blob/main/Agency-Baseline.md",
+    "git_blob_sha": "44a0f3a0ec5215f9a45ed9ef73a8829352908556",
+    "exact_bytes_verified": true,
+    "workspace_instructions_and_knowledge_entrypoint": "updated to give baseline precedence; prior sources preserved as history"
+  },
+  "repository_sync_2026_12_03": {
+    "baseline_git_blob": "44a0f3a0ec5215f9a45ed9ef73a8829352908556",
+    "client_pack_files_verified": 8,
+    "covers": "Recent accessible Kretiv Codex and ChatGPT project discussions",
+    "coverage_limits": [
+      "Separate ChatGPT project attachments and saved sources not inspected",
+      "Open Windows session and physical phone sync not verified"
+    ]
   }
 }

@@ -12,7 +12,7 @@ Read the relevant sections of the [Visual Design Guideline](references/visual-de
 - Use **Poppins** for the visual hierarchy, body and interface. Use **Kalam** for the sign-off, a short annotation or a small editorial accent. Use the original hand-drawn wordmark artwork.
 - For new branded work, start with **Brand Yellow** `#F0E100`, **Ink** `#111111`, **Paper** `#FFFEF5` and **White** `#FFFFFF`. Choose the balance by medium. Use `#F3E733` for low-contrast decorative marks on yellow. Preserve the colour built into each logo asset.
 - Put one visual idea in charge. A public hero or social cover can combine a heavy Poppins headline, oversized cropped marks and a monochrome cutout. Keep typography and actions legible. Give product controls and document content a quiet, consistent reading surface.
-- Design around the work. On marketing surfaces, show editing and post-production through the footage, before/after, pacing, motion or production detail the brief can support. In the app, prioritize the person’s next action and the state of their work.
+- Use Kretiv’s own approved material on marketing surfaces. Label original samples as concepts and distinguish placeholders from verified client work. The current baseline has no completed client projects and puts shoots in the future. In the app, prioritize the person’s next action and the state of their work.
 
 ## Apply it to the medium
 

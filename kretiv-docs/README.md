@@ -12,6 +12,6 @@ The current Kretiv Client Pack contains the Agency Guide and editable templates 
 | Onboarding and Welcome Letter | [Editable Word template](Kretiv%20-%20Onboarding%20and%20Welcome%20Letter.docx) |
 | Thank-you Letter | [Editable Word template](Kretiv%20-%20Thank-you%20Letter.docx) |
 
-Use the PDF when sharing the agency overview. Before issuing a template, complete the relevant parties, scope, payment, renewal, exit and usage-rights terms for that engagement. The editable agreements and NDAs are drafts. Keep signed agreements and client-specific records in their approved private locations.
+The Agency Guide records the previous positioning and should be checked against the [current agency baseline](https://github.com/KartikaySabharwal/kretiv-everything/blob/main/Agency-Baseline.md) before it is shared. The listed files remain the existing Client Pack edition. Before issuing a template, complete the relevant parties, scope, payment, renewal, exit and usage-rights terms for that engagement. The editable agreements and NDAs are drafts. Keep signed agreements and client-specific records in their approved private locations.
 
 The source masters live in `D:/Projects/Kretiv/Agency Database/Documents/Kretiv Client Pack/`. Agency guidance and the source register live in [kretiv-everything](https://github.com/KartikaySabharwal/kretiv-everything). Brand guidance lives in [kretiv-design-skills](https://github.com/KartikaySabharwal/kretiv-design-skills).
