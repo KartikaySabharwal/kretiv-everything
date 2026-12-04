@@ -418,3 +418,11 @@ messages visible inside the app.
 The accessible ChatGPT project discussions “Niche prioritization research” and “White Label Services Proposal” asked for research and suggestions for a prospect follow-up. The US$1,000 research criterion does not establish an agency price floor or adopted niche. The follow-up request does not establish engagement acceptance, authority to send or permission to use prior organisations’ work. “Combine All” did not establish a deliverable in the visible messages. The attachment contents and saved ChatGPT project sources were outside this review.
 
 The latest Codex app messages confirm the dashboard 36 repair and a stopped reload of the open Windows session. Windows session reconciliation and actual phone receipt remain unverified. Private lead records and backups stay in their original approved locations.
+
+## P38 Letterhead and capability copy
+
+The 3 December [Convert Letterhead PDF](https://chatgpt.com/c/6b11a115-8190-83e8-97d1-6fde27f0a907) chat requested an editable Word letterhead using the supplied artwork. The result was recovered from the earlier Agency Database workspace on 5 December and copied byte for byte into the maintained documents checkout. A temporary Word test file verified selectable text on both pages and the repeated logo, contact line, watermark and footer against the original print PDF. The blank master remains editable. The eight existing Client Pack masters matched their previous edition.
+
+In [White Label Services Proposal](https://chatgpt.com/c/6b116f57-8dcc-83e8-bc0d-69ee793e33b7), the user requested short separate process copy for businesses and entrepreneurs and for agencies. The agency draft describes handoff under the agency’s name. The drafts establish a preference for capability materials. Rates, niche, client engagement and sending remain unconfirmed.
+
+The dedicated website source was fast-forwarded and checked. Individual portfolios are attributable to the people whose work they show. Their assets remain in the site repository. Recent accessible Codex and ChatGPT messages were checked. Saved project attachments and live website behavior were outside the review.

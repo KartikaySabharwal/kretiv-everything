@@ -248,3 +248,7 @@ UI contents, local recovery values or credentials enter general knowledge.
 ### 3 December 2026 · Standalone agency baseline sync
 
 Reconciled the local and installed skills with the verified GitHub baseline. Updated the combined snapshot and the document catalogue’s guidance on the earlier Agency Guide. Reviewed the latest accessible Kretiv project chats, kept research recommendations scoped to those requests and included the two CRM outcome summaries. [Source coverage](project-source-register.md#p37-baseline-repository-sync-and-research-scope)
+
+### 5 December 2026 · Letterhead, capability copy and website record
+
+Verified the recovered Word master, updated both skills, and indexed the editable A4 letterhead. Recorded the dedicated website checkout and its passing tests. Refreshed the maintained knowledge and distributable bundles. [Source and validation](project-source-register.md#p38-letterhead-and-capability-copy)

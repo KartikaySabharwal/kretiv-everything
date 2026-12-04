@@ -1,6 +1,6 @@
 # Kretiv agency playbook
 
-Updated 3 December 2026 from confirmed Kretiv project decisions. Start with the current Agency-Baseline.md. Use the current project knowledge base and source register for originals and version status.
+Updated 5 December 2026 from confirmed Kretiv project decisions. Start with the current Agency-Baseline.md. Use the current project knowledge base and source register for originals and version status.
 
 ## Client documents
 
@@ -30,6 +30,8 @@ For ongoing social/content work, kickoff follows completed onboarding and the ag
 5. **Release and follow up.** Reconcile commercial and approval conditions. Deliver the agreed masters and platform exports, share the correct links, list what went out and what remains, and record retention or offboarding. Use measurement and iteration for scoped recurring work.
 
 ## Sales and outreach
+
+For a short capability overview, use separate process copy for agencies and for businesses and entrepreneurs. Keep each step to a short line. For agencies, cover brief, client style, behind-the-scenes production, review and handoff under the agency’s name. For businesses and entrepreneurs, cover goals, plan, script and production, review and delivery.
 
 When asked for suggestions or drafts, identify one buyer need, the relevant offer and what Kretiv can deliver from available material. Use dated evidence and record unknown budget, vendor eligibility, timing and intent. Keep research ranking separate from buyer-confirmed readiness. Use Kretiv's own work and clearly labeled original concepts in an approved sample set. Obtain explicit authorization before contacting a prospect, importing records or making an agency commitment.
 

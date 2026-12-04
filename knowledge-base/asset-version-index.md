@@ -6,6 +6,14 @@ Use the [complete foundation inventory](foundation/source-inventory.tsv) for ind
 
 | Family | Original location | Versions and use |
 |---|---|---|
+| Future Kretiv work | `D:/Projects/Kretiv/Agency Database/ChatGPT` | User-confirmed default storage root from 2 December 2026, recorded in P29. Existing artifact locators retain their historical meaning. |
+| Existing-contact call outcomes | [Three verified updates](lead-call-outcomes-update-2026-12-02.md) | 2 December: no answer, Monday noon follow-up and waiting for callback. Private source excluded from bundle. |
+| India white-label agency research | [Private offline Excel workbook](../outputs/india-agencies-2026-12-02/Kretiv%20-%20India%20White%20Label%20Agency%20Prospects.xlsx) | 2 December 2026. 331 prospects, repeated 40-row starting view and five supplementary hiring listings. Public contacts and production-fit qualifications remain in the workbook. |
+| Private user contact report | [Nine-contact backend update](lead-contact-report-update-2026-12-02.md) | 2 December: user-supplied details and next steps saved and verified. Private payload excluded from bundle; dashboard version unchanged. |
+| Approachable first-client prospects | [Private offline Excel shortlist](../outputs/approachable-prospects-2026-12-02/Kretiv%20-%20Founder%20Led%20Business%20Prospects.xlsx) | 44 candidates, seven country views and original 26 import columns. Current first-client research direction after the user's P25 correction. |
+| Company contacts and team call workflow | [Dashboard 33](lead-company-call-workflow-2026-12-02.md) | 2 December: grouped companies, per-person contacts/history, caller/outcome and next-step owner, signed update published. |
+| Direct-client prospect workbook | [Private offline Excel research](../outputs/direct-lead-research-2026-12-02/Kretiv%20Lead%20Import%20-%20Direct%20Prospects.xlsx) | 2 December 2026, 63 revenue-screened leads and 266 review candidates. Coverage records the gaps across 42 market-and-sector groups. |
+| Lead filter and frame repair | [Dashboard 32 and saved corrections](lead-filter-frame-repair-2026-12-02.md) | 2 December: explicit countries for 37 imports, industry distinction, contact/company counts, fixed desktop frame. |
 | Lead industry coverage | [Dashboard 31 and private record upkeep](lead-industry-coverage-2026-12-01.md) | 37 imported blanks classified; all 62 current leads covered, 12 industries. Private row payload not bundled. |
 | Excel prospect workbook repair | [Dashboard 30 report and receipt](lead-excel-import-repair-2026-12-01.md) | Real workbook validation: 38 rows, 235 mapped links, no production data import. |
 | Excel lead import | [Dashboard 29 report and artifact locators](lead-excel-import-2026-12-01.md) | Main web, private PC download and signed mobile dashboard published; synthetic import checks passed; production leads unchanged. |
@@ -27,7 +35,7 @@ Use the [complete foundation inventory](foundation/source-inventory.tsv) for ind
 | Current Drive scope | [Current SOW](https://drive.google.com/file/d/1rrYv3I9gC0dntvgdF0MkmZ2P_ubl7lmF/view) | Search metadata reconfirmed title/location; local current content reviewed. Drive byte equality not established. |
 | Old Drive quote/scope | [Old QUO](https://drive.google.com/file/d/1CQuZ0KfWvaWuNp82sbkaxMEiYnJuIE6E/view), [Old SOW](https://drive.google.com/file/d/1VmgE8RwVGCLIDsUuwzLo9rmHqRnlxShf/view) | Separate historical copies under [Old folder](https://drive.google.com/drive/folders/1HppielkVG595sv0puBXaay-N1oUxCW4T). |
 | Client document folder | [Fallen Star Docs](https://drive.google.com/drive/folders/186EOnyLQA8R2GyxRbX730Iz3fcEWHCgM) | Private authoritative source for delivered/shared editions when corroborated. Access rights and accepted edition need checking before sending. |
-| WL01 country prospect workbook | [Private offline Excel shortlist](<C:/Users/karti/OneDrive/Documents/ChatGPT/Kretiv Backend/outputs/01a23032-7df9-70e0-996b-7f5ebcaf6e18/Kretiv White-Label Agency Prospects.xlsx>) | 38 prospects across six market tabs, checked 1 December 2026. The preceding 20-row working copy is in the active Codex project’s private version history. |
+| WL01 country prospect workbook | [Private offline Excel shortlist](<D:/Projects/Kretiv/Agency Database/ChatGPT/outputs/01a23032-7df9-70e0-996b-7f5ebcaf6e18/Kretiv White-Label Agency Prospects.xlsx>) | 38 prospects across six market tabs, checked 1 December 2026. The preceding 20-row working copy is in the active Codex project’s private version history. |
 | 30 November prospect artifact | [Kretiv Agency Prospects](https://docs.google.com/spreadsheets/d/1yoe74My0dG2f7TC7etl1j3MDS0SMUjI1rdVP__b5dr0/edit) | Agency Leads tab with ten research candidates. Distinct from the 15-lead local CRM snapshot. |
 | Strategy meeting originals | [Private meeting folder](</C:/Users/karti/Documents/Codex/2026-11-28/referenced-chatgpt-conversation-this-is-an/outputs/meetings>) | 30 November Original.md and Meeting record.pdf. Later app history reports private sync and plain-page feature; keep original and rendition distinct. |
 | Founder titles and skills | Original request and follow-up in the 1 December Kretiv Backend founder-responsibilities chat | [Working titles and skills](project-source-register.md#p13-founder-titles-and-skills) are user-supplied. The [roles and handoff page](project-source-register.md#p20-founder-roles-page-draft) is proposed for team review. |
@@ -51,3 +59,65 @@ The refreshed project-root `knowledge-base.zip` contains the knowledge-base entr
 ## Mobile login repair v3.2
 
 [Release and verification record](mobile-login-repair-2026-11-30.md) identifies Android build 23, bundled dashboard 26, original signed APK/source-package paths and hashes. Keep the existing installation and storage when upgrading. Native release availability was verified; device installation and Play Protect clearance were not.
+
+## Horizontal website local draft
+
+[Editable website source](../kretiv-website/README.md), 2 December 2026. Original Black/Lemon SVGs, self-hosted Poppins/Kalam fonts and licences, implementation, tests and static build. [Source and verification boundaries](website-implementation-2026-12-02.md). Handoff archives are in `outputs/kretiv-website-2026-12-02/`. The Figma overview is a local QA reference excluded from build and source handoff; it is not a runtime image. The existing GitHub repository remains separate from this unpushed local source. No private knowledge-base payload is included in the deployable folder.
+
+### Website hosting identity
+
+Private hosted website: [Kretiv](https://kretiv-creative-agency.rompingmidge16.chatgpt.site). Identity: `kretiv-website/.openai/hosting.json`. Sites-managed source commit, saved version and deployment are recorded in the [hosting update](website-implementation-2026-12-02.md#subsequent-authorized-hosting--2-december-2026). Deployment archive: `outputs/kretiv-website-2026-12-02/site-deployment.tar.gz`; receipt: `hosting-receipt.json`. No credentials are included. This is distinct from the earlier unhosted source/static ZIPs.
+
+### Dedicated website source repository
+
+[kretiv-site](https://github.com/KartikaySabharwal/kretiv-site) now stores the complete website source on main, verified at `e4f8d15cf69cc7e2ca57ffc78e7721fe2b9ca0d5`. Local checkout: `kretiv-website/`. It is separate from the combined knowledge repository and the earlier Sites-managed source. Local development remains the requested hosting mode.
+
+The active project root is now `D:/Projects/Kretiv/Agency Database/ChatGPT`. Relative locators in this index resolve from that workspace. [Relocation evidence](workspace-relocation-2026-12-02.md)
+
+
+## Controlled lead filters, dashboard 34
+
+[Implementation record](lead-taxonomy-performance-2026-12-02.md) documents fixed
+categories/countries/position groups/employee bands, contact availability,
+paged lists and imports, saved-record cleanup and publication verification.
+Editable app workspace: `apps/document-studio/work/`. Safe patch:
+[dashboard 34 ZIP](../outputs/Kretiv_Lead_Filter_Update_34.zip).
+[AI research prompt](../outputs/Kretiv-Lead-Research-Prompt.txt),
+[update instructions](../outputs/Kretiv_Dashboard_34_Update.txt) and
+[release receipt](../outputs/Kretiv_Dashboard_34_Release_Receipt.json).
+The editable source snapshot is `outputs/Kretiv_Lead_34_Editable_Sources.zip`.
+App code, private runtime assets and live record payloads are not bundled into
+the general agency knowledge archive. Earlier dashboard reports remain dated.
+
+
+## Dashboard 35: exports and preview links
+
+[Feature record](lead-export-preview-links-2026-12-02.md).
+[Safe PC patch](../outputs/Kretiv_Lead_Export_Update_35.zip),
+[update notes](../outputs/Kretiv_Dashboard_35_Update.txt),
+[editable modules/tests](../outputs/Kretiv_Lead_35_Editable_Sources.zip).
+No live exported contact workbook or CSV enters the knowledge archive.
+
+
+## Three-company lead retention and current baseline
+
+[Scoped cleanup report](lead-retention-2026-12-03.md), 3 December 2026.
+Private preview/receipt folder: outputs/lead-retention-2026-12-03. Full encrypted
+backups remain in the existing private cloud storage; no prospect payload or
+temporary credential is included in the knowledge bundle. The current
+[agency baseline](../Agency-Baseline.md) is byte-matched to the main-repo file.
+Prior guidance is retained as dated history and does not override that baseline.
+
+
+## Dashboard 36: deleted-lead sync repair
+
+[Repair record](lead-deletion-sync-repair-2026-12-03.md),
+[safe patch](../outputs/Kretiv_Lead_Sync_Repair_36.zip),
+[update notes](../outputs/Kretiv_Dashboard_36_Update.txt) and
+[editable changed sources/tests](../outputs/Kretiv_Lead_Sync_36_Editable_Sources.zip).
+Local recovery contents and private live UI data are excluded from the knowledge
+bundle. P34's database read-back and this device-level repair are separate evidence.
+
+## 5 December letterhead source
+
+The reusable Word master is [Kretiv-Letterhead-Template.docx](../kretiv-docs/Kretiv-Letterhead-Template.docx). Its source is the 3 December letterhead conversion chat and the supplied [print PDF](</D:/Projects/Kretiv/Branding/Print Media/LetterHead.pdf>). The binary matches the recovered master. [Source and validation](project-source-register.md#p38-letterhead-and-capability-copy)

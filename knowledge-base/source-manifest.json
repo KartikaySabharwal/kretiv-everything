@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-03",
+  "review_date": "2026-12-05",
   "timezone": "Asia/Calcutta",
   "entries": [
     {
@@ -1136,6 +1136,78 @@
       "sha256": "01914b2b7f8d6e9b13b3cf06715bb67ce5d413aa0941d02a8fa694e23bcb9756",
       "source_record": "P37",
       "review": "Maintained at the 3 December baseline sync"
+    },
+    {
+      "source": "kretiv/references/agency-playbook.md",
+      "project_snapshot": "kretiv/references/agency-playbook.md",
+      "bytes": 7489,
+      "sha256": "23925147004129d264fe0d5297ec2792e8bd0270bb1caa2e3e0aaf59e24b2731",
+      "source_record": "P38",
+      "review": "5 December repository sync"
+    },
+    {
+      "source": "kretiv-design/SKILL.md",
+      "project_snapshot": "kretiv-design/SKILL.md",
+      "bytes": 4068,
+      "sha256": "a8b82072d15b424aa5ae00f0e2b2ec7ad255552b34e711546e107a2b0f16a56c",
+      "source_record": "P38",
+      "review": "5 December repository sync"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 4504,
+      "sha256": "ccad8fe5ff420e2ee65f9eddb83462994a2fc5b76083dcaf4cd978412c1002de",
+      "source_record": "P38",
+      "review": "5 December repository sync"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 52399,
+      "sha256": "e3670a6076561e8dff9f2c99c4e33de9404459401f2d6c5397c89c7dd0fae4df",
+      "source_record": "P38",
+      "review": "5 December repository sync"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 18246,
+      "sha256": "6b135bf8967db1163197c5aa2c30203f1594de0fa8d0fa59fe24b6bf7d0179be",
+      "source_record": "P38",
+      "review": "5 December repository sync"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 24207,
+      "sha256": "a93cd8a20a0251d9001cc0e7e18b22735f6d4102a8771d9c4fd5f4962d9191fe",
+      "source_record": "P38",
+      "review": "5 December repository sync"
+    },
+    {
+      "source": "knowledge-base/website-implementation-2026-12-02.md",
+      "project_snapshot": "knowledge-base/website-implementation-2026-12-02.md",
+      "bytes": 9229,
+      "sha256": "75108161bce6e49dac1893995ea1eb9dff647a81b535d23b23307bf57d218bfe",
+      "source_record": "P38",
+      "review": "5 December repository sync"
+    },
+    {
+      "source": "kretiv-docs/Kretiv-Letterhead-Template.docx",
+      "project_snapshot": "kretiv-docs/Kretiv-Letterhead-Template.docx",
+      "bytes": 307874,
+      "sha256": "6bd44eb37d33dcb077372b75e9a864c9fe62af04f7f94283f168f1d218d127d9",
+      "source_record": "P38",
+      "review": "5 December repository sync"
+    },
+    {
+      "source": "kretiv-docs/README.md",
+      "project_snapshot": "kretiv-docs/README.md",
+      "bytes": 1976,
+      "sha256": "2351d145c931fa758e353ca6a0435684f98a3f46f0e9796998b335dcf2b6251f",
+      "source_record": "P38",
+      "review": "5 December repository sync"
     }
   ],
   "chat_sources": [
@@ -1163,6 +1235,16 @@
       "source": "Lead Qualification System · 6b104795-5fe4-83ee-b9f8-e076a4c893c5",
       "source_record": "P33",
       "checked_date": "2026-12-02"
+    },
+    {
+      "source": "Convert Letterhead PDF · 6b11a115-8190-83e8-97d1-6fde27f0a907",
+      "source_record": "P38",
+      "checked_date": "2026-12-05"
+    },
+    {
+      "source": "White Label Services Proposal · 6b116f57-8dcc-83e8-bc0d-69ee793e33b7",
+      "source_record": "P38",
+      "checked_date": "2026-12-05"
     }
   ],
   "baseline_review_date": "2026-11-30",

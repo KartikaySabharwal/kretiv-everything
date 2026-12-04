@@ -51,3 +51,7 @@ Verified remote main and local HEAD both equal `e4f8d15cf69cc7e2ca57ffc78e7721fe
 ## Subsequent GitHub changes verified · 2 December 2026
 
 The GitHub branch subsequently advanced to 5084390 with navigation and horizontal presentation changes and a Vercel build configuration. The clean local checkout fast-forwarded to the verified remote commit and all seven existing website tests passed. The configuration records a build target. Live deployment and the latest visual behavior were outside this sync.
+
+## 5 December · Current dedicated site source
+
+The clean local checkout fast-forwarded to private main at f8226a3. The source includes a desktop-first horizontal presentation, vertical individual portfolios and a local team editor. The old reading toggle is absent. All 21 existing tests passed. Live deployment and visual behavior were outside this sync. [Source commit](https://github.com/KartikaySabharwal/kretiv-site/commit/f8226a3ff43cbfb33f7f73bcb97ef1ebac4272d6)
