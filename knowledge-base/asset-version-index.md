@@ -121,3 +121,15 @@ bundle. P34's database read-back and this device-level repair are separate evide
 ## 5 December letterhead source
 
 The reusable Word master is [Kretiv-Letterhead-Template.docx](../kretiv-docs/Kretiv-Letterhead-Template.docx). Its source is the 3 December letterhead conversion chat and the supplied [print PDF](</D:/Projects/Kretiv/Branding/Print Media/LetterHead.pdf>). The binary matches the recovered master. [Source and validation](project-source-register.md#p38-letterhead-and-capability-copy)
+
+## Ishita app account update
+
+[P39](project-source-register.md#p39-additional-app-member). Private implementation receipt: outputs/Kretiv_Ishita_Account_Update_2026-12-05.json. Editable source: apps/document-studio/work. Signed Android package: apps/document-studio/outputs/Kretiv_3.3.apk. Account identity, app payloads and signing resources remain outside the general knowledge bundle.
+
+## Android v3.5 patch
+
+[P40](project-source-register.md#p40-android-v35-patch). Private APK and verification receipt: apps/document-studio/outputs/Kretiv_3.5.apk and Kretiv_3.5_release_checks.json. Version-only build 25 with dashboard 37 retained.
+
+## 5 December cat illustrations
+
+The local artwork folder is D:/Projects/Kretiv/Agency Database/ChatGPT/output/cat-variations-F0E100. It contains 16 transparent PNGs, the six-new-pose ZIP and the restored complete ZIP. The assets stay with the original project output. [Generation and verification scope](project-source-register.md#p41-cat-illustrations-and-evening-source-review)

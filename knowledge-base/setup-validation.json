@@ -994,5 +994,46 @@
     "website_main": "f8226a3ff43cbfb33f7f73bcb97ef1ebac4272d6",
     "website_tests_passed": 21,
     "website_live_visual_check": "outside scope"
+  },
+  "app_member_2026_12_05": {
+    "source": "P39",
+    "private_receipt": "outputs/Kretiv_Ishita_Account_Update_2026-12-05.json",
+    "service_tests": 65,
+    "profile_browser_widths": [
+      390,
+      1440
+    ],
+    "signed_dashboard": 37,
+    "web_login_live": true,
+    "owner_code_setup_required": true,
+    "physical_phone": "not verified",
+    "native_build": 24,
+    "native_update_live": true,
+    "cloudflare_builds": "both successful",
+    "unauthenticated_apk_access": "denied",
+    "same_signing_identity": true
+  },
+  "android_v3_5_patch": {
+    "source": "P40",
+    "version": "3.5",
+    "build": 25,
+    "dashboard": 37,
+    "unchanged_assets": 30,
+    "same_signing_identity": true,
+    "same_permissions": true,
+    "service_tests": 65,
+    "physical_phone": "not verified",
+    "private_receipt": "apps/document-studio/outputs/Kretiv_3.5_release_checks.json"
+  },
+  "repository_sync_2026_12_05_evening": {
+    "verified_website_remote": "34ccd6daebd9a36983e370e3809a518efd7cac66",
+    "website_scope": "source only",
+    "app_version": "3.5",
+    "native_build": 25,
+    "dashboard": 37,
+    "artwork_pngs_verified": 16,
+    "private_docs_main": "3489908d0f744bf7dfe76bf63754c287b704640a",
+    "private_design_main": "4b90464d42c2dcfdd776e696454d1a4fb65bfa28",
+    "combined_remote_visibility": "public at review"
   }
 }

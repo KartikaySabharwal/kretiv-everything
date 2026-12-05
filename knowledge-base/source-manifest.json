@@ -1208,6 +1208,118 @@
       "sha256": "2351d145c931fa758e353ca6a0435684f98a3f46f0e9796998b335dcf2b6251f",
       "source_record": "P38",
       "review": "5 December repository sync"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\Kretiv Agency Knowledge Base.md",
+      "bytes": 4764,
+      "sha256": "b63db67192c4bb88e6fdc791b5096ff922757245dc56b32589453ac2845c5e6a",
+      "review": "P39 additional app member; previous version preserved in version-history"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\project-source-register.md",
+      "bytes": 53373,
+      "sha256": "27df16a5a2e8d2d109078ab7d4e2823006eb7c3c714ecf21edfccf662918b9a2",
+      "review": "P39 additional app member; previous version preserved in version-history"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\asset-version-index.md",
+      "bytes": 18639,
+      "sha256": "a2ae52f0777568975fa958e191fedf00dff9ca3f2631f0f6821358423b4d29cd",
+      "review": "P39 additional app member; previous version preserved in version-history"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\maintenance.md",
+      "bytes": 24670,
+      "sha256": "94b1adfaa3310ca410ae91ed5c4dc048ddc2f7cf832e9905d24a604f2afe62f7",
+      "review": "P39 additional app member; previous version preserved in version-history"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\setup-validation.json",
+      "bytes": 51817,
+      "sha256": "17f0ab5b1a5ab7f5df9c89d2e6bf38dbc432a5cfabf63519c509576bb4d0744c",
+      "review": "P39 verified live account/profile release; private app binaries excluded from knowledge bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\apps\\document-studio\\work\\update-feed\\37.zip",
+      "bytes": 656141,
+      "sha256": "e1bdd28e3c59fa3710c2f5335650ad3b48cebd425e8c9a6c7ae5e3c261478eca",
+      "review": "P39 verified live account/profile release; private app binaries excluded from knowledge bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\apps\\document-studio\\outputs\\Kretiv_3.3.apk",
+      "bytes": 2845579,
+      "sha256": "a321e45d31611d1a2962bc1804ec8a6f61a547cf90f7d2b8058903d9b96f6523",
+      "review": "P39 verified live account/profile release; private app binaries excluded from knowledge bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\project-source-register.md",
+      "bytes": 54219,
+      "sha256": "70dd6a222dae6a314504b3bd49462929fda53188567b63de189c36828ca08a29",
+      "review": "P40 version-only Android patch; previous knowledge preserved; private binary excluded from bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\asset-version-index.md",
+      "bytes": 18892,
+      "sha256": "99bf0e02b3f345ba3f931c4a33671489a3a9c1458109c84eb647d8e769aeb43c",
+      "review": "P40 version-only Android patch; previous knowledge preserved; private binary excluded from bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\maintenance.md",
+      "bytes": 25014,
+      "sha256": "f9273e36fb009939bc95f6047fd5663c8dc3f7a2ab8d83e010ceee52155cf011",
+      "review": "P40 version-only Android patch; previous knowledge preserved; private binary excluded from bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\setup-validation.json",
+      "bytes": 52182,
+      "sha256": "d5d8756516c945042510d3931c269593d1f43cf03be4c38ff37bfd305fc1dad8",
+      "review": "P40 version-only Android patch; previous knowledge preserved; private binary excluded from bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\apps\\document-studio\\outputs\\Kretiv_3.5.apk",
+      "bytes": 2845579,
+      "sha256": "b06fa8606bee425152d20fa643d5b73ab6f31c91ec7957343d57947a20ccf53a",
+      "review": "P40 version-only Android patch; previous knowledge preserved; private binary excluded from bundle"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 5582,
+      "sha256": "9657e1608fa1d56911257a1efe11a08f7bd0765bc15f409864cd466f52413b73",
+      "source_record": "P41",
+      "review": "5 December evening repository sync"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 55226,
+      "sha256": "db929f036adfa0c490d98f1230f8cd8025d405fa38654f2a8e220de38aad2ab2",
+      "source_record": "P41",
+      "review": "5 December evening repository sync"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 19278,
+      "sha256": "0275bf8537a35f0639e687b81416aa730129ed865d9533b1283da82851197f66",
+      "source_record": "P41",
+      "review": "5 December evening repository sync"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 25459,
+      "sha256": "9d1826476cf4d6e51cc130fb897a43fd0542049ad76e59cbdde108adf26199f7",
+      "source_record": "P41",
+      "review": "5 December evening repository sync"
+    },
+    {
+      "source": "knowledge-base/website-implementation-2026-12-02.md",
+      "project_snapshot": "knowledge-base/website-implementation-2026-12-02.md",
+      "bytes": 9696,
+      "sha256": "e1fd0bbdfa862fbb5ee0cf4209e35386a139ed040278ad1bed55d68a50f49e9c",
+      "source_record": "P41",
+      "review": "5 December evening repository sync"
     }
   ],
   "chat_sources": [
@@ -1217,33 +1329,38 @@
       "checked_date": "2026-12-01"
     },
     {
-      "source": "Assign Kretiv team responsibilities · 01a231ac-6c67-7843-9ff0-73493e983704",
+      "source": "Assign Kretiv team responsibilities Ãƒâ€šÃ‚Â· 01a231ac-6c67-7843-9ff0-73493e983704",
       "source_record": "P20",
       "checked_date": "2026-12-01"
     },
     {
-      "source": "Update Kretiv repositories · 01a232d1-1c4b-76d0-94cf-d897506eacb1",
+      "source": "Update Kretiv repositories Ãƒâ€šÃ‚Â· 01a232d1-1c4b-76d0-94cf-d897506eacb1",
       "source_record": "P21",
       "checked_date": "2026-12-01"
     },
     {
-      "source": "Update Kretiv repositories · 01a232d1-1c4b-76d0-94cf-d897506eacb1",
+      "source": "Update Kretiv repositories Ãƒâ€šÃ‚Â· 01a232d1-1c4b-76d0-94cf-d897506eacb1",
       "source_record": "P33",
       "checked_date": "2026-12-02"
     },
     {
-      "source": "Lead Qualification System · 6b104795-5fe4-83ee-b9f8-e076a4c893c5",
+      "source": "Lead Qualification System Ãƒâ€šÃ‚Â· 6b104795-5fe4-83ee-b9f8-e076a4c893c5",
       "source_record": "P33",
       "checked_date": "2026-12-02"
     },
     {
-      "source": "Convert Letterhead PDF · 6b11a115-8190-83e8-97d1-6fde27f0a907",
+      "source": "Convert Letterhead PDF Ãƒâ€šÃ‚Â· 6b11a115-8190-83e8-97d1-6fde27f0a907",
       "source_record": "P38",
       "checked_date": "2026-12-05"
     },
     {
-      "source": "White Label Services Proposal · 6b116f57-8dcc-83e8-bc0d-69ee793e33b7",
+      "source": "White Label Services Proposal Ãƒâ€šÃ‚Â· 6b116f57-8dcc-83e8-bc0d-69ee793e33b7",
       "source_record": "P38",
+      "checked_date": "2026-12-05"
+    },
+    {
+      "source": "Generate more cat variations · 01a24643-3cb2-7812-8b42-433265c43d30",
+      "source_record": "P41",
       "checked_date": "2026-12-05"
     }
   ],

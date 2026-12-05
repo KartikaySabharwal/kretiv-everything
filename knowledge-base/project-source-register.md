@@ -426,3 +426,25 @@ The 3 December [Convert Letterhead PDF](https://chatgpt.com/c/6b11a115-8190-83e8
 In [White Label Services Proposal](https://chatgpt.com/c/6b116f57-8dcc-83e8-bc0d-69ee793e33b7), the user requested short separate process copy for businesses and entrepreneurs and for agencies. The agency draft describes handoff under the agency’s name. The drafts establish a preference for capability materials. Rates, niche, client engagement and sending remain unconfirmed.
 
 The dedicated website source was fast-forwarded and checked. Individual portfolios are attributable to the people whose work they show. Their assets remain in the site repository. Recent accessible Codex and ChatGPT messages were checked. Saved project attachments and live website behavior were outside the review.
+
+
+## P39 Additional app member
+
+5 December 2026. The user explicitly requested adding Ishita to the Kretiv application with a supplied work email. The account identity stays in the private application and implementation receipt. This establishes an app member, not a founder title, agency role or commercial authorization.
+
+The database member, exact server/PC/Android sign-in allowlists and shared task/chat/lead profile registry were updated. The live web sign-in recognizes the account and requires initial owner-generated code setup. Dashboard 37 is signed and live. Android 3.3/build 24 uses the existing signing identity. Release activation and physical-device coverage are recorded in the private receipt at outputs/Kretiv_Ishita_Account_Update_2026-12-05.json. Existing accounts and their keys were preserved. No secret code was generated or sent by the agent. Team profiles continue to share the existing workspace; no new access-isolation model is implied.
+
+
+## P40 Android v3.5 patch
+
+5 December 2026. The user requested a small app update numbered v3.5. This is a version-only Android release, build 25. Dashboard 37, all 30 bundled assets and Android permissions are unchanged. Package and signing identity match the preceding v3.3/build 24. No database migration, account reset or agency/commercial decision was made.
+
+All 65 service/release tests passed. The private release check receipt is apps/document-studio/outputs/Kretiv_3.5_release_checks.json; the signed package is alongside it as Kretiv_3.5.apk. Source publication: private kretiv-private-downloads main, commit 94cef3a. Live activation verification is recorded in that private receipt. Physical-phone installation remains unverified. The private app binaries and signing resources are excluded from the general knowledge bundle.
+
+## P41 Cat illustrations and evening source review
+
+The user asked for variants of the supplied cat sticker without the spinner, then specified Brand Yellow #F0E100 for its eyes. [Generate more cat variations, Codex chat 01a24643-3cb2-7812-8b42-433265c43d30.] Verified all 16 existing transparent PNGs and the six-file delivery archive. Rebuilt the missing 16-file download from the byte-matched PNGs. These are scoped social artwork in the local project output.
+
+The Document Studio chat confirms the signed v3.5 release and the owner setup step for the additional app member. The later app audit and plan were still pending when reviewed. No resulting implementation was confirmed. The newer dedicated website branch was read as source evidence. See [website check](website-implementation-2026-12-02.md#5-december--evening-source-check).
+
+Reviewed recent accessible Codex and ChatGPT project message items. Saved reassociated project attachments and live website behavior were outside this sync.

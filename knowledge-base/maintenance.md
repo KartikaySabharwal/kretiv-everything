@@ -252,3 +252,15 @@ Reconciled the local and installed skills with the verified GitHub baseline. Upd
 ### 5 December 2026 · Letterhead, capability copy and website record
 
 Verified the recovered Word master, updated both skills, and indexed the editable A4 letterhead. Recorded the dedicated website checkout and its passing tests. Refreshed the maintained knowledge and distributable bundles. [Source and validation](project-source-register.md#p38-letterhead-and-capability-copy)
+
+### 5 December 2026 · Additional app member
+
+Recorded P39 and archived the previous knowledge records. Updated the approved application member and shared profile registry. Service, PC-session, signed-bundle and isolated mobile/desktop profile checks passed. Owner-generated code setup and physical-phone sign-in remain user steps. Agency baseline and reusable skills are unchanged. Private account data and binaries are excluded from this knowledge bundle.
+
+### 5 December 2026 · Android v3.5 patch
+
+Recorded the user-requested version-only release in P40, archived previous records and refreshed the selected-source bundle. Bundled assets, permissions and signing identity match v3.3; 65 checks passed. Physical phone installation remains outside verification. No reusable agency skill changed.
+
+### 5 December 2026 · Evening repository sync
+
+Reconciled the additional member and Android v3.5 records into the local combined snapshot. Verified the newer website source head and restored the complete cat artwork download from existing originals. The two reusable skill packages and specialist repository editions matched their verified copies. [Source scope](project-source-register.md#p41-cat-illustrations-and-evening-source-review)

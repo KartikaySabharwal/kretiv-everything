@@ -36,3 +36,11 @@ Use D:/Projects/Kretiv/Agency Database/ChatGPT as the maintained workspace. The 
 - **Documents.** The standalone editable A4 letterhead was recovered from the earlier workspace and added to the maintained document index. The original artwork and editable body were verified in a two-page Word export. [Source and checks](knowledge-base/project-source-register.md#p38-letterhead-and-capability-copy)
 - **Capability copy.** Keep the short process for businesses and entrepreneurs separate from the agency-facing white-label version. This is a copy decision for capability materials. [Source and scope](knowledge-base/project-source-register.md#p38-letterhead-and-capability-copy)
 - **Website.** The dedicated private source includes a desktop-first presentation, vertical individual profiles and a local team editor. The profile material belongs to the individuals. [Source check](knowledge-base/website-implementation-2026-12-02.md#5-december--current-dedicated-site-source)
+
+- **App members.** The user added Ishita as a fourth app profile on 5 December. Initial sign-in requires owner code setup. This does not establish an agency role. [Scope and verification](knowledge-base/project-source-register.md#p39-additional-app-member)
+
+## 5 December evening sync
+
+- **Document Studio.** Android v3.5 (build 25) is a version-only release with dashboard 37 unchanged. The signed download and release checks passed. Physical installation remains unverified. [Release scope](knowledge-base/project-source-register.md#p40-android-v35-patch)
+- **Social artwork.** The cat variations use transparent PNGs without the spinner and with exact Brand Yellow eyes. The complete 16-file pack is restored in the project’s local output. [Asset record](knowledge-base/asset-version-index.md#5-december-cat-illustrations)
+- **Website source.** Dedicated private main has advanced since the earlier local test. The newer commit was verified as a source reference. [Source note](knowledge-base/website-implementation-2026-12-02.md#5-december--evening-source-check)
