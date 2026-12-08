@@ -448,3 +448,21 @@ The user asked for variants of the supplied cat sticker without the spinner, the
 The Document Studio chat confirms the signed v3.5 release and the owner setup step for the additional app member. The later app audit and plan were still pending when reviewed. No resulting implementation was confirmed. The newer dedicated website branch was read as source evidence. See [website check](website-implementation-2026-12-02.md#5-december--evening-source-check).
 
 Reviewed recent accessible Codex and ChatGPT project message items. Saved reassociated project attachments and live website behavior were outside this sync.
+
+## P42 Shared expense tracker
+
+5 December 2026. The user supplied a detailed Expense Tracker brief, requested an audit/plan before implementation, corrected the proposed access model with "no everyone there are admins", then approved implementation. The approved release covers all four existing app members as administrators. This is an application permission decision, not an agency title or client authorization.
+
+[Implementation and verified release](expense-tracker-2026-12-05.md). The original brief and private app/test artifacts remain in their original locations. Dashboard 38 and Android v3.6/build 26 are published through private application main and Cloudflare. Existing entity IDs, documents, login data and private storage are preserved. Physical-phone and signed-in live visual behavior remain unverified. Earlier P41's pending implementation status was accurate at that review and is superseded for this approved module by this record.
+
+## P43 Expense ledger connection repair
+
+8 December 2026. The user requested a functional expense tracker and clarified "currently the ledger is not connected". [Repair and verification](expense-ledger-repair-2026-12-08.md). Two reproduced deployed boundaries were repaired without changing financial records, credentials or schema. After the possible legacy website-chat settings impact was explained, the user authorized removing a stale reference to the deleted landing Worker so the private download service could deploy. Both services and signed dashboard 39 are live. The existing Android v3.6 APK is unchanged. This qualifies P42's earlier functional test coverage; no agency/commercial policy changed.
+
+## P44 Current pitch deck and Kiyo
+
+8 December 2026. The user supplied the pitch deck and named Kiyo as the new mascot team member, linking [Generate more cat variations](codex://threads/01a24643-3cb2-7812-8b42-433265c43d30). The nine-slide source and its nine PNG exports are byte-preserved in the [document archive](../kretiv-docs/pitch-deck/). All PDF pages were rendered and inspected. The pitch deck supplies the exact team titles, including Ishita Mishra as Co-Founder & CRM, and shows Kiyo in the illustration system. It does not assign signatory authority. Slide 8 contains six unattributed testimonials. Their provenance and permission were not supplied, so they are unverified as Kretiv client proof.
+
+The existing artwork includes 16 transparent sticker poses, 16 vectors in each editable format and four animation behaviors. Use black artwork with Brand Yellow #F0E100 eyes and the sticker border where supplied. [Assets](asset-version-index.md#kiyo-and-pitch-deck-files)
+
+Reviewed the recent Codex app and mascot messages. Signed dashboard 39 repairs the expense ledger and works with the existing Android v3.6 app. The repair record reports 81 passing checks and verified signed delivery. Physical-device microphone, camera and notification behavior remain unverified. [Expense ledger repair record](expense-ledger-repair-2026-12-08.md). No matching project chats appeared in the recent ChatGPT history list.

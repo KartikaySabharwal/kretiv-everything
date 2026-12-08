@@ -19,3 +19,10 @@ The source masters live in `D:/Projects/Kretiv/Agency Database/Documents/Kretiv 
 ## Standalone letterhead
 
 [Editable A4 Word letterhead](Kretiv-Letterhead-Template.docx). The full-page artwork repeats on each page. Type in the body and keep the letterhead clear.
+
+## Current agency pitch deck
+
+- [Pitch deck PDF](pitch-deck/Kretiv%20Pitchdeck.pdf)
+- [Nine slide PNGs](pitch-deck/Kretiv%20Pitchdeck%20PNG.zip)
+
+This is the original 8 December edition. Verify the authorship, affiliation and permission for the quotes on slide 8 before using them as Kretiv client proof.

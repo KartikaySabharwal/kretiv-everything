@@ -264,3 +264,15 @@ Recorded the user-requested version-only release in P40, archived previous recor
 ### 5 December 2026 · Evening repository sync
 
 Reconciled the additional member and Android v3.5 records into the local combined snapshot. Verified the newer website source head and restored the complete cat artwork download from existing originals. The two reusable skill packages and specialist repository editions matched their verified copies. [Source scope](project-source-register.md#p41-cat-illustrations-and-evening-source-review)
+
+### 5 December 2026 · Expense Tracker release
+
+Recorded P42 and preserved the preceding knowledge files/bundle before editing. Added the approved all-admin application scope, additive financial migrations, backend-only Gemini integration, shared ledger/offline queue and dashboard 38/native v3.6 release. Distinguished passing automated, SQL, live synthetic model and signed-download checks from unverified signed-in visuals and physical phone behavior. Retained prior versions and unchanged agency baseline/skills. Refreshed selected hashes, validation and the explicit-source knowledge bundle; private app and test payloads remain excluded.
+
+### 8 December 2026 · Expense ledger connection repair
+
+Preserved the previous knowledge and bundle before recording P43. Reproduced and repaired the live Workers redirect and sync-index contracts; recorded 81 tests, actual runtime coverage, live member/API/model checks and the signed dashboard patch. Recorded the failed obsolete-Worker binding deployment, automatic approval rejection, subsequent explicit user approval and successful final builds. Qualified the prior report without rewriting its historical outcome. Refreshed selected hashes, validation and the explicit-source bundle; agency skills, baseline, accounts and financial data are unchanged.
+
+### 8 December 2026 · Pitch deck, Kiyo and skill reinstall
+
+Rendered and reviewed the nine-slide deck, verified the submitted PNG archive, and recorded the team titles and testimonial clearance gap. Indexed Kiyo and checked the archive contents for the static, vector and animation formats. Reinstalled and validated both native skill packages. [Source and scope](project-source-register.md#p44-current-pitch-deck-and-kiyo)

@@ -1,6 +1,6 @@
 # Kretiv agency playbook
 
-Updated 5 December 2026 from confirmed Kretiv project decisions. Start with the current Agency-Baseline.md. Use the current project knowledge base and source register for originals and version status.
+Updated 8 December 2026 from confirmed Kretiv project decisions. Start with the current Agency-Baseline.md. Use the current project knowledge base and source register for originals and version status.
 
 ## Client documents
 
@@ -44,3 +44,7 @@ When asked for suggestions or drafts, identify one buyer need, the relevant offe
 ## Operations and expansion
 
 Use Kretiv's existing record for leads, document versions, tasks, owner and status. Track dates and duration from actual activity. Limit completion estimates to meaningful workstreams and link to supporting work. Chat, payments, roles, storage and backup implementation belong in a scoped product plan when requested. Keep external proof, business commitments and production permissions specific to the current project.
+
+## Agency pitch deck
+
+Use the 8 December deck for the current offer, audience, process and team copy. It presents Kretiv as a creative partner, with production formats including reels, podcast edits, carousels, ad creatives and motion graphics. Keep the white-label handoff under the agency’s name. Treat testimonial quotes as unverified until their authors, Kretiv affiliation and permission are established.

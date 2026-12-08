@@ -133,3 +133,16 @@ The reusable Word master is [Kretiv-Letterhead-Template.docx](../kretiv-docs/Kre
 ## 5 December cat illustrations
 
 The local artwork folder is D:/Projects/Kretiv/Agency Database/ChatGPT/output/cat-variations-F0E100. It contains 16 transparent PNGs, the six-new-pose ZIP and the restored complete ZIP. The assets stay with the original project output. [Generation and verification scope](project-source-register.md#p41-cat-illustrations-and-evening-source-review)
+
+## Expense Tracker, dashboard 38 and Android v3.6
+
+[P42](project-source-register.md#p42-shared-expense-tracker) and [implementation record](expense-tracker-2026-12-05.md). Editable masters: apps/document-studio/work. Private delivery artifacts: outputs/Kretiv_Expense_Tracker_Editable_Sources.zip, outputs/Kretiv_Expense_Tracker_PC_Patch.zip, outputs/Kretiv_Expense_Tracker_Release.json and apps/document-studio/outputs/Kretiv_3.6.apk. General knowledge includes only the implementation report and selected artifact hashes/locators. App binaries, live financial data, synthetic media fixtures and signing/API resources are excluded.
+
+## Expense ledger patch 39
+
+[P43](project-source-register.md#p43-expense-ledger-connection-repair) and [repair record](expense-ledger-repair-2026-12-08.md). Private artifacts: outputs/Kretiv_Expense_Ledger_Repair_39.json, outputs/Kretiv_Expense_Ledger_Patch_39.zip and outputs/Kretiv_Expense_Ledger_39_Editable_Sources.zip. Existing Android v3.6 APK is retained; dashboard 39 is the signed code update. Private payloads and screenshots remain outside the general bundle.
+
+## Kiyo and pitch deck files
+
+- [Current pitch deck PDF and PNG archive](../kretiv-docs/pitch-deck/) are byte-preserved exports from D:/Projects/Kretiv/Agency Database/Documents/Pitchdeck. Slide 8 quotes need verification before use as client proof.
+- [Kiyo SVG/EPS](../kretiv-design/assets/Kiyo/Kiyo-SVG-and-EPS.zip) and [Kiyo Lottie](../kretiv-design/assets/Kiyo/Kiyo-Lottie.zip) ship with the design skill. [Kiyo PNGs and MOVs](../brand-assets/kiyo/) are available in the maintained brand-assets folder. The original animation source and integration demo remain in D:/Projects/Kretiv/Branding/Cat.

@@ -1,12 +1,12 @@
 # Kretiv Visual Design Guideline
 
-Version 1.0 · 1 December 2026
+Version 1.1 · 8 December 2026
 
-[Identity](#identity) · [Colour](#colour) · [Type](#type) · [Website and product](#website-and-product) · [Social and campaigns](#social-and-campaigns) · [Documents, decks and print](#documents-decks-and-print) · [Review and sources](#review-and-sources)
+[Identity](#identity) · [Colour](#colour) · [Type](#type) · [Website and product](#website-and-product) · [Social and campaigns](#social-and-campaigns) · [Kiyo](#kiyo) · [Documents, decks and print](#documents-decks-and-print) · [Review and sources](#review-and-sources)
 
 ## Identity
 
-Kretiv is a creative media production agency. Make editing and post-production craft visible through the work itself. The visual identity combines a strong typographic hierarchy with a distinctly human mark. The supplied artwork does this with heavy black headlines, bright yellow fields, cropped handwriting, monochrome cutouts and a signature wordmark. The client pack uses the same identity at a quieter intensity through yellow letterhead, a faint watermark and clear text.
+Kretiv is a creative content agency and creative partner for businesses, entrepreneurs and agencies. Make editing and post-production craft visible through the work itself. The visual identity combines a strong typographic hierarchy with a distinctly human mark. The supplied artwork does this with heavy black headlines, bright yellow fields, cropped handwriting, monochrome cutouts and a signature wordmark. The client pack uses the same identity at a quieter intensity through yellow letterhead, a faint watermark and clear text.
 
 Use **Kretiv** in running text and **“we create kretiv.”** for the standalone sign-off. Preserve the supplied punctuation and arrangement inside existing lockups. Keep the sign-off short and optional when the wordmark already identifies the brand.
 
@@ -91,11 +91,16 @@ On an existing screen, preserve the design system and map roles before introduci
 
 Example composition: a tonal mark on yellow, a three-line black headline, one grayscale cutout below or beside it, and a small original lockup in clear space. Carry the type scale and palette to subsequent slides while changing layouts to suit their role in the story.
 
+## Kiyo
+
+Kiyo is Kretiv’s black-cat mascot. Keep the black silhouette, Brand Yellow #F0E100 eyes and the white outline where the sticker artwork uses it. The current set uses plain foreheads. The deck uses Kiyo beside selected headings and the closing invitation. Give the character room and keep type legible. Use the [editable SVG/EPS set](../assets/Kiyo/Kiyo-SVG-and-EPS.zip) for static artwork or the [Lottie pack](../assets/Kiyo/Kiyo-Lottie.zip) for animation. Keep nonessential motion optional and preserve a static pose for reduced motion.
+
 ## Documents, decks and print
 
 | File family | Visual treatment |
 |---|---|
 | Client Pack | Use the supplied full-page A4 `LetterHead.pdf` on every page when producing this approved pack. The current masters use 20 mm side margins, around 44 mm top clearance and 11 pt Aptos body. Keep the protected letterhead, footer and watermark zones readable |
+| Pitch deck | The 8 December deck uses a 16:9 format, yellow cover, oversized black headings on yellow highlights, a pale watermark on light interior slides, and Kiyo accents. Preserve the supplied hierarchy and use confirmed team titles and cleared proof |
 | Agency Guide | Clear section or page titles, short opening summaries and occasional pale-yellow callouts. The current Word master uses Aptos styles, and its PDF export embeds Aptos with Calibri Bold headings |
 | NDAs and agreements | Use clear numbered clauses and editable fields. Keep signature blocks together and allow space for them on the page. Follow the current template styling |
 | Onboarding and thank-you letters | Use a human title, concise body and a clear next-step or handover block |

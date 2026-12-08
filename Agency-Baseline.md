@@ -13,3 +13,7 @@ Kretiv is planning its first engagements. There are no current clients or comple
 Use Kretiv's own decisions and evidence for positioning, prospect suggestions, plans and proof. The founder's past work belongs to separate organisations and stays outside Kretiv's operating knowledge and portfolio. Give recommendations when asked, and obtain explicit authorization before acting on behalf of the agency.
 
 This baseline supersedes earlier descriptions, portfolio assumptions and acquisition priorities.
+
+## Team and brand character
+
+Kiyo is Kretiv's black-cat mascot and a playful member of the team. Use the [agency knowledge base](Kretiv%20Agency%20Knowledge%20Base.md) for the current pitch deck and named team roles.
