@@ -1,0 +1,16 @@
+# Kretiv's website voice
+
+Reviewed 9 December 2026 from the site checkout at `C:/Users/karti/OneDrive/Desktop/Kretiv/Kretiv`, at local HEAD `7c2cf35`. The checked-in `site.json` and local build's `dist/site.json` matched byte for byte. That snapshot drives the local rendered content when mounted. Read it with the relevant copy in `index.html`, selected concept copy in `content.js`, and `kiyo-system.js` for mascot register. This is a voice reference dated to the local source. It does not establish production deployment or company claims.
+
+| Surface | What the source does | How to carry it into new work |
+| --- | --- | --- |
+| Home | The wordmark carries most of the branding. “Ideas deserve a good edit.” is a short opinion with plain explanatory copy nearby. | Use a confident line with a clear idea. Give it room. Follow it with an ordinary sentence when the reader needs context. |
+| Identity | Speaks directly about deciding what to say, turning it into content and getting it ready for where people will see it. | Use active verbs and speak to a real reader. Talk about the creative choice or what the work does in terms people already use. |
+| Services | “The good stuff we do” lowers the formality. The cards speak separately to brands, people and agencies. | Describe the outcome or task in the buyer's language. Use Kretiv's real scope in detail where it matters. |
+| Approach | Uses a provocative question and emphatic, cheeky cards for one high-personality part of the site. | Save cheek for pieces that can carry it. Take the clarity and conviction from this surface. A provocative device loses its effect when recycled across the feed or used against a cold prospect. |
+| Work | Short concept titles create a mood. Longer copy explains the choices in type, motion or story. The work section labels concept placeholders. | When invited to write creatively, let imagery or cadence carry an idea, then supply the precise detail the reader needs. Label original concepts and distinguish them from cleared case studies. |
+| Contact and Kiyo | “Kiyo says let’s connect” leads into a fill-in-the-blanks brief. The assistant voice is curious and concise, with gentle humour and clear help. | Make the next step concrete and easy. Keep Kiyo's warmth and light playfulness on mascot surfaces. Use the actual sender's voice in email, proposals, apologies and operational updates. |
+
+The constant is directness and care for the reader. Tone can range from quiet to playful or pointed. Keep wit dry and sparing, and let the material set the rhythm. A serious update may use compact, neutral paragraphs. An editorial piece may sustain a scene or a longer thought. Use the brand's wording as evidence of how it sounds. Reuse a specific line only when the brief calls for that line or an approved sign-off.
+
+The website activity record contains an unapproved LinkedIn draft. Site concept descriptions and individual portfolios are useful for observing editorial style. Unattributed testimonial copy, demo labels and portfolio records cannot establish Kretiv client work or performance. Resolve any disagreement with the maintained agency baseline and applicable accepted or approved record. Use current source checks for contacts, biographies, scope and rights.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kretiv Writing"
+  short_description: "Research, write, co-author and edit in Kretiv voice"
+  default_prompt: "Use $kretiv-writing with $kretiv. Write for this reader and brief, with a fresh idea and the right voice."

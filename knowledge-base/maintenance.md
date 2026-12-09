@@ -6,7 +6,7 @@ Maintain this record during future Kretiv work when a new material source or exp
 2. Classify new information as an explicit Kretiv decision, accepted engagement term, draft, proposal/advice, implementation report, verified outcome, historical reference or unresolved conflict. Capture the original link/path, message/date, and exact scope of what it establishes in the project source register.
 3. Summarise each substantive new source and index its originals, editable masters, exports and revisions in the asset/version index. Keep confidential payloads in their original private source. Add a selected original hash to the manifest when version identity matters.
 4. Update the relevant knowledge-base section. Preserve old terms with their source and scope. Do not resolve CC01/PB01 billing/advance uncertainty, client acceptance, rights or capacity by inference. Mark replaced local versions separately from accepted client editions.
-5. Update `kretiv` only when context is confirmed and reusable. Keep one concise project-context reference and maintain its foundation/playbook alongside it so a stale upstream preference cannot override newer decisions. Keep the original `foundation/` snapshot unchanged. Use `kretiv-design` for visual rules; preserve established surface/template exceptions. A meeting recommendation or one-off quote should not become global policy. Keep `agents/openai.yaml` consistent and preserve automatic discovery.
+5. Update `kretiv` only when context is confirmed and reusable. Keep one concise project-context reference and maintain its foundation/playbook alongside it so a stale upstream preference cannot override newer decisions. Keep the original `foundation/` snapshot unchanged. Use the latest `kretiv-writing` package for writing guidance alongside `kretiv`. Use `kretiv-design` for visual rules and preserve established surface and template choices. A meeting recommendation or one-off quote should not become global policy. Keep `agents/openai.yaml` consistent and preserve automatic discovery.
 6. Validate with `python -X utf8 C:/Users/karti/.codex/skills/.system/skill-creator/scripts/quick_validate.py <skill-folder>`. Verify relative links, arithmetic, source attribution, required package files and that no credentials/payment details/signatures/private contacts entered the general guidance. If deliberately updating the native copy, verify its four required files and any added reference match the project package.
 7. Refresh the source manifest and setup-validation report after checks, preserving prior source versions/hashes when they change. Rebuild the knowledge-base bundle from an explicit list of maintained sources and skill assets; exclude private client/app payloads, credentials, build outputs, publication checkouts and nested history archives. Record the date, changes, conflicts and coverage below. Report saved locations and unresolved decisions. Ask before outreach, publication, signing or client commitments.
 
@@ -316,3 +316,20 @@ Archived the previous maintained records. Verified the original personality guid
 ### 9 December 2026 · Client Pack edition reconciliation
 
 Archived the preceding index and knowledge records. Matched eight reusable Word files to their Agency Database masters, checked the edition differences and verified both pitch deck exports. Recorded the project-specific paperwork as pending status verification. [Document reconciliation](project-source-register.md#p54-client-pack-editions-and-project-paperwork)
+
+
+### 9 December 2026 · Kretiv Writing skill
+
+Recorded P55, its source coverage, installed skill and first realistic writing test. Preserved the preceding maintained records. Updated the source manifest and validation record and included the skill's six files in the selected-source bundle. [Writing skill](project-source-register.md#p55-kretiv-writing-skill)
+
+### 9 December 2026 · Context-led Kretiv Writing upgrade
+
+Recorded P56, the user-confirmed writing brief and buyer-fit scope, expanded research and draft comparison. Preserved the previous project and installed skill and knowledge records. Refreshed the skill source hashes, validation record and selected-source bundle. [Scope and comparison](project-source-register.md#p56-context-led-kretiv-writing-upgrade)
+
+### 9 December 2026 · Kretiv Writing voice and range
+
+Recorded P57, local website language and source provenance, broader writing research, the mandatory Kretiv companion, and the draft comparisons and holdout. Preserved the previous installed and project skill and knowledge records. Refreshed the source hashes, validation record and selected-source bundle. [Scope and checks](project-source-register.md#p57-kretiv-writing-voice-and-range)
+
+### 10 December 2026 · Writing package in the combined repository
+
+Validated all three skill packages and verified that their installed files match the maintained copies. Added the writing package, routing instructions and source record to the combined checkout and refreshed its knowledge bundle. Verified the dedicated website source revision and both specialist repository heads. The existing daily sync now includes Kretiv Writing. [Coverage](project-source-register.md#p58-writing-skill-repository-sync)

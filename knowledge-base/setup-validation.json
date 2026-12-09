@@ -32,6 +32,28 @@
         "assets/Kiyo/Kiyo-Lottie.zip": "d9ef54c94daceaa881ed86a09395da54c46b0bf456e2012a19e198fcdf2a93f4",
         "assets/Kiyo/Kiyo-SVG-and-EPS.zip": "683a4c7d8a89dd4ca138b7d1b2f171bdc4d14ca355661f405682198ef0d5a7be"
       }
+    },
+    "kretiv-writing": {
+      "review_date": "2026-12-09",
+      "native_path": "C:\\Users\\karti\\.codex\\skills\\kretiv-writing",
+      "project_and_native_match": true,
+      "validation": "Frontmatter, internal links, companion skill paths and instructions, discovery configuration, project/installed byte equality and source bundle passed.",
+      "implicit_invocation_configured": true,
+      "live_auto_discovery_tested": false,
+      "behavioral_check": "Three independent matched explicit-invocation briefs met core topic, length, clearance and memo requirements in both versions. Two holdout prompts passed on Kiyo/agency register and limited rewriting, and four simulated routing cases matched. Final anti-repetition wording addresses observed carryover in editorial shape; live auto-selection and performance not tested. Final focused rerun changed to an observational treatment and a detail-led ending.",
+      "sha256": {
+        "SKILL.md": "e5f4f12dd6de92b30e829423496be93679e638ddd85f1e8f38a6fe1cf60fff00",
+        "agents/openai.yaml": "9b6dc98d6cb677d17e3f0de4abd9c5cae5cd6c7d0e82d999b1d0e65ea09e425f",
+        "references/coauthoring-and-evaluation.md": "b4c0dced20ea3c98df697af927e54c501782eca1a93e47a305efb36074d6af4d",
+        "references/creative-craft.md": "2fb344621b0cfad8a5664acb686a2a568228e45d6238da78b1732e1665b533f0",
+        "references/email.md": "be860c75fdd1b66d814fb2bdf48064fa2188bfa03f8c2eb734ea16fd20904d09",
+        "references/kretiv-grounding.md": "f5563784d843182cef20e1fc52044949a2b2074d6540b4a3c9cda4cd6c7da629",
+        "references/research.md": "bb144fd0ae410397f5dcb9336fe6efe8c7a09712783ff5ba56b90d4d8407a5db",
+        "references/social-and-blogs.md": "99904f3d8a53bb4bc168592e65e8899ae467bcd4c80d4c5b15c8916439912bf6",
+        "references/website-voice.md": "ec82551baf80ef9f521210f4ac16ce6e0658877666af1622483ee8d2eaa91d51"
+      },
+      "prior_record": "knowledge-base/version-history/2026-12-09-before-kretiv-writing-voice-upgrade.zip",
+      "quick_validate": "passed for project and native"
     }
   },
   "file_links_checked": 169,
@@ -1630,5 +1652,14 @@
     "deck_export_hash_matches": 2,
     "agency_guide_archived_master_match": true,
     "engagement_execution": "unverified"
+  },
+  "repository_sync_2026_12_10": {
+    "source_record": "P58",
+    "writing_files": 9,
+    "website_source_commit": "8eb15e25348b4f8fdd69519c25a89c17dda38570",
+    "docs_main": "575ec80a909ad02cf73b416048d39a8242c2befe",
+    "design_main": "93ed6bb1817abefdad0478433a05092864874322",
+    "combined_visibility_at_review": "public",
+    "writing_in_daily_sync": true
   }
 }

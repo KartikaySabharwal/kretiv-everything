@@ -63,3 +63,7 @@ Private main advanced to 34ccd6d. GitHub lists changes to the site data and edit
 ## 9 December · Redesign source
 
 Private main was verified at 38ef5b8. It includes the earlier source snapshot at 7c2cf35, for which the website chat reports 75 passing tests, typecheck and build. The later commit changes presentation, approach cards, testimonials and portfolio source. Those tests are attributed to the earlier commit. The current sync verified source history. Live hosting and the latest visual behavior remain unverified. [Current repository commit](https://github.com/KartikaySabharwal/kretiv-site/commit/38ef5b86b93037b851d2550d97a0e2d557ac2115)
+
+## 10 December · Startup recovery source
+
+The private website's default branch advanced to 8eb15e2. The two latest commits address loading and startup recovery. The reviewed change set covers the main app, HTML, public CMS code, stylesheet and startup-loading tests. Live deployment and test results for this commit remain unverified. [Source commit](https://github.com/KartikaySabharwal/kretiv-site/commit/8eb15e25348b4f8fdd69519c25a89c17dda38570)

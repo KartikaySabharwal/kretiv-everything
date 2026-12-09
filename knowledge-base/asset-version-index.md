@@ -202,3 +202,20 @@ The [workspace copy](../Kiyo-Personality-Guide.md) matches the master in D:/Proj
 ## 9 December Client Pack reconciliation
 
 The [document index](../kretiv-docs/README.md) lists six updated Word editions, a blank Client Pack letterhead, the About working draft and the archived Agency Guide. The source masters remain in D:/Projects/Kretiv/Agency Database/Documents/Kretiv Client Pack. Separate project-specific paperwork is indexed by its status in the [source register](project-source-register.md#p54-client-pack-editions-and-project-paperwork).
+
+
+## Kretiv Writing skill
+
+The [project skill](../kretiv-writing/SKILL.md) is the editable master. Its installed copy is at C:/Users/karti/.codex/skills/kretiv-writing. The two copies include email, social and blog, Kretiv source, and research references, plus the Codex discovery entry. [Source and checks](project-source-register.md#p55-kretiv-writing-skill)
+
+### Context-led Kretiv Writing upgrade
+
+The [current skill](../kretiv-writing/SKILL.md) includes the [capability map](../kretiv-writing/references/kretiv-grounding.md), [creative craft reference](../kretiv-writing/references/creative-craft.md) and updated email, channel and research references. The previous editable files and record versions are in the local version-history backup. [Scope and comparison](project-source-register.md#p56-context-led-kretiv-writing-upgrade)
+
+### Kretiv Writing voice and range
+
+The [current skill](../kretiv-writing/SKILL.md) now includes [website voice notes](../kretiv-writing/references/website-voice.md) from the local source checkout and a [co-authoring and evaluation reference](../kretiv-writing/references/coauthoring-and-evaluation.md). P57 records the source coverage, tested behaviour and prior-version backup. [Scope and checks](project-source-register.md#p57-kretiv-writing-voice-and-range)
+
+## 10 December writing package
+
+The [Kretiv Writing folder](../kretiv-writing/) includes its entry point, Codex metadata and seven drafting references. The project and installed copies match by SHA-256. The combined knowledge bundle includes the package. [Repository scope](project-source-register.md#p58-writing-skill-repository-sync)

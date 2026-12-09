@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-09",
+  "review_date": "2026-12-10",
   "timezone": "Asia/Calcutta",
   "entries": [
     {
@@ -2015,6 +2015,296 @@
       "sha256": "afc69e7e0d5af783222aa81f87d2ab0fc5eb4c0e7f69c9ebde58768794bf4364",
       "source_record": "P54",
       "review": "9 December Client Pack edition reconciliation"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\SKILL.md",
+      "project_snapshot": "kretiv-writing\\SKILL.md",
+      "bytes": 3528,
+      "sha256": "249b7d6fb0a934e9ea487e26c69dca8d18b3edc9a9804c74416539f8c7e9ef0e",
+      "review": "P55 writing skill authoring, reference review and installed-copy matching"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\agents\\openai.yaml",
+      "project_snapshot": "kretiv-writing\\agents\\openai.yaml",
+      "bytes": 249,
+      "sha256": "ae72165ae67630bea1f6a1f71758ded69d288d74bab5c7dc2340d102c00e7215",
+      "review": "P55 writing skill authoring, reference review and installed-copy matching"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\kretiv-grounding.md",
+      "project_snapshot": "kretiv-writing\\references\\kretiv-grounding.md",
+      "bytes": 4020,
+      "sha256": "5a211cd73fd0dc55896b193f47cc5c75def41bb37c75be72345bca08390ad278",
+      "review": "P55 writing skill authoring, reference review and installed-copy matching"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\email.md",
+      "project_snapshot": "kretiv-writing\\references\\email.md",
+      "bytes": 4195,
+      "sha256": "b33ea23129d12d4105551d3e0787f4648861821d72161c8162b11622a66011cf",
+      "review": "P55 writing skill authoring, reference review and installed-copy matching"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\social-and-blogs.md",
+      "project_snapshot": "kretiv-writing\\references\\social-and-blogs.md",
+      "bytes": 3627,
+      "sha256": "281b601e69f0bf5eb71b8d40f3e18ecd9c9807146335a5e4fa3ce20bc1a5b57d",
+      "review": "P55 writing skill authoring, reference review and installed-copy matching"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\research.md",
+      "project_snapshot": "kretiv-writing\\references\\research.md",
+      "bytes": 2914,
+      "sha256": "ec8a464c7bf0563ce64a3a76084a68ac8ae09c4641f2c470ac6e9d3a645498e5",
+      "review": "P55 writing skill authoring, reference review and installed-copy matching"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\agents\\openai.yaml",
+      "project_snapshot": "kretiv-writing\\agents\\openai.yaml",
+      "bytes": 275,
+      "sha256": "b971564210462fbabdb75c66f4a8049264d9ecb687b2ad6c65e42a7f601f5891",
+      "review": "P56 context-led writing upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\creative-craft.md",
+      "project_snapshot": "kretiv-writing\\references\\creative-craft.md",
+      "bytes": 3169,
+      "sha256": "0ec6c86137a0e76adac4d5ac8b9c91826bb4725a55ddd57725dc8c955dc288bc",
+      "review": "P56 context-led writing upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\email.md",
+      "project_snapshot": "kretiv-writing\\references\\email.md",
+      "bytes": 5582,
+      "sha256": "4bd5b6d5282f3c7169cde0a4003496c5a77a025df1f068a2f05b1029c5ba4c22",
+      "review": "P56 context-led writing upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\kretiv-grounding.md",
+      "project_snapshot": "kretiv-writing\\references\\kretiv-grounding.md",
+      "bytes": 5562,
+      "sha256": "aa59627e3a619580358d2345e6384c7509afed03050f7e9e90e6c2b4fffde750",
+      "review": "P56 context-led writing upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\research.md",
+      "project_snapshot": "kretiv-writing\\references\\research.md",
+      "bytes": 4282,
+      "sha256": "bf16f53ae1fb339c10009acd4e2ef25f6032bfba86ba674c207a7f27cfbc6544",
+      "review": "P56 context-led writing upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\social-and-blogs.md",
+      "project_snapshot": "kretiv-writing\\references\\social-and-blogs.md",
+      "bytes": 4361,
+      "sha256": "52371ff988a3de5032f1217e59106d5a47655243e7e4621c38ef4b587e81a3f3",
+      "review": "P56 context-led writing upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\SKILL.md",
+      "project_snapshot": "kretiv-writing\\SKILL.md",
+      "bytes": 4200,
+      "sha256": "20866031c23ac4dde5a4ff5efc607bca8390004fb436480bf012b8e9e63c7b4a",
+      "review": "P56 context-led writing upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Desktop\\Kretiv\\Kretiv\\site.json",
+      "bytes": 44238,
+      "sha256": "d3946443d7a8a0bee22020c69d20f4f9545c376c2c6eb6c9d7a109f057802b2b",
+      "review": "P57 local website voice evidence, HEAD 7c2cf35. Source stays in website checkout."
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Desktop\\Kretiv\\Kretiv\\index.html",
+      "bytes": 13280,
+      "sha256": "63e9a1c085d99aba8bb8778969393559cec9c597174a5c7f172fcaf06d005799",
+      "review": "P57 local website voice evidence, HEAD 7c2cf35. Source stays in website checkout."
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Desktop\\Kretiv\\Kretiv\\content.js",
+      "bytes": 4809,
+      "sha256": "8b6762691734bb150972006e4bf8ca02d0dd92c084939c52eea53a7b9176f0c7",
+      "review": "P57 local website voice evidence, HEAD 7c2cf35. Source stays in website checkout."
+    },
+    {
+      "source": "C:\\Users\\karti\\OneDrive\\Desktop\\Kretiv\\Kretiv\\kiyo-system.js",
+      "bytes": 2651,
+      "sha256": "a8b6b1c2f0e33fdab9365fae34183a66bed245c6daae18fe54a9b80b82211bcc",
+      "review": "P57 local website voice evidence, HEAD 7c2cf35. Source stays in website checkout."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\agents\\openai.yaml",
+      "project_snapshot": "kretiv-writing\\agents\\openai.yaml",
+      "bytes": 246,
+      "sha256": "9b6dc98d6cb677d17e3f0de4abd9c5cae5cd6c7d0e82d999b1d0e65ea09e425f",
+      "review": "P57 writing voice and range upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\coauthoring-and-evaluation.md",
+      "project_snapshot": "kretiv-writing\\references\\coauthoring-and-evaluation.md",
+      "bytes": 3052,
+      "sha256": "b4c0dced20ea3c98df697af927e54c501782eca1a93e47a305efb36074d6af4d",
+      "review": "P57 writing voice and range upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\creative-craft.md",
+      "project_snapshot": "kretiv-writing\\references\\creative-craft.md",
+      "bytes": 4423,
+      "sha256": "2fb344621b0cfad8a5664acb686a2a568228e45d6238da78b1732e1665b533f0",
+      "review": "P57 writing voice and range upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\email.md",
+      "project_snapshot": "kretiv-writing\\references\\email.md",
+      "bytes": 6172,
+      "sha256": "be860c75fdd1b66d814fb2bdf48064fa2188bfa03f8c2eb734ea16fd20904d09",
+      "review": "P57 writing voice and range upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\kretiv-grounding.md",
+      "project_snapshot": "kretiv-writing\\references\\kretiv-grounding.md",
+      "bytes": 6495,
+      "sha256": "f5563784d843182cef20e1fc52044949a2b2074d6540b4a3c9cda4cd6c7da629",
+      "review": "P57 writing voice and range upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\research.md",
+      "project_snapshot": "kretiv-writing\\references\\research.md",
+      "bytes": 6704,
+      "sha256": "bb144fd0ae410397f5dcb9336fe6efe8c7a09712783ff5ba56b90d4d8407a5db",
+      "review": "P57 writing voice and range upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\social-and-blogs.md",
+      "project_snapshot": "kretiv-writing\\references\\social-and-blogs.md",
+      "bytes": 5286,
+      "sha256": "99904f3d8a53bb4bc168592e65e8899ae467bcd4c80d4c5b15c8916439912bf6",
+      "review": "P57 writing voice and range upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\references\\website-voice.md",
+      "project_snapshot": "kretiv-writing\\references\\website-voice.md",
+      "bytes": 3281,
+      "sha256": "ec82551baf80ef9f521210f4ac16ce6e0658877666af1622483ee8d2eaa91d51",
+      "review": "P57 writing voice and range upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\kretiv-writing\\SKILL.md",
+      "project_snapshot": "kretiv-writing\\SKILL.md",
+      "bytes": 3764,
+      "sha256": "e5f4f12dd6de92b30e829423496be93679e638ddd85f1e8f38a6fe1cf60fff00",
+      "review": "P57 writing voice and range upgrade; prior skill and knowledge records preserved in the 9 December version-history backup."
+    },
+    {
+      "source": "AGENTS.md",
+      "project_snapshot": "AGENTS.md",
+      "bytes": 4006,
+      "sha256": "20c4694202450abf28ca036912442e3cdcdabbc90fc401d097e3eb7c7da01f7a",
+      "source_record": "P58",
+      "review": "10 December repository update"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 73996,
+      "sha256": "d306f9f13d30e2b5f03d04d64520fab398b0611febf81f4016b6853a0ca456ec",
+      "source_record": "P58",
+      "review": "10 December repository update"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 31038,
+      "sha256": "e6154615ade4b8188f6e74282a3aef0b7e99802a21a9ec71d100f6149fe5d892",
+      "source_record": "P58",
+      "review": "10 December repository update"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 34401,
+      "sha256": "4917f4bdd56c02cb82419faa2f420dc362439c1b66354c8411c34502b9bb3f12",
+      "source_record": "P58",
+      "review": "10 December repository update"
+    },
+    {
+      "source": "knowledge-base/website-implementation-2026-12-02.md",
+      "project_snapshot": "knowledge-base/website-implementation-2026-12-02.md",
+      "bytes": 10725,
+      "sha256": "4682d30b7791383b4d09932c3084dd1563c7140a89dc8006d7ca59c356e67efb",
+      "source_record": "P58",
+      "review": "10 December repository update"
+    },
+    {
+      "source": "kretiv-writing/SKILL.md",
+      "project_snapshot": "kretiv-writing/SKILL.md",
+      "bytes": 3764,
+      "sha256": "e5f4f12dd6de92b30e829423496be93679e638ddd85f1e8f38a6fe1cf60fff00",
+      "source_record": "P58",
+      "review": "10 December repository update"
+    },
+    {
+      "source": "kretiv-writing/agents/openai.yaml",
+      "project_snapshot": "kretiv-writing/agents/openai.yaml",
+      "bytes": 246,
+      "sha256": "9b6dc98d6cb677d17e3f0de4abd9c5cae5cd6c7d0e82d999b1d0e65ea09e425f",
+      "source_record": "P58",
+      "review": "10 December repository update"
+    },
+    {
+      "source": "kretiv-writing/references/coauthoring-and-evaluation.md",
+      "project_snapshot": "kretiv-writing/references/coauthoring-and-evaluation.md",
+      "bytes": 3052,
+      "sha256": "b4c0dced20ea3c98df697af927e54c501782eca1a93e47a305efb36074d6af4d",
+      "source_record": "P58",
+      "review": "10 December repository update"
+    },
+    {
+      "source": "kretiv-writing/references/creative-craft.md",
+      "project_snapshot": "kretiv-writing/references/creative-craft.md",
+      "bytes": 4423,
+      "sha256": "2fb344621b0cfad8a5664acb686a2a568228e45d6238da78b1732e1665b533f0",
+      "source_record": "P58",
+      "review": "10 December repository update"
+    },
+    {
+      "source": "kretiv-writing/references/email.md",
+      "project_snapshot": "kretiv-writing/references/email.md",
+      "bytes": 6172,
+      "sha256": "be860c75fdd1b66d814fb2bdf48064fa2188bfa03f8c2eb734ea16fd20904d09",
+      "source_record": "P58",
+      "review": "10 December repository update"
+    },
+    {
+      "source": "kretiv-writing/references/kretiv-grounding.md",
+      "project_snapshot": "kretiv-writing/references/kretiv-grounding.md",
+      "bytes": 6495,
+      "sha256": "f5563784d843182cef20e1fc52044949a2b2074d6540b4a3c9cda4cd6c7da629",
+      "source_record": "P58",
+      "review": "10 December repository update"
+    },
+    {
+      "source": "kretiv-writing/references/research.md",
+      "project_snapshot": "kretiv-writing/references/research.md",
+      "bytes": 6704,
+      "sha256": "bb144fd0ae410397f5dcb9336fe6efe8c7a09712783ff5ba56b90d4d8407a5db",
+      "source_record": "P58",
+      "review": "10 December repository update"
+    },
+    {
+      "source": "kretiv-writing/references/social-and-blogs.md",
+      "project_snapshot": "kretiv-writing/references/social-and-blogs.md",
+      "bytes": 5286,
+      "sha256": "99904f3d8a53bb4bc168592e65e8899ae467bcd4c80d4c5b15c8916439912bf6",
+      "source_record": "P58",
+      "review": "10 December repository update"
+    },
+    {
+      "source": "kretiv-writing/references/website-voice.md",
+      "project_snapshot": "kretiv-writing/references/website-voice.md",
+      "bytes": 3281,
+      "sha256": "ec82551baf80ef9f521210f4ac16ce6e0658877666af1622483ee8d2eaa91d51",
+      "source_record": "P58",
+      "review": "10 December repository update"
     }
   ],
   "chat_sources": [

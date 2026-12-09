@@ -108,3 +108,8 @@ The supplied poses remain the basis for new motion. The latest walk, jump, nose 
 ## Client Pack editions
 
 The document index now points to the six updated Word templates and letters, the alternate blank letterhead and the About working draft. The pitch deck remains the current agency presentation. [Document index](kretiv-docs/README.md) · [Source and verification](knowledge-base/project-source-register.md#p54-client-pack-editions-and-project-paperwork)
+
+
+## Kretiv Writing
+
+Use the [Kretiv Writing skill](kretiv-writing/SKILL.md) with the Kretiv agency skill to research, draft, co-author and revise writing. It draws on the current agency knowledge and website voice, checks new topics against recent drafts, and handles editorial, sales, social, web, operational and longer-document work. [Source and verification](knowledge-base/project-source-register.md#p57-kretiv-writing-voice-and-range)

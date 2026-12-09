@@ -1,6 +1,6 @@
 # kretiv-everything
 
-Kretiv Backend project snapshot, updated 2 December 2026. Internal working knowledge, reusable skills, brand guidance, client document drafts and supporting repair scripts.
+Kretiv Backend project snapshot, updated 10 December 2026. Internal working knowledge, reusable skills, brand guidance, client document drafts and supporting repair scripts.
 
 The maintained source is `D:/Projects/Kretiv/Agency Database/ChatGPT/`. Use [kretiv-docs](https://github.com/KartikaySabharwal/kretiv-docs) for the Client Pack index and [kretiv-design-skills](https://github.com/KartikaySabharwal/kretiv-design-skills) for the design package. [Repository routing and current source coverage](knowledge-base/project-source-register.md#p21-repository-routing-and-daily-sync)
 
@@ -16,18 +16,19 @@ The maintained source is `D:/Projects/Kretiv/Agency Database/ChatGPT/`. Use [kre
 | Folder or file | Purpose |
 |---|---|
 | `kretiv/` | Agency skill, foundation, playbook, current project context and Codex UI metadata |
-| `kretiv-design/` | Design skill, editable visual guideline and supplied Black/Lemon SVGs |
+| [`kretiv-design/`](kretiv-design/SKILL.md) | Design skill, visual guideline and Kiyo artwork |
+| [`kretiv-writing/`](kretiv-writing/SKILL.md) | Writing, research, co-authoring and revision guidance |
 | `Kretiv - Visual Design Guideline.pdf` | Visual guideline for websites, app UI, social, print and documents |
-| `kretiv-docs/` | All eight current Client Pack files: Agency Guide Word/PDF, Client Services Agreement, Client NDA, Freelance Agreement, Freelancer NDA, Onboarding and Welcome Letter, Thank-you Letter |
+| [`kretiv-docs/`](kretiv-docs/README.md) | Client Pack templates, agency materials and pitch deck exports |
 | `knowledge-base/` | Maintained references, preserved foundation, file inventory, source hashes, validation record and prior knowledge snapshots |
 | `knowledge-base.zip`, `kretiv-design.zip` | Existing downloadable project/design bundles |
 | `package_login_repair.py`, `test_android_login_recovery.py`, `test_mobile_login_popup.cjs` | Existing v3.2 repair packaging and test scripts, preserved for provenance |
 
 ## Working with this snapshot
 
-The baseline offers are CC01 Creative Content Strategy & Production, PB01 Personal Branding and WL01 White-label Production. For ongoing social/content work the confirmed sequence is kickoff after onboarding/payment, one active strategy week, then approved social execution in week two. The three-month term starts at kickoff; early exit is allowed with 14 days notice. Price units, advances, exact payment/exit/renewal terms and engagement rights remain to be agreed. Client agreements and NDAs are editable drafts, not evidence of signed acceptance.
+The current baseline covers creative content production, personal branding and white-label production. [Agency baseline](Agency-Baseline.md) For ongoing social/content work the confirmed sequence is kickoff after onboarding/payment, one active strategy week, then approved social execution in week two. The three-month term starts at kickoff; early exit is allowed with 14 days notice. Price units, advances, exact payment/exit/renewal terms and engagement rights remain to be agreed. Client agreements and NDAs are editable drafts, not evidence of signed acceptance.
 
-The skill folders can be installed as `kretiv` and `kretiv-design` in a compatible Codex skills directory. Their source references and AGENTS.md explain precedence and project-specific boundaries. Existing document templates keep their approved typography and artwork.
+Install the `kretiv`, `kretiv-design` and `kretiv-writing` folders in the Codex skills directory. Kretiv Writing uses the agency skill for current scope and evidence. Their source references and AGENTS.md explain precedence and project-specific boundaries. Existing document templates keep their approved typography and artwork.
 
 Original paths and private Drive links remain locators; referenced external originals are not automatically part of this repository. Repair scripts depend on the original private application checkout and local tools, so this snapshot alone is not a runnable Document Studio application. The recorded release verification does not establish physical phone behavior or Play Protect clearance.
 
