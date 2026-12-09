@@ -1,0 +1,23 @@
+# Menu redesign and immediate teammate alerts
+
+9 December 2026. P50 records the user's request to redesign the menu, update the website, make a teammate alert happen when Alert is clicked rather than requiring a time, and clear existing alert data. The user clarified: clear notification history and scheduled teammate alerts while retaining task/follow-up reminders. This does not authorize deleting task, plan, client or follow-up records.
+
+## Implemented app changes
+
+Navigation is grouped into Plan & create, People and Tools. The mobile menu has a fixed header, Close control, a direct Alert a teammate shortcut and one scrolling content area. More remains the single mobile menu entry point. Desktop uses the same grouped links. Existing button nodes are reused to retain routing and unsaved-edit checks. Navigation waits for an explicit ready event before grouping, avoiding an initialization race with the original shell. Menu links, active states, larger text and focus stay readable in the Kretiv Poppins/yellow/ink system.
+
+The teammate form uses Alert now with no date/time input. Its notification text is prefilled from the signed-in teammate, so choosing a recipient is sufficient. An old draft's scheduled time is ignored and cannot block immediate submission. The request omits deliver_at; the existing server/database timestamp makes it immediately due and the service attempts push delivery inline. Retries retain the request identifier. A response for an earlier cleared request asks for a new explicit click with a fresh ID. Delivery messaging distinguishes a sent push from queued or unregistered-phone states instead of claiming receipt merely because the inbox save succeeded. Existing API scheduling compatibility remains for old clients; the new teammate form offers immediate sending only. Task, plan and follow-up reminder scheduling is unchanged.
+
+## Requested data cleanup: not executed
+
+The cleanup is prepared at apps/document-studio/work/cloudflare-downloads/maintenance/clear-alert-history-20261209.sql. It cancels existing nudge records and clears completed/expired/read notification history by marking it cancelled, while preserving active task/plan/follow-up reminders, reminder sources, push devices and underlying app records. No database cleanup has run and no old alert is claimed to have been removed.
+
+The Supabase plugin is currently unavailable in this chat; discovery reported it not installed/connected. A connection was suggested. The existing encrypted app configuration contains only the anonymous key, restricted backend-RPC token and project URL, not SQL-management credentials. The existing minimized browser also could not be controlled to reach the signed-in database dashboard. These are access limits, not a request to weaken authentication. Re-enable the Supabase connection and perform the already-authorized scoped cleanup; no new permission for the cleanup scope is needed. Verify aggregate changed counts and retained active reminder counts, and update this pending status afterward. Do not use the prepared SQL as authority for unrelated deletion.
+
+## Verification and release
+
+All 106 service/security tests passed. Isolated mobile/desktop checks covered immediate sending without a time, expired legacy drafts, duplicate-safe retry and cleared-request recovery. Menu touch/wheel, single-column scrolling, larger text, final-link access, Close/More/Escape/backdrop dismissal and focus passed at 320x480, 360x640, 390x850 and 700x360. Task and expense regressions passed at 390 and 1440 pixels. Mobile menu and alert-form screenshots were visually reviewed. No real teammate alert was sent as a test; physical-device delivery remains unverified.
+
+Dashboard 45 uses Android v3.8/build 28 with no APK or native permission change. Signed bundle checks reject tampering and incompatible native builds. Desktop code was backed up; all eight protected data/credential file hashes remained unchanged. The running app was not forcibly reloaded. Private GitHub main commit 20b08cfc29c47b658d11abe4d1cadf506e9bcd20 contains the web/service changes and signed archive. Both Cloudflare deployments, exact authenticated hosted code, the shell integration and the signed dashboard 45 feed/archive are verified live. Unauthenticated web assets were denied. The separate database cleanup remains unexecuted and is explicitly pending in the private receipt and maintained validation record.
+
+Save work and reload app.kretiv.xyz. On Android v3.8, reopen Kretiv or check for updates under More > Settings & backup. Older builds need the existing v3.8 APK first. No uninstall or storage clearing is required. The public marketing website, API keys, agency baseline, roles and commercial policy were unchanged.

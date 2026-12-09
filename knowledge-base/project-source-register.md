@@ -466,3 +466,43 @@ Reviewed recent accessible Codex and ChatGPT project message items. Saved reasso
 The existing artwork includes 16 transparent sticker poses, 16 vectors in each editable format and four animation behaviors. Use black artwork with Brand Yellow #F0E100 eyes and the sticker border where supplied. [Assets](asset-version-index.md#kiyo-and-pitch-deck-files)
 
 Reviewed the recent Codex app and mascot messages. Signed dashboard 39 repairs the expense ledger and works with the existing Android v3.6 app. The repair record reports 81 passing checks and verified signed delivery. Physical-device microphone, camera and notification behavior remain unverified. [Expense ledger repair record](expense-ledger-repair-2026-12-08.md). No matching project chats appeared in the recent ChatGPT history list.
+
+## P45 Android audio and Expenses navigation
+
+8 December 2026. The user reported an audio-source failure, specified that recording would not start in Android, then supplied a sidebar screenshot and requested its repair. [Native audio and shared UI repair](audio-sidebar-repair-2026-12-08.md). Added the missing Android audio-routing permission while retaining existing microphone consent and trusted-origin/member gates. Fixed the shell's omitted Expenses order/icon/label. Android v3.7/build 27 and signed dashboard 40 are live. The UI patch supports native build 26; audio repair requires the new APK. Physical-phone microphone success remains unverified. Existing data, accounts, agency guidance and P44's separate source remain unchanged.
+
+## P46 Task-system update
+
+9 December 2026. The user requested an improvement to the overall task system and selected "everything" for daily planning, team coordination and progress. [Implementation and verified release](task-system-update-2026-12-09.md). Signed dashboard 41 and private main are live, supporting web, PC and existing native build 26 or newer. All 90 Node tests and isolated mobile/desktop workflow checks passed. A read-only production review covered 31 saved tasks; none were rewritten. Physical-phone interaction is unverified. No new native permission, APK, account, database table, agency role or commercial policy was introduced. Private records and signing resources stay outside general knowledge.
+
+## P47 Pending expense action repair
+
+9 December 2026. The user supplied a phone screenshot of pending saves rejected for a settled-payment change and a stale version, and requested a fix. [Repair and verification](expense-pending-repair-2026-12-09.md). Signed dashboard 42 is live through private main and both Cloudflare services. Review fetches the latest record, compares the retained draft and requires confirmation; settled changes offer restoration or an explicit reversal/replacement with resumable request IDs. All 97 tests and isolated mobile/desktop workflows passed. No production financial record or phone outbox action was approved, discarded or rewritten by the agent. Physical-phone interaction remains unverified. The database schema, native v3.7 APK, permissions, credentials and agency guidance remain unchanged.
+
+## P48 Future plans, contributions and alerts
+
+9 December 2026. Kretiv Backend request and explicit Firebase/project/Google-consent and reimbursement decisions. [Implementation and verification](future-plans-alerts-2026-12-09.md). Adds an optimized idea/future-plan workspace, client attribution/contact actions, exact split contribution/reimbursement records and one-recipient scheduled/team alerts with five supplied sounds. Android v3.8/build 28 and dashboard 43 retain existing signing/login and private sync. All 105 tests, isolated mobile/desktop workflows, rolled-back SQL fixtures, native reminder tests and Firebase validation-only checks passed. No production financial entry or real teammate alert was sent. Private main, both Cloudflare deployments, exact hosted code and signed dashboard/native downloads are live and verified; evidence is in the private release receipt. Physical-phone delivery is unverified. No agency positioning, offer, commercial policy or team role changed.
+
+## P49 Mobile menu scroll repair
+
+9 December 2026. The user reported unreliable mobile-menu scrolling, identified Ishita's phone and noted duplicate menu controls. [Cause and repair](mobile-menu-scroll-2026-12-09.md). Inherited flex wrapping caused hidden sideways columns; the patch uses a vertical list and one bottom-right More control. Touch/wheel, larger-text, last-link and focus tests passed at four portrait/landscape sizes, alongside task regressions, 105 service tests and signed-bundle checks. Dashboard 44 retains native v3.8/build 28, records and login. Actual phone/browser identity and physical-device behavior remain unverified. Both Cloudflare deployments, exact hosted assets/focus behavior and the signed dashboard 44 feed/archive are verified live. Publication evidence is in the private release receipt. No agency policy, role or client term changed.
+
+## P50 Menu redesign, Alert now and requested history cleanup
+
+9 December 2026. User requested the menu/website update and immediate teammate alerts, then clarified that old history/scheduled teammate alerts should be cleared while task/follow-up reminders remain. [Scope and current status](menu-alert-now-2026-12-09.md). Menu/Alert now implementation and 106 service tests plus isolated browser/signed-bundle checks passed. The scoped SQL cleanup is prepared but not executed; Supabase access remains pending. No real alert was sent as a test, no task/follow-up data was removed, and physical-device delivery is unverified. Both Cloudflare deployments and the signed dashboard 45/web assets are verified live; the separate cleanup remains unexecuted. No agency role, offer or commercial policy changed.
+
+## P51 Ideas & plans menu alignment
+
+9 December 2026. User screenshot and fix request. [Cause and verified patch](menu-label-alignment-2026-12-09.md). Removed a legacy 20px label override, normalized icon markup and selected contrast. Five-width layout checks, menu regressions, 106 service tests and signed/live delivery checks passed. Dashboard 46 is live; native APK and records unchanged. Physical phone unverified. P50 cleanup remains pending.
+
+## P52 Android notification sound repair
+
+9 December 2026. User confirmed Ishita receives alerts but no SFX, with notification permission, audible phone mode, volume and Kiyo category. [Investigation, implementation and delivery](notification-sound-repair-2026-12-09.md). v3.9/build 29 replaces fragile resource links with a fixed read-only sound provider and preserves user sound choices; dashboard 47 adds an on-device test. 106 regressions, Java trust-boundary/clock tests, isolated browser/menu checks and signed live downloads passed. Exact hardware cause/playback remains unverified. No real test alert, data/credential change or reusable agency policy change. P50 cleanup remains unexecuted.
+
+## P53 Kiyo character guidance and repository review
+
+On 9 December 2026 the user specified that the personality guide should be reusable on the site and wherever the character appears, and confirmed the spelling Kiyo. The maintained source in D:/Projects/Kretiv/Branding/Cat was copied to the [workspace reference](../Kiyo-Personality-Guide.md). The [design skill copy](../kretiv-design/references/kiyo-personality-guide.md) uses a package-relative link to the visual guideline. Assistant availability depends on the surface.
+
+The user directed the motion revisions back to the supplied pose art and clarified an upright 360° turn. The latest local four-clip delivery includes three vector animations and a volume-based 3D turn. Archive contents and verification data were checked. The clips remain under review. [Asset scope](asset-version-index.md#kiyo-connected-limbs-and-3d-turn-review)
+
+Recent accessible Codex project messages were reviewed. The available ChatGPT history returned no chats assigned to Kretiv Backend. The website remains a source reference, with deployment status outside this sync. [Source check](website-implementation-2026-12-02.md#9-december--redesign-source)

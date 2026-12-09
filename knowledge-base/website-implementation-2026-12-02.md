@@ -59,3 +59,7 @@ The clean local checkout fast-forwarded to private main at f8226a3. The source i
 ## 5 December · Evening source check
 
 Private main advanced to 34ccd6d. GitHub lists changes to the site data and editor, testimonial and portfolio components, static export and tests. This is a source check. The earlier 21-test result belongs to f8226a3. Live deployment, later test results and visual behavior were outside this review. [Verified GitHub commit](https://github.com/KartikaySabharwal/kretiv-site/commit/34ccd6daebd9a36983e370e3809a518efd7cac66)
+
+## 9 December · Redesign source
+
+Private main was verified at 38ef5b8. It includes the earlier source snapshot at 7c2cf35, for which the website chat reports 75 passing tests, typecheck and build. The later commit changes presentation, approach cards, testimonials and portfolio source. Those tests are attributed to the earlier commit. The current sync verified source history. Live hosting and the latest visual behavior remain unverified. [Current repository commit](https://github.com/KartikaySabharwal/kretiv-site/commit/38ef5b86b93037b851d2550d97a0e2d557ac2115)

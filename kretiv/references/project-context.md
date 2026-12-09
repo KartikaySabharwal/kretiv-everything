@@ -1,6 +1,6 @@
 # Confirmed Kretiv project context
 
-Updated 8 December 2026. Read the current Agency-Baseline.md in the workspace first. This reference covers independently confirmed workflow choices.
+Updated 9 December 2026. Read the current Agency-Baseline.md in the workspace first. This reference covers independently confirmed workflow choices.
 
 - The user confirmed `D:/Projects/Kretiv/Agency Database/ChatGPT` as the default storage root for all future Kretiv work and deliverables on 2 December 2026. Use that destination unless the user specifies another location. Historical artifacts retain their recorded source paths.
 - For ongoing social/content engagements, kickoff follows completed onboarding and the required kickoff payment. The three-month minimum begins at kickoff, including one active strategy week. Live social execution begins in week two, subject to inputs and approvals. The client may exit early with 14 days’ written notice. Use engagement-specific terms for payment, exit reconciliation, renewal, rights and one-off milestones. Avoid guaranteeing growth. See the project knowledge base source register for the 30 November clarification.
@@ -12,3 +12,5 @@ Updated 8 December 2026. Read the current Agency-Baseline.md in the workspace fi
 Keep historical lead research and prior organisations outside current positioning, sales priorities and portfolio. Use Document Studio only for an explicitly requested task. Preserve private records and keep draft, accepted and verified status distinct.
 
 For an overview or proposal, use the current pitch deck recorded in the agency knowledge base. Its testimonial slide needs attribution and clearance before the quotes can serve as Kretiv client proof.
+
+Use the maintained Kiyo Personality Guide for mascot, copy and assistant work. Kiyo uses she/her and is sweet, curious and a little clumsy. Introduce her as an AI assistant on surfaces where people can interact with her.

@@ -146,3 +146,55 @@ The local artwork folder is D:/Projects/Kretiv/Agency Database/ChatGPT/output/ca
 
 - [Current pitch deck PDF and PNG archive](../kretiv-docs/pitch-deck/) are byte-preserved exports from D:/Projects/Kretiv/Agency Database/Documents/Pitchdeck. Slide 8 quotes need verification before use as client proof.
 - [Kiyo SVG/EPS](../kretiv-design/assets/Kiyo/Kiyo-SVG-and-EPS.zip) and [Kiyo Lottie](../kretiv-design/assets/Kiyo/Kiyo-Lottie.zip) ship with the design skill. [Kiyo PNGs and MOVs](../brand-assets/kiyo/) are available in the maintained brand-assets folder. The original animation source and integration demo remain in D:/Projects/Kretiv/Branding/Cat.
+
+## Android v3.7 and sidebar dashboard 40
+
+[P45](project-source-register.md#p45-android-audio-and-expenses-navigation) and [repair record](audio-sidebar-repair-2026-12-08.md). Private artifacts: apps/document-studio/outputs/Kretiv_3.7.apk, outputs/Kretiv_Audio_Sidebar_Release_40.json, outputs/Kretiv_Sidebar_PC_Patch_40.zip and outputs/Kretiv_Audio_Sidebar_40_Editable_Sources.zip. The source-only knowledge archive excludes these payloads, synthetic audio fixtures and private screenshots.
+
+## 9 December task-system update
+
+[Task implementation and verification](task-system-update-2026-12-09.md) records dashboard 41. Private source masters: apps/document-studio/work/tasks.js, task-workspace-style.js and cloudflare-downloads/sync/task-core.cjs. Code-only patch: outputs/Kretiv_Task_System_PC_Patch_41.zip. Editable source archive: outputs/Kretiv_Task_System_41_Editable_Sources.zip. Signed-release receipt: outputs/Kretiv_Task_System_Release_41.json. Private synthetic screenshots and aggregate schema review remain under apps/document-studio/outputs and are excluded from this bundle.
+
+## 9 December pending expense action repair
+
+[Implementation and verified release](expense-pending-repair-2026-12-09.md). Private masters: apps/document-studio/work/expense-sync.js, expense-review.js, expenses.js and expense-style.js. Code-only PC patch: outputs/Kretiv_Expense_Pending_Actions_Patch_42.zip. Editable source and tests: outputs/Kretiv_Expense_Pending_Actions_42_Editable_Sources.zip. Release receipt: outputs/Kretiv_Expense_Pending_Actions_Release_42.json. App binaries, user data and synthetic screenshots stay outside the general knowledge bundle.
+
+## 9 December future plans, client sources, contributions and notifications
+
+[P48 scope and verification](future-plans-alerts-2026-12-09.md). Editable masters: apps/document-studio/work/plans.js, client-operations.js, expense-contributions.js, work-reminders.js, notification-centre.js, website-app-style.js and android-updatable/src/xyz/kretiv/studio. Private source checkout: apps/document-studio/work/cloudflare-downloads. Native APK: apps/document-studio/outputs/Kretiv_3.8.apk. Code-only PC patch: outputs/Kretiv_Future_Plans_PC_Patch.zip. Editable source archive: outputs/Kretiv_Future_Plans_Editable_Sources.zip. Release receipt: outputs/Kretiv_Future_Plans_Release_43.json. Firebase private credentials remain outside these artifacts and this bundle. Prior source backup: apps/document-studio/outputs/future-system-before-20261209-124912.zip. General knowledge excludes private app payloads and screenshots.
+
+## 9 December mobile menu patch 44
+
+[P49 scope and verification](mobile-menu-scroll-2026-12-09.md). Private masters: apps/document-studio/work/workspace-ui.js, studio-next/index.html, android-updatable/assets/web/index.html and test_mobile_menu_browser.cjs. Code-only PC patch: outputs/Kretiv_Mobile_Menu_PC_Patch_44.zip. Editable source archive: outputs/Kretiv_Mobile_Menu_44_Editable_Sources.zip. Release receipt: outputs/Kretiv_Mobile_Menu_Release_44.json. Versioned code backup and synthetic menu screenshots remain under apps/document-studio/outputs and are excluded from general knowledge. The existing Android v3.8 APK is unchanged.
+
+## 9 December menu and Alert now update 45
+
+[P50 implementation and pending cleanup](menu-alert-now-2026-12-09.md). Private masters: apps/document-studio/work/menu-redesign.js, notification-centre.js, build_assistant_assets.py, studio-next/index.html and cloudflare-downloads/sync/team-alerts.mjs. Prepared, unexecuted cleanup: cloudflare-downloads/maintenance/clear-alert-history-20261209.sql. PC patch: outputs/Kretiv_Menu_Alert_Now_PC_Patch_45.zip. Editable sources: outputs/Kretiv_Menu_Alert_Now_45_Editable_Sources.zip. Release receipt: outputs/Kretiv_Menu_Alert_Now_Release_45.json. Synthetic browser screenshots and private app payloads remain outside this source-only knowledge archive.
+
+## 9 December menu label patch 46
+
+[P51 scope](menu-label-alignment-2026-12-09.md). Private masters: apps/document-studio/work/website-app-style.js, menu-redesign.js, plans.js and test_menu_label_browser.cjs. Artifacts: outputs/Kretiv_Menu_Label_PC_Patch_46.zip, outputs/Kretiv_Menu_Label_46_Editable_Sources.zip and outputs/Kretiv_Menu_Label_Release_46.json. App screenshots and payloads excluded.
+
+## 9 December Android sound repair 47
+
+[P52 scope and verification](notification-sound-repair-2026-12-09.md). Native masters: apps/document-studio/work/android-updatable/src/xyz/kretiv/studio/SoundAlerts.java, NotificationSoundProvider.java, KiyoSoundContract.java and MainActivity.java. UI/test masters: notification-sounds-ui.js, test_notification_sounds_browser.cjs and update-feed/TestKiyoSounds.java. APK: apps/document-studio/outputs/Kretiv_3.9.apk. Private artifacts: outputs/Kretiv_Notification_Sound_PC_Patch_47.zip, Kretiv_Notification_Sound_Editable_Sources_47.zip, Kretiv_Notification_Sound_Release_47.json and Kretiv_Ishita_Notification_Diagnostics.json. Private payloads, original sounds and screenshots are excluded from general knowledge.
+
+## 9 December Kiyo motion pack
+
+The 9 December cat art chat requested more expressive character motion. [This six-loop pack](../output/kiyo-motion-v2/kiyo-motion-complete.zip) delivers tail swish, an in-place walk, spin jump, nose scratch, ground roll and hopeful look. The pack includes [Lottie](../output/kiyo-motion-v2/kiyo-lottie.zip), [transparent MOV](../output/kiyo-motion-v2/kiyo-transparent-movs.zip), and a [website demo](../output/kiyo-motion-v2/website/index.html). [Verification](../output/kiyo-motion-v2/verification.json) covers the six loops and Edge interactions. The earlier cat pack remains a historical source. This is local artwork prepared for website integration.
+
+## Kiyo original-art motion revision
+
+The user rejected the redrawn character and the movement in the 9 December motion pack and supplied the 16 original poses again. Use their matching pose vectors from D:/Projects/Kretiv/Branding/Cat/SVG as the character reference. [Original-art revision](../output/kiyo-original-art-motion/kiyo-motion-complete.zip) includes six loops, Lottie, transparent MOVs and a website demo. The jump is a forward somersault and the walk cycles in place. [Render and interaction checks](../output/kiyo-original-art-motion/verification.json). This revision is delivered for review. The earlier redraw is historical.
+
+## Kiyo four-clip motion corrections
+
+The walk review screenshot showed visible white gaps around the leg joins. The user requested fixes to the walk, jump and nose scratch and clarified that the spin is an upright 360° turn. The [four-clip revision](../output/kiyo-motion-revisions/kiyo-revised-motion-pack.zip) uses the supplied pose vectors and includes Lottie, transparent MOVs and a local website preview. [Render checks](../output/kiyo-motion-revisions/verification.json). Delivered for review.
+
+## Kiyo connected limbs and 3D turn review
+
+The user supplied four screenshots and asked to correct the leg joins, rebuild the jump and scratch, and replace the flat spin with actual 3D volume. [Review pack](../output/kiyo-connected-motion/kiyo-motion-pack.zip). The three vector clips draw on the supplied walking and sitting art. The spin uses a new volumetric interpretation for the side and rear views; its Lottie is image-based. [Playback and render checks](../output/kiyo-connected-motion/verification.json). Delivered for review.
+
+## Kiyo personality guide
+
+The [workspace copy](../Kiyo-Personality-Guide.md) matches the master in D:/Projects/Kretiv/Branding/Cat. The [skill copy](../kretiv-design/references/kiyo-personality-guide.md) links to the bundled visual guidance. Use the personality guide for mascot voice, interface copy and assistant behavior. [Source and scope](project-source-register.md#p53-kiyo-character-guidance-and-repository-review)

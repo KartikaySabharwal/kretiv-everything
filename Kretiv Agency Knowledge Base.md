@@ -66,3 +66,41 @@ The current nine-slide pitch deck presents the agency, its content formats, thre
 | Kiyo | Team mascot |
 
 The testimonial slide contains unattributed quotes. Verify authorship, Kretiv affiliation and permission before using them as client proof. The standalone agency baseline remains the authority on client and portfolio status. [Source and scope](knowledge-base/project-source-register.md#p44-current-pitch-deck-and-kiyo)
+
+## Android audio and navigation repair
+
+Android v3.7/build 27 adds the missing audio-routing permission. Dashboard 40 places Expenses with workspace navigation instead of above the logo. The audio fix requires the APK update; the UI fix also reaches web/PC. Existing login and records remain intact. [Repair, update instructions and physical-device limits](knowledge-base/audio-sidebar-repair-2026-12-08.md)
+
+## Task-system update
+
+Dashboard 41 improves dated planning, team workload, priorities, checklists, overdue views, filters, bulk actions/undo and completion trends. The existing 31 tasks were reviewed read-only and preserved. Web/PC and signed Android delivery are verified; physical-phone interaction is unverified. That release retained Android v3.7; the subsequent v3.8 update is recorded below. [Scope, update instructions and checks](knowledge-base/task-system-update-2026-12-09.md)
+
+## Pending expense action repair
+
+Dashboard 42 repairs stale-version review and settled-payment corrections, preserving device drafts and existing ledger safeguards. Explicit review remains required before changing financial records. Web and signed Android delivery are verified; physical-phone interaction remains unverified. [Repair, update instructions and verification](knowledge-base/expense-pending-repair-2026-12-09.md)
+
+## Future plans, contributions and alerts
+
+P48 adds Ideas & plans, client sourcing/contact shortcuts, split expense contributions with reimbursement balances, website-inspired UI and private scheduled/team alerts. Android v3.8/build 28 is required for Firebase Messaging and five Kiyo sounds; dashboard 43 is the matching web/PC release. Existing data, account sessions and administrator roles are preserved. Server/service and isolated app checks passed; physical-phone delivery remains unverified. [Scope, update instructions and verification](knowledge-base/future-plans-alerts-2026-12-09.md)
+
+## Mobile menu scroll repair
+
+Dashboard 44 fixes mobile navigation wrapping into hidden sideways columns and keeps a single bottom-right More control. Touch scrolling, larger text, last-link access and focus behavior passed at small portrait/landscape sizes; Ishita's physical phone remains unverified. The patch uses the existing v3.8 APK and preserves app data/login. [Cause, checks and update instructions](knowledge-base/mobile-menu-scroll-2026-12-09.md)
+
+## Menu redesign and immediate alerts
+
+Dashboard 45 groups menu links and adds a direct teammate shortcut. Alert now has no time field; old timed drafts no longer block immediate submission. Existing work reminders and records are preserved. The separately requested history/scheduled-teammate-alert cleanup is prepared but has not run because privileged Supabase access is unavailable in this chat. [Implementation, verification and pending cleanup](knowledge-base/menu-alert-now-2026-12-09.md)
+
+## Ideas & plans label alignment
+
+Dashboard 46 normalizes the Ideas & plans font, icon and row alignment, and keeps selected text readable. Web and signed mobile delivery are verified; existing v3.8 APK and data are unchanged. [Scope and checks](knowledge-base/menu-label-alignment-2026-12-09.md)
+
+## 9 December Android notification sound repair
+
+The user confirmed Ishita now receives notifications but without Kiyo sound. Android v3.9/build 29 and dashboard 47 repair persistent sound links and add a local phone sound test. Private main, both deployments, signed manifests and exact downloads are verified live; physical speaker output remains unverified. [Scope and checks](knowledge-base/notification-sound-repair-2026-12-09.md). Existing data/login and agency guidance are unchanged.
+
+## Kiyo across Kretiv
+
+Kiyo uses she/her. Her personality guide is the reference for the website, product messages, visual work and the AI assistant. She is sweet, curious and a little clumsy. On interactive assistant surfaces, introduce her as Kretiv’s AI assistant. [Kiyo Personality Guide](Kiyo-Personality-Guide.md)
+
+The supplied poses remain the basis for new motion. The latest walk, jump, nose scratch and upright 3D turn are available for review. [Motion record](knowledge-base/asset-version-index.md#kiyo-connected-limbs-and-3d-turn-review)

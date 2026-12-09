@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-08",
+  "review_date": "2026-12-09",
   "timezone": "Asia/Calcutta",
   "entries": [
     {
@@ -1572,6 +1572,345 @@
       "sha256": "210bab6c91ca6008a63429405800c854a90e9f7c07779f64592e2c9e853f4bf5",
       "source_record": "P44",
       "review": "Pitch deck and Kiyo repository sync"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\audio-sidebar-repair-2026-12-08.md",
+      "project_snapshot": "knowledge-base/audio-sidebar-repair-2026-12-08.md",
+      "bytes": 5154,
+      "sha256": "46ebde5125d5aa60a1cd6d4ddb7ffa4ce8a2a6199595786c9f220871ab0fa284",
+      "review": "P45 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 7934,
+      "sha256": "69d6ae38b9d966b8a26d8d11f80ae936ac2a2dcf5d0ecea086265fd71b75f37a",
+      "review": "P45 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 59081,
+      "sha256": "d2f3288596e99243f1dfad68f04e937ded69f28f5df1ee821b6fbc234a99f68e",
+      "review": "P45 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 21495,
+      "sha256": "a3d22f879b10da3c6d212cb6b1f06b34dccab1093235fdadbcad41b38d2d29d0",
+      "review": "P45 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 27811,
+      "sha256": "7e287ee2c1b0103534642072cde218d74058ce0be22d6bfde52138924475230e",
+      "review": "P45 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\setup-validation.json",
+      "project_snapshot": "knowledge-base/setup-validation.json",
+      "bytes": 59819,
+      "sha256": "8f1cf5ff62271e51a22f807118c0b4beb52dc6fbc3e7ece5ffc293e5eef0ae02",
+      "review": "P45 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\outputs\\Kretiv_Audio_Sidebar_Release_40.json",
+      "project_snapshot": "outputs/Kretiv_Audio_Sidebar_Release_40.json",
+      "bytes": 1406,
+      "sha256": "30fdb93dd1e852bde2142e53d375eae1a31593a04bade0fb0b82a71d8350123f",
+      "review": "P45 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\outputs\\Kretiv_Sidebar_PC_Patch_40.zip",
+      "project_snapshot": "outputs/Kretiv_Sidebar_PC_Patch_40.zip",
+      "bytes": 191011,
+      "sha256": "6e945c0932301d62ad83703d8b2ae0ca2582359dbdd3d11de660a6952e6dadab",
+      "review": "P45 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\outputs\\Kretiv_Audio_Sidebar_40_Editable_Sources.zip",
+      "project_snapshot": "outputs/Kretiv_Audio_Sidebar_40_Editable_Sources.zip",
+      "bytes": 387080,
+      "sha256": "858ca251f13a809f1640c03862562aadbaa9eb451897614238ca4eef970aa59b",
+      "review": "P45 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\apps\\document-studio\\outputs\\Kretiv_3.7.apk",
+      "project_snapshot": "apps/document-studio/outputs/Kretiv_3.7.apk",
+      "bytes": 2878347,
+      "sha256": "8ca45604cd2386ec9acecef82224211601cea983aeda15fdfdae40a602eb2922",
+      "review": "P45 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 8392,
+      "sha256": "582bdeb4fa50b665b70d46a23a4fdfb0cb78a929388b354611a943b6a127a720",
+      "review": "P46 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\task-system-update-2026-12-09.md",
+      "project_snapshot": "knowledge-base/task-system-update-2026-12-09.md",
+      "bytes": 5559,
+      "sha256": "2417017c45489c1525b5b8c8494fca30d37d3ab72aec0610c7f7df6a9e98c1c2",
+      "review": "P46 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 59809,
+      "sha256": "e65ab23f78fb1386ea671f49de25ec3ac9751b1825dda1105ec5a3ffc302de8c",
+      "review": "P46 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 22099,
+      "sha256": "0d2884cab65c07ddb0b72f00a398fae4a5ee81ef0bb6f85507bb0cfaeaaf875e",
+      "review": "P46 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 28468,
+      "sha256": "c8250f39f614fc75a79ee6674c22523ff6c627b6d25da81f619cb76ead5c8514",
+      "review": "P46 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\setup-validation.json",
+      "project_snapshot": "knowledge-base/setup-validation.json",
+      "bytes": 61490,
+      "sha256": "d0ddec28300f411e0f2aa1d68eddd71b79294b307b117e42e2a2bc77a9564ed3",
+      "review": "P46 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\outputs\\Kretiv_Task_System_Release_41.json",
+      "project_snapshot": "outputs/Kretiv_Task_System_Release_41.json",
+      "bytes": 1293,
+      "sha256": "d8e843a7aa45f0091de18e5ba2be19af57362e7a698e416c56f4baf4e5201c2b",
+      "review": "P46 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\outputs\\Kretiv_Task_System_PC_Patch_41.zip",
+      "project_snapshot": "outputs/Kretiv_Task_System_PC_Patch_41.zip",
+      "bytes": 473381,
+      "sha256": "20a6e35124b878033eb2fefc72339b42d32310fc8dbd2f6ede7fd93890b8e23e",
+      "review": "P46 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\outputs\\Kretiv_Task_System_41_Editable_Sources.zip",
+      "project_snapshot": "outputs/Kretiv_Task_System_41_Editable_Sources.zip",
+      "bytes": 52506,
+      "sha256": "193b0ef28beba92db0a72abb314b7815d6f47725ee27fa96dedc479639569cfe",
+      "review": "P46 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 8824,
+      "sha256": "7a06c4625751e6508733225d908b61507d48a1802c3505cae0252de7449219f8",
+      "review": "P47 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\expense-pending-repair-2026-12-09.md",
+      "project_snapshot": "knowledge-base/expense-pending-repair-2026-12-09.md",
+      "bytes": 5795,
+      "sha256": "aa82bf46c27364eb7e5d429cd1d35e6a8cc73e69ae729490cea02a0782006efd",
+      "review": "P47 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 60646,
+      "sha256": "cb7b418c53a77c100c4235334a67ce55bae1d51f9ee414b0270de9ab1b72dc09",
+      "review": "P47 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 22669,
+      "sha256": "6fb9faee0deb8fb9fa502e2167a03d44f64eae4e17f67a739eda8f304b71d5b5",
+      "review": "P47 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 29146,
+      "sha256": "c38853fb9e5f64f15ea9f6e430970c7932d25ee2d9c4af7f06b874e60730abed",
+      "review": "P47 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\knowledge-base\\setup-validation.json",
+      "project_snapshot": "knowledge-base/setup-validation.json",
+      "bytes": 62963,
+      "sha256": "07eb666b3c0f98e48374888b97c32ac99f95105c5769cb58cc42630ef8775178",
+      "review": "P47 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\outputs\\Kretiv_Expense_Pending_Actions_Release_42.json",
+      "project_snapshot": "outputs/Kretiv_Expense_Pending_Actions_Release_42.json",
+      "bytes": 1140,
+      "sha256": "6f62c68d7be600b96b286a1dba7474c11030179c860409f10df1da32261874db",
+      "review": "P47 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\outputs\\Kretiv_Expense_Pending_Actions_Patch_42.zip",
+      "project_snapshot": "outputs/Kretiv_Expense_Pending_Actions_Patch_42.zip",
+      "bytes": 475702,
+      "sha256": "2a8e55aabdf3399e882181f2d2ca4461cb2ace7c6480265426ec666eb5830680",
+      "review": "P47 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "D:\\Projects\\Kretiv\\Agency Database\\ChatGPT\\outputs\\Kretiv_Expense_Pending_Actions_42_Editable_Sources.zip",
+      "project_snapshot": "outputs/Kretiv_Expense_Pending_Actions_42_Editable_Sources.zip",
+      "bytes": 34000,
+      "sha256": "9d689e3c4bcbb818d7809384a51197ce808566fa90a49f3fa746f29343ce81d3",
+      "review": "P47 implementation/verification record or private artifact locator; no private payload enters the general bundle"
+    },
+    {
+      "source": "knowledge-base/future-plans-alerts-2026-12-09.md",
+      "source_record": "P48",
+      "bytes": 7611,
+      "sha256": "9b67b1f5ea5b86c1ce394a0186964788ba16c9c88e31c56e063054f3cc1069e0",
+      "review": "Scoped implementation and verification; private payloads excluded"
+    },
+    {
+      "source": "knowledge-base/mobile-menu-scroll-2026-12-09.md",
+      "source_record": "P49",
+      "bytes": 3502,
+      "sha256": "38cf31324889c7c9d020d050c6ffbbdf1a3ea6c7f01bdecacbc61a4c64e210c7",
+      "review": "Scoped mobile-menu reproduction, repair and verification"
+    },
+    {
+      "source": "knowledge-base/menu-alert-now-2026-12-09.md",
+      "source_record": "P50",
+      "bytes": 4775,
+      "sha256": "ebf559a758ff49d6c0b51ff8d25f3b5bb7ca7d3949611dd944c5c5428973a2a4",
+      "review": "Menu/Alert now implementation; cleanup explicitly pending"
+    },
+    {
+      "source": "knowledge-base/menu-label-alignment-2026-12-09.md",
+      "source_record": "P51",
+      "bytes": 1961,
+      "sha256": "f7272b339a86a484bb484277005ef6e26804bfde74fd31c42f73b239c165d75f",
+      "review": "Screenshot-triggered menu alignment and verified live patch"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "source_record": "P52",
+      "bytes": 11224,
+      "sha256": "fbeae574d129e9ccf031c2a3de1243d5d90cd15168c5977c70cd0da6f532af70",
+      "review": "Notification sound repair and verified signed delivery; physical-phone output unverified"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "source_record": "P52",
+      "bytes": 64490,
+      "sha256": "9bf9b01ea4f899e34c447610d4450349cdf3fbcd33dc695f029a2903d814668e",
+      "review": "Notification sound repair and verified signed delivery; physical-phone output unverified"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "source_record": "P52",
+      "bytes": 26099,
+      "sha256": "0a0e9b9674039abef064a90d5990041e9375a29f28208398bcffad2b21fdb93e",
+      "review": "Notification sound repair and verified signed delivery; physical-phone output unverified"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "source_record": "P52",
+      "bytes": 31694,
+      "sha256": "c4ecb11f070a31bd26f41d7ddb99cbac52099a1f2ff49500e5e9d5b0194987c9",
+      "review": "Notification sound repair and verified signed delivery; physical-phone output unverified"
+    },
+    {
+      "source": "knowledge-base/notification-sound-repair-2026-12-09.md",
+      "source_record": "P52",
+      "bytes": 4419,
+      "sha256": "8cd8fbb90e565e7b31c9425a3f79b9aa8dcaa669f858ab3c82b71204426593df",
+      "review": "Notification sound repair and verified signed delivery; physical-phone output unverified"
+    },
+    {
+      "source": "Kiyo-Personality-Guide.md",
+      "project_snapshot": "Kiyo-Personality-Guide.md",
+      "bytes": 6171,
+      "sha256": "090d1e05eb060175420e10b81ab94974356e313a6be4c3c0e80d65065d484469",
+      "source_record": "P53",
+      "review": "9 December Kiyo and repository sync"
+    },
+    {
+      "source": "kretiv-design/references/kiyo-personality-guide.md",
+      "project_snapshot": "kretiv-design/references/kiyo-personality-guide.md",
+      "bytes": 6145,
+      "sha256": "7515edb47401cc2d4d1943c467623b30b4f232d891eb126dffdfea87e5e4ee53",
+      "source_record": "P53",
+      "review": "9 December Kiyo and repository sync"
+    },
+    {
+      "source": "kretiv/references/project-context.md",
+      "project_snapshot": "kretiv/references/project-context.md",
+      "bytes": 2858,
+      "sha256": "f46292afa0f4b7474df5b750e1de8ef7d8d0abe901b94ed4701bb11fd4240aa0",
+      "source_record": "P53",
+      "review": "9 December Kiyo and repository sync"
+    },
+    {
+      "source": "kretiv-design/SKILL.md",
+      "project_snapshot": "kretiv-design/SKILL.md",
+      "bytes": 4356,
+      "sha256": "9c56f768e624b8dd6adc442e6eba3d7144e412edf8ed3725f06b83a78032326e",
+      "source_record": "P53",
+      "review": "9 December Kiyo and repository sync"
+    },
+    {
+      "source": "kretiv-design/references/visual-design-guideline.md",
+      "project_snapshot": "kretiv-design/references/visual-design-guideline.md",
+      "bytes": 15889,
+      "sha256": "cc0269214624b1ab080078cb7f94ef95e8a8a7d4d7ed75f1638476ccbb2ca7c6",
+      "source_record": "P53",
+      "review": "9 December Kiyo and repository sync"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 11783,
+      "sha256": "f7d62c63a032da20646df07560170363b3bfddf648fb43d1c4e538b1b6aaf42a",
+      "source_record": "P53",
+      "review": "9 December Kiyo and repository sync"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 65688,
+      "sha256": "bef2bc9c09b382898e07ffb21e69e0c72ba4630689fe8fcd13768b03c0321dee",
+      "source_record": "P53",
+      "review": "9 December Kiyo and repository sync"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 28914,
+      "sha256": "a04bad65af5ec6c676dbeeacdc478715e1bc63aedf22c471bdad8390becd55c6",
+      "source_record": "P53",
+      "review": "9 December Kiyo and repository sync"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 32143,
+      "sha256": "52b0ec45eef90443f1c8601857b9dacbb5085a34e80fe4e6cbe116ed9ca97683",
+      "source_record": "P53",
+      "review": "9 December Kiyo and repository sync"
+    },
+    {
+      "source": "knowledge-base/website-implementation-2026-12-02.md",
+      "project_snapshot": "knowledge-base/website-implementation-2026-12-02.md",
+      "bytes": 10270,
+      "sha256": "aada886812511226d8af8c22ddf3331025184926ce1ca1fcacf49fdcf52251b8",
+      "source_record": "P53",
+      "review": "9 December Kiyo and repository sync"
     }
   ],
   "chat_sources": [
@@ -1629,6 +1968,61 @@
       "source": "Generate more cat variations · 01a24643-3cb2-7812-8b42-433265c43d30",
       "source_record": "P44",
       "checked_date": "2026-12-08"
+    },
+    {
+      "source": "Kretiv Backend Android recording failure clarification and sidebar screenshot repair request",
+      "source_record": "P45",
+      "checked_date": "2026-12-08"
+    },
+    {
+      "source": "Kretiv Backend overall task-system improvement request and everything clarification",
+      "source_record": "P46",
+      "checked_date": "2026-12-09"
+    },
+    {
+      "source": "Kretiv Backend phone pending-action screenshot and repair request",
+      "source_record": "P47",
+      "checked_date": "2026-12-09"
+    },
+    {
+      "source": "Kretiv Backend future plans/client attribution/split expense/team alert request and explicit Firebase/reimbursement/project/Google-consent decisions",
+      "source_record": "P48",
+      "checked_date": "2026-12-09"
+    },
+    {
+      "source": "Kretiv Backend unreliable menu scrolling report; Ishita phone and duplicate-menu-control clarification",
+      "source_record": "P49",
+      "checked_date": "2026-12-09"
+    },
+    {
+      "source": "Kretiv Backend menu redesign/Alert now request and explicit preserve-task/follow-up-reminder cleanup scope",
+      "source_record": "P50",
+      "checked_date": "2026-12-09"
+    },
+    {
+      "source": "Kretiv Backend user screenshot of oversized Ideas & plans menu item and fix request",
+      "source_record": "P51",
+      "checked_date": "2026-12-09"
+    },
+    {
+      "source": "Kretiv Backend Ishita notification receipt/no-SFX report and sound mode/category clarification",
+      "source_record": "P52",
+      "checked_date": "2026-12-09"
+    },
+    {
+      "source": "Create Kio’s personality guide · 01a259d9-c534-7551-9ce7-22fd092b80c5",
+      "source_record": "P53",
+      "checked_date": "2026-12-09"
+    },
+    {
+      "source": "Generate more cat variations · 01a24643-3cb2-7812-8b42-433265c43d30",
+      "source_record": "P53",
+      "checked_date": "2026-12-09"
+    },
+    {
+      "source": "Restore redesign to main · 01a256c1-4fcd-7da3-aa32-1882f7a042f1",
+      "source_record": "P53",
+      "checked_date": "2026-12-09"
     }
   ],
   "baseline_review_date": "2026-11-30",

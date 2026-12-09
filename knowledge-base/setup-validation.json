@@ -10,11 +10,11 @@
       "quick_validate": "passed for project and native",
       "implicit_invocation": true,
       "sha256": {
+        "SKILL.md": "54452155072534f3cfb2261575eff7648036e0525c356b31830967065ce34ffb",
         "agents/openai.yaml": "93a7ff406833c11a8d1878c825e0cf1d4b075788dbbb0b0ff385af10f48d93a2",
         "references/agency-foundation.md": "4109951b946079ae0a8ebe0678acd2c05542d593c5c93350e5d15f0a5565e9d2",
         "references/agency-playbook.md": "edbf5207613fb72bf2c3f7e5f445bfd86f922ed2e94ccf6be5dfcd23048c469f",
-        "references/project-context.md": "6f7d3a0216261a4821f055abdf192399f269fb035a1ea011fc283e4727b6086a",
-        "SKILL.md": "54452155072534f3cfb2261575eff7648036e0525c356b31830967065ce34ffb"
+        "references/project-context.md": "f46292afa0f4b7474df5b750e1de8ef7d8d0abe901b94ed4701bb11fd4240aa0"
       }
     },
     "kretiv-design": {
@@ -23,13 +23,14 @@
       "quick_validate": "passed for project and native",
       "implicit_invocation": true,
       "sha256": {
+        "SKILL.md": "9c56f768e624b8dd6adc442e6eba3d7144e412edf8ed3725f06b83a78032326e",
         "agents/openai.yaml": "a9f0795dd2c160874dfe7ba516cf422d81f77b78199ba814ad60152131f2d267",
         "assets/Black.svg": "2fd49d3d088f50f7d1f587955931a28080b4cb6792d5fa0d4cdcfc32d3e7062f",
-        "assets/Kiyo/Kiyo-Lottie.zip": "d9ef54c94daceaa881ed86a09395da54c46b0bf456e2012a19e198fcdf2a93f4",
-        "assets/Kiyo/Kiyo-SVG-and-EPS.zip": "683a4c7d8a89dd4ca138b7d1b2f171bdc4d14ca355661f405682198ef0d5a7be",
         "assets/Lemon.svg": "f35dd7dc55a251a6ce206ec1983ffae6c7250df502b99fcca8b5cb0b5c894263",
-        "references/visual-design-guideline.md": "4743159704f495c66cefb7de76877d978b48b8e2cddadb25b99a2664537565bb",
-        "SKILL.md": "ac04caddbbea08ad116733b3f8176d99d7e464fd2735d926a3195b878030b147"
+        "references/kiyo-personality-guide.md": "7515edb47401cc2d4d1943c467623b30b4f232d891eb126dffdfea87e5e4ee53",
+        "references/visual-design-guideline.md": "cc0269214624b1ab080078cb7f94ef95e8a8a7d4d7ed75f1638476ccbb2ca7c6",
+        "assets/Kiyo/Kiyo-Lottie.zip": "d9ef54c94daceaa881ed86a09395da54c46b0bf456e2012a19e198fcdf2a93f4",
+        "assets/Kiyo/Kiyo-SVG-and-EPS.zip": "683a4c7d8a89dd4ca138b7d1b2f171bdc4d14ca355661f405682198ef0d5a7be"
       }
     }
   },
@@ -1198,5 +1199,428 @@
       "mov": 4,
       "lottie_pack_verified": true
     }
+  },
+  "audio_sidebar_repair_2026_12_08": {
+    "date": "2026-12-08",
+    "nativeVersion": "3.7",
+    "nativeBuild": 27,
+    "dashboard": 40,
+    "minNative": 26,
+    "sameSigningIdentity": true,
+    "newPermission": "MODIFY_AUDIO_SETTINGS",
+    "microphoneConsentUnchanged": true,
+    "apkSha256": "8ca45604cd2386ec9acecef82224211601cea983aeda15fdfdae40a602eb2922",
+    "apkBytes": 2878347,
+    "dashboardSha256": "62f5b1d0acf7f4168d56c955fc69b138f2992eff8f2113e5b46fbd149bf6485c",
+    "bundledWebMatchesSignedDashboard": true,
+    "nodeTests": 81,
+    "browserRecording": "synthetic capture and upload flow passed at 390/1440",
+    "sidebarOrderIconAndLogoClearance": "passed at 390/1440",
+    "pcDataAndCredentialsUnchanged": true,
+    "pcCodeBackup": "D:\\Projects\\Kretiv\\Kretiv_Document_Studio_Web\\Kretiv_Studio_Web\\.kretiv-update-backups\\audio-sidebar-20261208-231211",
+    "physicalAndroidMicrophone": "not verified",
+    "publication": "live",
+    "commit": "63ce3e5ad1f20c5242c1bf3f3a1c551b970972a5",
+    "cloudflareBuilds": {
+      "downloads": "94f02673-0eac-4a5d-83c2-2e898c8f3719",
+      "sync": "889c602b-da84-4dbd-a1b6-3413295e2253",
+      "bothSuccessful": true
+    },
+    "signedDashboardFeedAndZipVerified": true,
+    "signedNativeManifestAndApkVerified": true,
+    "unauthenticatedApkAccessDenied": true,
+    "liveWebShellChecks": {
+      "liveExpensesOrderFixed": true,
+      "liveExpensesIconDefined": true,
+      "liveMobileContextLabel": true
+    },
+    "source": "P45",
+    "report": "knowledge-base/audio-sidebar-repair-2026-12-08.md",
+    "priorKnowledge": "knowledge-base/version-history/2026-12-08-before-audio-sidebar-repair.zip",
+    "reusableSkillsChanged": false
+  },
+  "task_system_update_2026_12_09": {
+    "date": "2026-12-09",
+    "dashboard": 41,
+    "minNative": 26,
+    "nativeApkUnchanged": "3.7/build27",
+    "nodeTests": 90,
+    "browserWidths": [
+      390,
+      1440
+    ],
+    "responsiveWidths": [
+      320,
+      360,
+      390,
+      700,
+      768,
+      1024,
+      1440
+    ],
+    "taskWorkflowBrowserChecks": "passed",
+    "offlineCrossDeviceTaskFields": "passed",
+    "backupAndAiReview": "passed",
+    "existingExpenseAndSyntheticMicRegression": "passed",
+    "savedTasksSchemaReviewedReadOnly": 31,
+    "liveTaskRecordsRewritten": false,
+    "pcDataAndCredentialsUnchanged": true,
+    "pcCodeBackup": "D:\\Projects\\Kretiv\\Kretiv_Document_Studio_Web\\Kretiv_Studio_Web\\.kretiv-update-backups\\tasks-20261208-235430",
+    "dashboardSha256": "3b562c3604b2b27dbae7af73b278313e8275840fc21c14545dba63cbbccc831d",
+    "physicalPhone": "not verified",
+    "publication": "live",
+    "finalSaveFilterVisibilityRegression": "passed",
+    "commit": "66a7da4dfe9ffbf308d36144471ffcd8049f149b",
+    "cloudflareBuilds": {
+      "downloads": "18490626-c997-4232-8a7f-8008f16cd52c",
+      "sync": "d8f43933-edb7-4d09-899c-d5630bfa3b62",
+      "bothSuccessful": true
+    },
+    "webExactAsset": true,
+    "webPrivateNoStore": true,
+    "unauthenticatedWebAssetDenied": true,
+    "signedDashboardFeedAndZipVerified": true,
+    "source": "P46",
+    "report": "knowledge-base/task-system-update-2026-12-09.md",
+    "priorKnowledge": "knowledge-base/version-history/2026-12-08-before-task-system-update.zip",
+    "reusableSkillsChanged": false,
+    "projectSkillsValidated": true
+  },
+  "expense_pending_repair_2026_12_09": {
+    "date": "2026-12-09",
+    "dashboard": 42,
+    "minNative": 26,
+    "nativeApkUnchanged": "3.7/build27",
+    "dashboardSha256": "d53bffac2d383d46ede213b81d09ae2c80eee49e3e6dd28d8ae49d424d49b34b",
+    "nodeTests": 97,
+    "browserWidths": [
+      390,
+      1440
+    ],
+    "expenseConflictRecovery": "passed",
+    "correctionReloadAndIdempotency": "passed",
+    "existingTaskRegression": "passed",
+    "pcDataAndCredentialsUnchanged": true,
+    "pcCodeBackup": "D:\\Projects\\Kretiv\\Kretiv_Document_Studio_Web\\Kretiv_Studio_Web\\.kretiv-update-backups\\expense-review-20261209-005748",
+    "productionFinancialWrites": false,
+    "pendingPhoneDraftsRemotelyChanged": false,
+    "physicalPhone": "not verified",
+    "publication": "live",
+    "concurrentOutboxWrites": "passed",
+    "commit": "efb7c99915aae329b851ecb8ed16617269b4402f",
+    "cloudflareBuilds": {
+      "downloads": "97c1dd27-ab06-40be-90b2-e8d13009a58e",
+      "sync": "1806a80f-bf5e-49d7-80be-727c3056abee",
+      "bothSuccessful": true
+    },
+    "webExactAsset": true,
+    "webPrivateNoStore": true,
+    "unauthenticatedWebAssetDenied": true,
+    "signedDashboardFeedAndZipVerified": true,
+    "source": "P47",
+    "report": "knowledge-base/expense-pending-repair-2026-12-09.md",
+    "priorKnowledge": "knowledge-base/version-history/2026-12-09-before-expense-pending-repair.zip",
+    "reusableSkillsChanged": false
+  },
+  "future_plans_alerts_2026_12_09": {
+    "date": "2026-12-09",
+    "nativeVersion": "3.8",
+    "nativeBuild": 28,
+    "dashboard": 43,
+    "minNative": 28,
+    "apkSha256": "7c70bd98ba02d7ec4fe9b7fa1b5fa101bd7199136a8fb3e7e31fa12538dbc7c2",
+    "apkBytes": 4675588,
+    "sameSigningIdentity": true,
+    "additionalPermissions": [
+      "permission: xyz.kretiv.studio.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+      "uses-permission: name='android.permission.WAKE_LOCK'",
+      "uses-permission: name='com.google.android.c2dm.permission.RECEIVE'",
+      "uses-permission: name='xyz.kretiv.studio.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'"
+    ],
+    "fiveSoundsKept": true,
+    "firebaseResourcesKept": true,
+    "nodeTests": 105,
+    "browserWidths": [
+      390,
+      1440
+    ],
+    "pcDataAndCredentialsPreserved": true,
+    "protectedFiles": 8,
+    "pcCodeBackup": "D:\\Projects\\Kretiv\\Kretiv_Document_Studio_Web\\Kretiv_Studio_Web\\.kretiv-update-backups\\future-before-20261209-144539",
+    "physicalPhoneVerified": false,
+    "publication": "live",
+    "commit": "0165b4da674d92203c8e024436f62844795c96e6",
+    "firebaseServerConfigured": true,
+    "firebaseValidationOnlySendPassed": true,
+    "anonymousPushConfigDenied": true,
+    "productionFinancialWrites": false,
+    "realTeamAlertsSent": false,
+    "sqlIntegration": "split/reimbursement and team routing tests passed; synthetic fixtures rolled back",
+    "additionalPermissionsComparedWith37": [
+      "android.permission.WAKE_LOCK",
+      "com.google.android.c2dm.permission.RECEIVE",
+      "xyz.kretiv.studio.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "source": "P48",
+    "report": "knowledge-base/future-plans-alerts-2026-12-09.md",
+    "priorKnowledge": "knowledge-base/version-history/2026-12-09-before-future-plans-alerts.zip",
+    "reusableSkillsChanged": false,
+    "cloudflareBuilds": {
+      "downloads": "e972a190-d032-47dc-8c6a-484ab46bdafe",
+      "sync": "8b684f2a-9175-4e61-aed4-361d2f72e9e5",
+      "bothSuccessful": true
+    },
+    "webExactAsset": true,
+    "webPrivateNoStore": true,
+    "unauthenticatedWebAssetDenied": true,
+    "signedDashboardFeedAndZipVerified": true,
+    "signedNativeFeedAndApkVerified": true,
+    "unauthenticatedNativeDownloadDenied": true,
+    "productionNotificationInboxVerified": true,
+    "firebaseConfigurationStillPrivate": true,
+    "knowledgeBundleEntries": 54
+  },
+  "mobile_menu_scroll_2026_12_09": {
+    "date": "2026-12-09",
+    "dashboard": 44,
+    "nativeVersion": "3.8",
+    "nativeBuild": 28,
+    "apkChanged": false,
+    "minNative": 28,
+    "menuControl": "More (bottom right)",
+    "rootCause": "Tablet flex-wrap inherited by the fixed mobile menu created hidden horizontal columns",
+    "browserTouchSizes": [
+      [
+        320,
+        480
+      ],
+      [
+        360,
+        640
+      ],
+      [
+        390,
+        850
+      ],
+      [
+        700,
+        360
+      ]
+    ],
+    "largerMenuText": true,
+    "focusAndSingleToggle": true,
+    "protectedFilesUnchanged": 8,
+    "pcCodeBackup": "D:\\Projects\\Kretiv\\Kretiv_Document_Studio_Web\\Kretiv_Studio_Web\\.kretiv-update-backups\\mobile-menu-44-20261209-150439",
+    "physicalPhoneVerified": false,
+    "publication": "live",
+    "commit": "7dcae24a66c59cfc7f53718cd7f225412f38b03a",
+    "nodeTests": 105,
+    "taskBrowserRegression": true,
+    "source": "P49",
+    "report": "knowledge-base/mobile-menu-scroll-2026-12-09.md",
+    "priorKnowledge": "knowledge-base/version-history/2026-12-09-before-mobile-menu-44.zip",
+    "reusableSkillsChanged": false,
+    "knowledgeBundleEntries": 55,
+    "cloudflareBuilds": {
+      "downloads": "e6eaf158-189d-44c8-a784-bc3c50a05ea8",
+      "sync": "79cac2f9-f4b5-41dc-84aa-3627a84ce565",
+      "bothSuccessful": true
+    },
+    "webExactAsset": true,
+    "hostedMenuFocusVerified": true,
+    "webPrivateNoStore": true,
+    "unauthenticatedWebAssetDenied": true,
+    "signedDashboardFeedAndZipVerified": true
+  },
+  "menu_alert_now_2026_12_09": {
+    "date": "2026-12-09",
+    "dashboard": 45,
+    "nativeVersion": "3.8",
+    "nativeBuild": 28,
+    "apkChanged": false,
+    "minNative": 28,
+    "menuControl": "More (bottom right)",
+    "menuDesign": "Grouped navigation with fixed header, close control and direct teammate shortcut",
+    "alertNowWithoutTime": true,
+    "nodeTests": 106,
+    "historyCleanup": "pending Supabase access; not executed",
+    "browserTouchSizes": [
+      [
+        320,
+        480
+      ],
+      [
+        360,
+        640
+      ],
+      [
+        390,
+        850
+      ],
+      [
+        700,
+        360
+      ]
+    ],
+    "largerMenuText": true,
+    "focusAndSingleToggle": true,
+    "protectedFilesUnchanged": 8,
+    "pcCodeBackup": "D:\\Projects\\Kretiv\\Kretiv_Document_Studio_Web\\Kretiv_Studio_Web\\.kretiv-update-backups\\mobile-menu-45-20261209-153618",
+    "physicalPhoneVerified": false,
+    "publication": "live",
+    "commit": "20b08cfc29c47b658d11abe4d1cadf506e9bcd20",
+    "taskExpenseBrowserRegression": true,
+    "realTeamAlertsSent": false,
+    "historyCleanupExecuted": false,
+    "source": "P50",
+    "report": "knowledge-base/menu-alert-now-2026-12-09.md",
+    "priorKnowledge": "knowledge-base/version-history/2026-12-09-before-menu-alert-now-45.zip",
+    "knowledgeBundleEntries": 56,
+    "reusableSkillsChanged": false,
+    "cloudflareBuilds": {
+      "downloads": "0d94ff6d-0a09-4ad0-836f-1f04d24a74d9",
+      "sync": "88e23eab-c569-450f-b29b-eb1cec0f9b24",
+      "bothSuccessful": true
+    },
+    "webExactAsset": true,
+    "webPrivateNoStore": true,
+    "unauthenticatedWebAssetDenied": true,
+    "signedDashboardFeedAndZipVerified": true,
+    "hostedNavigationReadyVerified": true
+  },
+  "menu_label_2026_12_09": {
+    "date": "2026-12-09",
+    "dashboard": 46,
+    "nativeVersion": "3.8",
+    "nativeBuild": 28,
+    "apkChanged": false,
+    "minNative": 28,
+    "menuControl": "More (bottom right)",
+    "rootCause": "Legacy plan-specific 20px span style and inconsistent late-created navigation markup",
+    "nodeTests": 106,
+    "menuLabelWidths": [
+      320,
+      390,
+      700,
+      1100,
+      1440
+    ],
+    "matchingLabelIconRows": true,
+    "browserTouchSizes": [
+      [
+        320,
+        480
+      ],
+      [
+        360,
+        640
+      ],
+      [
+        390,
+        850
+      ],
+      [
+        700,
+        360
+      ]
+    ],
+    "largerMenuText": true,
+    "focusAndSingleToggle": true,
+    "protectedFilesUnchanged": 8,
+    "pcCodeBackup": "D:\\Projects\\Kretiv\\Kretiv_Document_Studio_Web\\Kretiv_Studio_Web\\.kretiv-update-backups\\mobile-menu-46-20261209-160028",
+    "physicalPhoneVerified": false,
+    "publication": "live",
+    "commit": "73550c44f3c8b27aa041cc123675ad01249cfd7f",
+    "cloudflareBuilds": {
+      "downloads": "d96bd636-5ac5-4b0e-b22a-0e4a1b927599",
+      "sync": "05c73fa7-97e6-411a-8cb0-dbc08b5168df",
+      "bothSuccessful": true
+    },
+    "webExactAsset": true,
+    "webPrivateNoStore": true,
+    "unauthenticatedWebAssetDenied": true,
+    "signedDashboardFeedAndZipVerified": true,
+    "activeContrastVerified": true,
+    "source": "P51",
+    "report": "knowledge-base/menu-label-alignment-2026-12-09.md",
+    "priorKnowledge": "knowledge-base/version-history/2026-12-09-before-menu-label-46.zip",
+    "knowledgeBundleEntries": 57,
+    "reusableSkillsChanged": false
+  },
+  "notification_sound_2026_12_09": {
+    "date": "2026-12-09",
+    "nativeVersion": "3.9",
+    "nativeBuild": 29,
+    "dashboard": 47,
+    "minNative": 28,
+    "apkSha256": "1f5cbd570273e3ec1997ac4a7a638aa8df5d4e5909703ff2f99da5299ff8aa8a",
+    "apkBytes": 4694808,
+    "sameSigningIdentity": true,
+    "additionalPermissions": [],
+    "fiveSoundsKept": true,
+    "firebaseResourcesKept": true,
+    "nodeTests": 106,
+    "browserWidths": [
+      390,
+      1440
+    ],
+    "pcDataAndCredentialsPreserved": true,
+    "protectedFiles": 8,
+    "pcCodeBackup": "D:\\Projects\\Kretiv\\Kretiv_Document_Studio_Web\\Kretiv_Studio_Web\\.kretiv-update-backups\\sound-repair-47-before-20261209-175250",
+    "physicalPhoneVerified": false,
+    "publication": "live",
+    "commit": "9615e52833241836203f6c3367c74b6e2d9b1b62",
+    "cloudflareBuilds": {
+      "downloads": "b5859799-f64f-4211-914d-692c6f9049e2",
+      "sync": "42d638ad-e736-4615-b174-718d57b3603c",
+      "bothSuccessful": true
+    },
+    "webExactAsset": true,
+    "webPrivateNoStore": true,
+    "unauthenticatedWebAssetDenied": true,
+    "signedDashboardFeedAndZipVerified": true,
+    "signedNativeFeedAndApkVerified": true,
+    "providerContractTests": true,
+    "oldApkFallbackTested": true,
+    "noRealTeamAlertsSent": true,
+    "userConfirmedNotificationsArrive": true,
+    "userReportedSoundMissing": true,
+    "physicalSpeakerOutputVerified": false,
+    "notificationDeliveryDiagnostics": "Kretiv_Ishita_Notification_Diagnostics.json",
+    "mobileMenuSizes": [
+      [
+        320,
+        480
+      ],
+      [
+        360,
+        640
+      ],
+      [
+        390,
+        850
+      ],
+      [
+        700,
+        360
+      ]
+    ],
+    "source": "P52",
+    "report": "knowledge-base/notification-sound-repair-2026-12-09.md",
+    "priorKnowledge": "knowledge-base/version-history/2026-12-09-before-notification-sound-47.zip",
+    "knowledgeBundleEntries": 58,
+    "reusableSkillsChanged": false,
+    "unchangedSkillRevalidation": "Unavailable: existing Python environments lack PyYAML. Neither skill was modified; previous validation records retained."
+  },
+  "repository_sync_2026_12_09": {
+    "source_record": "P53",
+    "website_remote_main": "38ef5b86b93037b851d2550d97a0e2d557ac2115",
+    "latest_app": {
+      "android": "3.9",
+      "dashboard": 47
+    },
+    "kiyo_review_clips": 4,
+    "combined_remote_visibility": "public at review",
+    "docs_pitchdeck_matches_master": true
   }
 }

@@ -1,0 +1,9 @@
+# Ideas & plans menu alignment
+
+9 December 2026. P51 records the user's screenshot and request to fix the oversized, wrapping Ideas & plans navigation item. A legacy plan-specific span rule forced 20px type while other links used 13-14px. The rule was removed; labels inherit their navigation row typography. The original late-created Plans button now uses the same SVG icon box and label wrapper as the grouped menu. Selected links retain readable ink/white contrast with no intermediate background fade.
+
+Browser checks passed at 320, 390, 700, 1100 and 1440 CSS-pixel widths: matching label typography, 19x19 icon boxes and matching single-line row heights (47px mobile, 46px desktop). Active contrast meets 4.5:1. Screenshots were reviewed. Touch/wheel menu scrolling and larger-text regressions passed at four portrait/landscape sizes. All 106 service tests and signed-bundle checks passed. Physical-phone interaction remains unverified.
+
+Dashboard 46 is live at private GitHub commit 73550c44f3c8b27aa041cc123675ad01249cfd7f, both Cloudflare deployments, exact private hosted code and signed mobile feed/archive. Native v3.8/build 28 and the APK are unchanged. Eight protected desktop data/credential files retained identical hashes after a code backup/install. Save work and reload the web/PC dashboard; on Android v3.8 reopen Kretiv or check for updates. No uninstall is needed.
+
+Masters: apps/document-studio/work/website-app-style.js, menu-redesign.js and plans.js. Browser regression: test_menu_label_browser.cjs. Private receipt: outputs/Kretiv_Menu_Label_Release_46.json. PC patch: outputs/Kretiv_Menu_Label_PC_Patch_46.zip. Editable sources: outputs/Kretiv_Menu_Label_46_Editable_Sources.zip. Private screenshots/app payloads are excluded from general knowledge. P50's alert-history cleanup remains unexecuted and pending Supabase access. No data, account, task, reminder, alert-delivery, expense, agency policy or reusable skill change.

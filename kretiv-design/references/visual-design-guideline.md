@@ -1,6 +1,6 @@
 # Kretiv Visual Design Guideline
 
-Version 1.1 · 8 December 2026
+Version 1.2 · 9 December 2026
 
 [Identity](#identity) · [Colour](#colour) · [Type](#type) · [Website and product](#website-and-product) · [Social and campaigns](#social-and-campaigns) · [Kiyo](#kiyo) · [Documents, decks and print](#documents-decks-and-print) · [Review and sources](#review-and-sources)
 
@@ -94,6 +94,8 @@ Example composition: a tonal mark on yellow, a three-line black headline, one gr
 ## Kiyo
 
 Kiyo is Kretiv’s black-cat mascot. Keep the black silhouette, Brand Yellow #F0E100 eyes and the white outline where the sticker artwork uses it. The current set uses plain foreheads. The deck uses Kiyo beside selected headings and the closing invitation. Give the character room and keep type legible. Use the [editable SVG/EPS set](../assets/Kiyo/Kiyo-SVG-and-EPS.zip) for static artwork or the [Lottie pack](../assets/Kiyo/Kiyo-Lottie.zip) for animation. Keep nonessential motion optional and preserve a static pose for reduced motion.
+
+Use the [Kiyo Personality Guide](kiyo-personality-guide.md) across the site, assistant, product copy and social. Build new motion from the supplied pose vectors. Check continuous silhouettes at limb joins and grounded paw contact during walking. A full upright turn should show her side and back. Review new motion against the original silhouette before adoption.
 
 ## Documents, decks and print
 

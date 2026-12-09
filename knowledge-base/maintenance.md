@@ -276,3 +276,39 @@ Preserved the previous knowledge and bundle before recording P43. Reproduced and
 ### 8 December 2026 · Pitch deck, Kiyo and skill reinstall
 
 Rendered and reviewed the nine-slide deck, verified the submitted PNG archive, and recorded the team titles and testimonial clearance gap. Indexed Kiyo and checked the archive contents for the static, vector and animation formats. Reinstalled and validated both native skill packages. [Source and scope](project-source-register.md#p44-current-pitch-deck-and-kiyo)
+
+### 8 December 2026 · Android microphone and sidebar placement
+
+Archived the latest knowledge/bundle, including P44, before recording P45. Documented the Android permission defect and its physical-device verification limit, shared navigation ordering/icon correction, same-signer v3.7 and dashboard 40. Recorded 81 tests, successful synthetic browser microphone capture, isolated mobile/desktop layout review and verified signed delivery separately from actual Android hardware behavior. Updated selected hashes, validation and the explicit-source bundle; no agency baseline or reusable skill changed.
+
+### 9 December 2026 · Task-system update
+
+Preserved preceding knowledge before recording P46. Documented the comprehensive task workflow, legacy preservation, approval-gated AI fields, safe undo, 90 tests, mobile/desktop layouts, offline sync and read-only review of 31 saved tasks. Verified both Cloudflare builds, exact private web assets and signed dashboard 41 delivery, preserving the existing native APK and credentials. Physical-phone interaction remains unverified. Revalidated both unchanged project skills and refreshed selected hashes, validation and the explicit-source knowledge bundle. No reusable agency or commercial guidance changed.
+
+### 9 December 2026 · Pending expense actions
+
+Preserved the P46 knowledge/bundle before recording P47. Documented the stale-version review defect, settled-payment correction flow, durable serialized outbox, 97 passing tests and isolated mobile/desktop verification. Verified both Cloudflare builds, exact private web assets and signed dashboard 42. Distinguished a resumable two-step correction from an atomic database transaction and from a bank payment. Kept actual financial changes pending for the user; physical-phone interaction is unverified. Refreshed selected hashes, validation and the explicit-source bundle. Reusable skills and agency baseline are unchanged.
+
+### 9 December 2026 · Future plans, contributions and private alerts
+
+Recorded P48, the user's Firebase/reimbursement/project decisions, scoped implementation, source locators and verification. Preserved P44-P47 and historical release records. No reusable agency skill, agency baseline, client terms or role change. Kept credentials, private records, APKs, audio and app payloads outside the source-only archive. Prior seven maintained files are backed up in version-history/2026-12-09-before-future-plans-alerts.zip. Private main, both Cloudflare deployments and signed dashboard/native feed activation passed live checks. The authenticated notification inbox and private Firebase configuration also passed. Physical-phone delivery remains a coverage gap.
+
+### 9 December 2026 · Mobile menu scroll repair
+
+Recorded P49, the hidden-column reproduction, one-control implementation choice, scoped patch and verification. Preserved prior source records and backed up seven maintained files before changes. No reusable skill, agency baseline, role or private-record change. Source-only knowledge bundle now has 55 entries; private artifacts and physical-device coverage remain separate. Live activation evidence is maintained in the private receipt.
+
+### 9 December 2026 · Menu and Alert now update
+
+Recorded P50 and its explicit cleanup boundary, implementation, tests and source locators. Preserved prior sources and backed up seven maintained files. Kept the requested but unexecuted database cleanup distinct from the implemented UI/service changes. Source-only knowledge now has 56 entries. No credential, private app payload, reusable skill or agency baseline change.
+
+### 9 December 2026 · Menu label alignment
+
+Recorded P51, its source, scoped typography/icon/contrast repair and verified live dashboard 46. Preserved earlier sources and backed up seven maintained files. Source-only bundle has 57 entries. No skill/agency/data change; P50 cleanup remains unexecuted.
+
+### 9 December 2026 · Android notification sound repair
+
+Archived seven maintained records before P52. Recorded user-confirmed notification receipt, remaining no-SFX issue, scoped v3.9 sound-provider/channel repair, local test and verified live release. Preserved the distinction between FCM acceptance/display and audible hardware behavior. No real test alert, credential, agency baseline or reusable skill change. P50 cleanup remains unexecuted. Refreshed the selected-source bundle to 58 entries, excluding private app/audio/diagnostic payloads.
+
+### 9 December 2026 · Kiyo character guide and repository sync
+
+Archived the previous maintained records. Verified the original personality guide, checked the motion archive integrity, and validated the project and installed skills. Refreshed the combined snapshot with the app reports through dashboard 47 and the website source check. [Scope and access coverage](project-source-register.md#p53-kiyo-character-guidance-and-repository-review)
