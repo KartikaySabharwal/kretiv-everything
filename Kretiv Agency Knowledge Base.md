@@ -12,7 +12,7 @@ Kretiv is a brand-new marketing agency and creative partner to businesses, entre
 
 ## Current status
 
-- Planning the first client engagements. No current clients or completed client projects.
+- The 3 December baseline recorded Kretiv as planning its first engagements. The 8 December paperwork for one prospective engagement is in the private Agency Database. Verify its acceptance and delivery status from the original engagement record. [Document reconciliation](knowledge-base/project-source-register.md#p54-client-pack-editions-and-project-paperwork)
 - Shoots are a future capability. Confirm available footage and other source material before proposing work.
 - No primary offer, niche, lead segment or sales priority has been selected.
 - Keep the founder’s earlier organisations, client work and portfolio outside Kretiv’s agency records and recommendations.
@@ -104,3 +104,7 @@ The user confirmed Ishita now receives notifications but without Kiyo sound. And
 Kiyo uses she/her. Her personality guide is the reference for the website, product messages, visual work and the AI assistant. She is sweet, curious and a little clumsy. On interactive assistant surfaces, introduce her as Kretiv’s AI assistant. [Kiyo Personality Guide](Kiyo-Personality-Guide.md)
 
 The supplied poses remain the basis for new motion. The latest walk, jump, nose scratch and upright 3D turn are available for review. [Motion record](knowledge-base/asset-version-index.md#kiyo-connected-limbs-and-3d-turn-review)
+
+## Client Pack editions
+
+The document index now points to the six updated Word templates and letters, the alternate blank letterhead and the About working draft. The pitch deck remains the current agency presentation. [Document index](kretiv-docs/README.md) · [Source and verification](knowledge-base/project-source-register.md#p54-client-pack-editions-and-project-paperwork)

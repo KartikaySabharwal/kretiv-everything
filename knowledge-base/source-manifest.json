@@ -1911,6 +1911,110 @@
       "sha256": "aada886812511226d8af8c22ddf3331025184926ce1ca1fcacf49fdcf52251b8",
       "source_record": "P53",
       "review": "9 December Kiyo and repository sync"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 12438,
+      "sha256": "27a0eb90788fbf122adfaa6a4aeefa9a2ab5c7f62852bb49eb496f8a2bc16086",
+      "source_record": "P54",
+      "review": "9 December Client Pack edition reconciliation"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 66976,
+      "sha256": "d78636d4382e0c081fb25b0c4c92f1657c9b2a767d35a5ecc74639c16ce2816a",
+      "source_record": "P54",
+      "review": "9 December Client Pack edition reconciliation"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 29384,
+      "sha256": "46089800d16a3e1d7e760ccbd8a8db2aad529c1e7db88c3c18e1bbc0834000d7",
+      "source_record": "P54",
+      "review": "9 December Client Pack edition reconciliation"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 32570,
+      "sha256": "d5cd9442f842801cc1b0eae750135394239e209025c0a3e4db77454c278b3cc1",
+      "source_record": "P54",
+      "review": "9 December Client Pack edition reconciliation"
+    },
+    {
+      "source": "kretiv-docs/README.md",
+      "project_snapshot": "kretiv-docs/README.md",
+      "bytes": 2679,
+      "sha256": "3b285c92f6990affc05797cdfebc80c02ac9783ee7d29ed6bec63916af6fb773",
+      "source_record": "P54",
+      "review": "9 December Client Pack edition reconciliation"
+    },
+    {
+      "source": "kretiv-docs/Kretiv - Client NDA.docx",
+      "project_snapshot": "kretiv-docs/Kretiv - Client NDA.docx",
+      "bytes": 331515,
+      "sha256": "f2c84cd561c9428fa74ee9d74df8a729e262f8a5219017c4eac0a686895c9529",
+      "source_record": "P54",
+      "review": "9 December Client Pack edition reconciliation"
+    },
+    {
+      "source": "kretiv-docs/Kretiv - Client Services Agreement.docx",
+      "project_snapshot": "kretiv-docs/Kretiv - Client Services Agreement.docx",
+      "bytes": 330852,
+      "sha256": "0f2d9a994c3d2c827ae6104a6aeef0ab1bd80ce16ef3cf3d5f86dc91ab454e7d",
+      "source_record": "P54",
+      "review": "9 December Client Pack edition reconciliation"
+    },
+    {
+      "source": "kretiv-docs/Kretiv - Freelance Agreement.docx",
+      "project_snapshot": "kretiv-docs/Kretiv - Freelance Agreement.docx",
+      "bytes": 330273,
+      "sha256": "c114cd8abb7a6083731aa1b0fbd1cbd40642a1203b642f81333e5cb201fb7437",
+      "source_record": "P54",
+      "review": "9 December Client Pack edition reconciliation"
+    },
+    {
+      "source": "kretiv-docs/Kretiv - Freelancer NDA.docx",
+      "project_snapshot": "kretiv-docs/Kretiv - Freelancer NDA.docx",
+      "bytes": 328424,
+      "sha256": "5a079012e73e7afdcece994726d5d2bf63beee27d914cf715e886c25f7a69e77",
+      "source_record": "P54",
+      "review": "9 December Client Pack edition reconciliation"
+    },
+    {
+      "source": "kretiv-docs/Kretiv - Onboarding and Welcome Letter.docx",
+      "project_snapshot": "kretiv-docs/Kretiv - Onboarding and Welcome Letter.docx",
+      "bytes": 325301,
+      "sha256": "b977fd47f5de88e9b54b7edfbda5f4fc2217a2b7e5b3dfc166962402bd8212c1",
+      "source_record": "P54",
+      "review": "9 December Client Pack edition reconciliation"
+    },
+    {
+      "source": "kretiv-docs/Kretiv - Thank-you Letter.docx",
+      "project_snapshot": "kretiv-docs/Kretiv - Thank-you Letter.docx",
+      "bytes": 324917,
+      "sha256": "72be34601606cba58722b6791746c74bf12345f5b2ffe7e1d6d8fc3ef8493e03",
+      "source_record": "P54",
+      "review": "9 December Client Pack edition reconciliation"
+    },
+    {
+      "source": "kretiv-docs/Kretiv - Letter Head.docx",
+      "project_snapshot": "kretiv-docs/Kretiv - Letter Head.docx",
+      "bytes": 322999,
+      "sha256": "249ce345de38ca23e1d63c4cf5be4a28a32e59055991715c72b9341a97365b1d",
+      "source_record": "P54",
+      "review": "9 December Client Pack edition reconciliation"
+    },
+    {
+      "source": "kretiv-docs/Kretiv-About.docx",
+      "project_snapshot": "kretiv-docs/Kretiv-About.docx",
+      "bytes": 325566,
+      "sha256": "afc69e7e0d5af783222aa81f87d2ab0fc5eb4c0e7f69c9ebde58768794bf4364",
+      "source_record": "P54",
+      "review": "9 December Client Pack edition reconciliation"
     }
   ],
   "chat_sources": [

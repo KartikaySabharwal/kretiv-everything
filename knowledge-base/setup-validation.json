@@ -1622,5 +1622,13 @@
     "kiyo_review_clips": 4,
     "combined_remote_visibility": "public at review",
     "docs_pitchdeck_matches_master": true
+  },
+  "client_pack_reconciliation_2026_12_09": {
+    "source_record": "P54",
+    "revised_generic_templates": 6,
+    "additional_word_files": 2,
+    "deck_export_hash_matches": 2,
+    "agency_guide_archived_master_match": true,
+    "engagement_execution": "unverified"
   }
 }

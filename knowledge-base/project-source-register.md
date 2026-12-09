@@ -506,3 +506,11 @@ On 9 December 2026 the user specified that the personality guide should be reusa
 The user directed the motion revisions back to the supplied pose art and clarified an upright 360° turn. The latest local four-clip delivery includes three vector animations and a volume-based 3D turn. Archive contents and verification data were checked. The clips remain under review. [Asset scope](asset-version-index.md#kiyo-connected-limbs-and-3d-turn-review)
 
 Recent accessible Codex project messages were reviewed. The available ChatGPT history returned no chats assigned to Kretiv Backend. The website remains a source reference, with deployment status outside this sync. [Source check](website-implementation-2026-12-02.md#9-december--redesign-source)
+
+## P54 Client Pack editions and project paperwork
+
+9 December 2026. Compared the maintained Agency Database Client Pack against the private docs checkout. Six generic Word masters dated 3 December differ from the repository edition. The later masters contain editable agreement, NDA and letter copy. The 5 December blank Word letterhead and About working draft are additional reusable documents. Verified all eight source packages and retained their bytes. The Agency Guide PDF and archived Word master match their earlier edition. Both pitch deck exports still match their source files.
+
+The pack also contains a calling draft with a third-party roofing example. Treat it as a historical draft. The example does not establish a Kretiv client, niche or service promise.
+
+The 8 December ApexClub / Euphoria 27 folder contains project-specific quotation and agreement records. One PDF contains a populated PDF signature field. A second local copy has no populated signature field. This check did not establish complete execution, which copy governs, payment or delivery. Keep the documents, commercial details and signature data in the original private folder. The 3 December agency baseline is dated context. Use the authoritative engagement record to verify later client status.

@@ -198,3 +198,7 @@ The user supplied four screenshots and asked to correct the leg joins, rebuild t
 ## Kiyo personality guide
 
 The [workspace copy](../Kiyo-Personality-Guide.md) matches the master in D:/Projects/Kretiv/Branding/Cat. The [skill copy](../kretiv-design/references/kiyo-personality-guide.md) links to the bundled visual guidance. Use the personality guide for mascot voice, interface copy and assistant behavior. [Source and scope](project-source-register.md#p53-kiyo-character-guidance-and-repository-review)
+
+## 9 December Client Pack reconciliation
+
+The [document index](../kretiv-docs/README.md) lists six updated Word editions, a blank Client Pack letterhead, the About working draft and the archived Agency Guide. The source masters remain in D:/Projects/Kretiv/Agency Database/Documents/Kretiv Client Pack. Separate project-specific paperwork is indexed by its status in the [source register](project-source-register.md#p54-client-pack-editions-and-project-paperwork).
