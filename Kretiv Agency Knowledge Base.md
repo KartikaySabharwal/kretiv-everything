@@ -101,7 +101,7 @@ The user confirmed Ishita now receives notifications but without Kiyo sound. And
 
 ## Kiyo across Kretiv
 
-Kiyo uses she/her. Her personality guide is the reference for the website, product messages, visual work and the AI assistant. She is sweet, curious and a little clumsy. On interactive assistant surfaces, introduce her as Kretiv’s AI assistant. [Kiyo Personality Guide](Kiyo-Personality-Guide.md)
+Kiyo uses she/her. Her personality guide is the reference for the website, product messages, visual work and the AI assistant. She is sweet, curious and a little clumsy. On interactive assistant surfaces, introduce her as Kretiv’s AI assistant. In public founder and agency copy, treat her as a fictional mascot concept while public availability is unconfirmed. [Kiyo Personality Guide](Kiyo-Personality-Guide.md)
 
 The supplied poses remain the basis for new motion. The latest walk, jump, nose scratch and upright 3D turn are available for review. [Motion record](knowledge-base/asset-version-index.md#kiyo-connected-limbs-and-3d-turn-review)
 

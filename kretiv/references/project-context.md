@@ -13,4 +13,4 @@ Keep historical lead research and prior organisations outside current positionin
 
 For an overview or proposal, use the current pitch deck recorded in the agency knowledge base. Its testimonial slide needs attribution and clearance before the quotes can serve as Kretiv client proof.
 
-Use the maintained Kiyo Personality Guide for mascot, copy and assistant work. Kiyo uses she/her and is sweet, curious and a little clumsy. Introduce her as an AI assistant on surfaces where people can interact with her.
+Use the maintained Kiyo Personality Guide for mascot, copy and assistant work. Kiyo uses she/her and is sweet, curious and a little clumsy. Treat Kiyo as a fictional mascot in founder and agency copy. Check current release status before describing her as an available AI assistant. Introduce her as an AI assistant on surfaces where people can interact with her.

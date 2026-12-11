@@ -228,3 +228,7 @@ The [Kretiv Writing folder](../kretiv-writing/) includes its entry point, Codex 
 
 - [India market sizing and industry research](india-market-sizing-2026-12-11.md) is the maintained summary. The originating Codex chat holds the working estimates and industry pitch examples.
 - [Mobile website preview](website-implementation-2026-12-02.md#11-december--mobile-website-preview) was verified in the website chat. Its local source is the dedicated Kretiv Website checkout at committed base fc06992 with working-tree edits. Combined knowledge contains the summary.
+
+## 11 December Kiyo public copy guidance
+
+The [voice reference](../kretiv-writing/references/website-voice.md) and [agency skill context](../kretiv/references/project-context.md) record the founder-copy correction. The [personality guide](../Kiyo-Personality-Guide.md) remains the reference for fictional character voice and behavior. [Originating decision](project-source-register.md#p62-kiyo-in-public-writing)

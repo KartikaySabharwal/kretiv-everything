@@ -2450,6 +2450,62 @@
       "sha256": "4e3be20f0ceade7e71a65e08348ae4128162f410fa106670a20fdd50423f75b9",
       "source_record": "P61",
       "review": "11 December manual repository review"
+    },
+    {
+      "source": "kretiv/references/project-context.md",
+      "project_snapshot": "kretiv/references/project-context.md",
+      "bytes": 3000,
+      "sha256": "7d1e92e2ac8252f063b01e4edf8f7670e452a6f13549cbef8303ac207379900a",
+      "source_record": "P62",
+      "review": "11 December Kiyo public copy correction"
+    },
+    {
+      "source": "kretiv-writing/references/website-voice.md",
+      "project_snapshot": "kretiv-writing/references/website-voice.md",
+      "bytes": 3444,
+      "sha256": "2bbb1782eeb6bfbc8f5054d5b7e62d336b2ce36855cea2da45f17783b6ac4cdc",
+      "source_record": "P62",
+      "review": "11 December Kiyo public copy correction"
+    },
+    {
+      "source": "Agency-Baseline.md",
+      "project_snapshot": "Agency-Baseline.md",
+      "bytes": 1364,
+      "sha256": "14681ef09e148a159dd7f26207ddd81c88e7f2d037ee7249221bbe3d8e39bd1c",
+      "source_record": "P62",
+      "review": "11 December Kiyo public copy correction"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 14020,
+      "sha256": "0238de49a5b5d4a6b61eb9910a66b715d1eb0dc617a2f439354377991eb78397",
+      "source_record": "P62",
+      "review": "11 December Kiyo public copy correction"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 77375,
+      "sha256": "d806e58bec560cbb6e7b38f269757c5705e0ea3fd8d3b01128ecd64ae7bb8ba7",
+      "source_record": "P62",
+      "review": "11 December Kiyo public copy correction"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 32279,
+      "sha256": "dec42e55a45b16ca3513196837380e8f451147c1eacb2a2e4aaafe0b70310a76",
+      "source_record": "P62",
+      "review": "11 December Kiyo public copy correction"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 35909,
+      "sha256": "819ad4a846245e46d4d5b120ac6b61ba018b846841056a0b9fa53cdd5c14683f",
+      "source_record": "P62",
+      "review": "11 December Kiyo public copy correction"
     }
   ],
   "chat_sources": [
@@ -2578,6 +2634,12 @@
       "source": "Kretiv website mobile preview",
       "url": "codex://threads/01a2637a-f064-73d0-b1ba-61cd0a34a041",
       "source_record": "P61",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "source": "Create Kretiv writing skill",
+      "url": "codex://threads/01a25b8f-4de4-7e91-afc2-bcad38bb7ed9",
+      "source_record": "P62",
       "checked_date": "2026-12-11"
     }
   ],

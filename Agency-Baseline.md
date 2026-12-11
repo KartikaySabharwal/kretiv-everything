@@ -16,4 +16,4 @@ This baseline supersedes earlier descriptions, portfolio assumptions and acquisi
 
 ## Team and brand character
 
-Kiyo is Kretiv's black-cat mascot and a playful member of the team. Use the [agency knowledge base](Kretiv%20Agency%20Knowledge%20Base.md) for the current pitch deck and named team roles.
+Kiyo is Kretiv's fictional black-cat mascot. Check current release status before describing her as an available AI assistant. Use the [agency knowledge base](Kretiv%20Agency%20Knowledge%20Base.md) for the current pitch deck and named team roles.
