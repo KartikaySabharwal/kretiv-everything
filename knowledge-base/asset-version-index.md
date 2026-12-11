@@ -219,3 +219,7 @@ The [current skill](../kretiv-writing/SKILL.md) now includes [website voice note
 ## 10 December writing package
 
 The [Kretiv Writing folder](../kretiv-writing/) includes its entry point, Codex metadata and seven drafting references. The project and installed copies match by SHA-256. The combined knowledge bundle includes the package. [Repository scope](project-source-register.md#p58-writing-skill-repository-sync)
+
+## 10 December shared browser pilot
+
+[P59](shared-browser-pilot-2026-12-10.md). Editable host source: apps/document-studio/work/shared-browser. Private package: outputs/Kretiv_Shared_Browser_Pilot.zip. The source-only bundle excludes the package and all app/session payloads.

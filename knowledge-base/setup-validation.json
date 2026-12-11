@@ -1661,5 +1661,33 @@
     "design_main": "93ed6bb1817abefdad0478433a05092864874322",
     "combined_visibility_at_review": "public",
     "writing_in_daily_sync": true
+  },
+  "shared_browser_pilot_2026_12_10": {
+    "source": "P59",
+    "report": "knowledge-base/shared-browser-pilot-2026-12-10.md",
+    "buildingAndPublishing": "private main and dormant hosted app integration verified",
+    "serviceTests": 106,
+    "fixtureLayouts": [
+      320,
+      390,
+      1440
+    ],
+    "actualStreamingAndAccountChecks": "pending Linux host",
+    "privatePayloadsIncluded": false,
+    "commit": "e9b20acbca980183c4fa64e47886a0682f2e033a",
+    "repositoryAndPilotTests": 108,
+    "cloudflareBuilds": {
+      "sync": "871e0530-82a2-4200-9649-a5aa83f1db7c",
+      "downloads": "2ae85512-0ef4-423a-aa74-4ee59c691fd7"
+    },
+    "pilotEnabled": false
+  },
+  "repository_sync_2026_12_11": {
+    "source_record": "P60",
+    "website_source_commit": "fc06992df370ba984c9c4a4f6f13dd48b54e6785",
+    "dashboard": 48,
+    "shared_browser_host": "pending",
+    "installed_skill_hashes_match": true,
+    "combined_visibility_at_review": "public"
   }
 }

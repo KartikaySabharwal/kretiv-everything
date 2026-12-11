@@ -113,3 +113,7 @@ The document index now points to the six updated Word templates and letters, the
 ## Kretiv Writing
 
 Use the [Kretiv Writing skill](kretiv-writing/SKILL.md) with the Kretiv agency skill to research, draft, co-author and revise writing. It draws on the current agency knowledge and website voice, checks new topics against recent drafts, and handles editorial, sales, social, web, operational and longer-document work. [Source and verification](knowledge-base/project-source-register.md#p57-kretiv-writing-voice-and-range)
+
+## Shared browser pilot
+
+Dashboard 48 adds Shared browser to the Kretiv menu. It shows Waiting for a browser host. Live WhatsApp and LinkedIn sessions still require an always-on Linux host and account testing. [Pilot scope and checks](knowledge-base/shared-browser-pilot-2026-12-10.md)

@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-10",
+  "review_date": "2026-12-11",
   "timezone": "Asia/Calcutta",
   "entries": [
     {
@@ -2305,6 +2305,103 @@
       "sha256": "ec82551baf80ef9f521210f4ac16ce6e0658877666af1622483ee8d2eaa91d51",
       "source_record": "P58",
       "review": "10 December repository update"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "source_record": "P59",
+      "bytes": 13187,
+      "sha256": "86ec69857dd884ea28c235d8ae129f061cefed45125462df3c8252f55d87a3e5",
+      "review": "Shared browser pilot scope and synthetic verification"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "source_record": "P59",
+      "bytes": 74330,
+      "sha256": "aa3646f23f7604eaf053d87c9be3ad9e2549b8b0031292772ca1b507e902d8a7",
+      "review": "Shared browser pilot scope and synthetic verification"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "source_record": "P59",
+      "bytes": 31319,
+      "sha256": "39f3a11a2e88d88871bf986cc79cc83017d3d21bd11f523a8b20d9eb9a94a1ef",
+      "review": "Shared browser pilot scope and synthetic verification"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "source_record": "P59",
+      "bytes": 34636,
+      "sha256": "b9d5ba016f8873930e6cbe783ae20f634ac0e1962491c015756d277db5dbae53",
+      "review": "Shared browser pilot scope and synthetic verification"
+    },
+    {
+      "source": "knowledge-base/shared-browser-pilot-2026-12-10.md",
+      "source_record": "P59",
+      "bytes": 1889,
+      "sha256": "d80f3022b60e8f7b2f74ecc2594fe3fb890fcc71c64d1038ab50bb6deff8909d",
+      "review": "Shared browser pilot scope and synthetic verification"
+    },
+    {
+      "source": "knowledge-base/shared-browser-pilot-2026-12-10.md",
+      "source_record": "P59",
+      "bytes": 2492,
+      "sha256": "c32ee7324e5f5c27e76af0ec54c636dd3dd2bfcfcff593d8e485d87b8d6d3b39",
+      "review": "Private main and gated Cloudflare delivery verification"
+    },
+    {
+      "source": "knowledge-base/shared-browser-pilot-2026-12-10.md",
+      "source_record": "P59",
+      "bytes": 3000,
+      "sha256": "a0f9dcae9d33d4ae41d88478f5853cbaa0041f7cdcc996b0dd33d555a696f02e",
+      "review": "Dashboard 48 makes setup status visible; remote host still pending"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 13176,
+      "sha256": "dbfb519fcc9c980be2798009b3833bd4d1f8cb04c13ca47593d6ed231e5b812a",
+      "source_record": "P60",
+      "review": "11 December repository sync"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 75339,
+      "sha256": "4bb4ac7a8efc8a56b7d5b97042c6be4b6b5aa7b0128822271ed40f81706d0d72",
+      "source_record": "P60",
+      "review": "11 December repository sync"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 31319,
+      "sha256": "39f3a11a2e88d88871bf986cc79cc83017d3d21bd11f523a8b20d9eb9a94a1ef",
+      "source_record": "P60",
+      "review": "11 December repository sync"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 34972,
+      "sha256": "f5cfc45c25b018efc0d9cb0e38ed367ec44914b138fc98d38057e95ba0cbe0d4",
+      "source_record": "P60",
+      "review": "11 December repository sync"
+    },
+    {
+      "source": "knowledge-base/website-implementation-2026-12-02.md",
+      "project_snapshot": "knowledge-base/website-implementation-2026-12-02.md",
+      "bytes": 11248,
+      "sha256": "2de3f2c2e7e65193be3dff01020f06f3c57716478cdfb9232f323bbb504ab1ce",
+      "source_record": "P60",
+      "review": "11 December repository sync"
+    },
+    {
+      "source": "knowledge-base/shared-browser-pilot-2026-12-10.md",
+      "project_snapshot": "knowledge-base/shared-browser-pilot-2026-12-10.md",
+      "bytes": 3000,
+      "sha256": "a0f9dcae9d33d4ae41d88478f5853cbaa0041f7cdcc996b0dd33d555a696f02e",
+      "source_record": "P60",
+      "review": "11 December repository sync"
     }
   ],
   "chat_sources": [
@@ -2417,6 +2514,11 @@
       "source": "Restore redesign to main · 01a256c1-4fcd-7da3-aa32-1882f7a042f1",
       "source_record": "P53",
       "checked_date": "2026-12-09"
+    },
+    {
+      "source": "Kretiv Backend user approved building shared remote browser pilot",
+      "source_record": "P59",
+      "checked_date": "2026-12-10"
     }
   ],
   "baseline_review_date": "2026-11-30",

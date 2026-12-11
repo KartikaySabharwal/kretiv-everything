@@ -333,3 +333,11 @@ Recorded P57, local website language and source provenance, broader writing rese
 ### 10 December 2026 · Writing package in the combined repository
 
 Validated all three skill packages and verified that their installed files match the maintained copies. Added the writing package, routing instructions and source record to the combined checkout and refreshed its knowledge bundle. Verified the dedicated website source revision and both specialist repository heads. The existing daily sync now includes Kretiv Writing. [Coverage](project-source-register.md#p58-writing-skill-repository-sync)
+
+### 10 December 2026 · Shared browser pilot
+
+Archived the prior records, indexed P59 and refreshed the selected-source bundle. Recorded synthetic verification and the Linux host dependency separately from live app compatibility.
+
+### 11 December 2026 · App and website records
+
+Synced the dashboard 48 setup status and latest website source into the combined checkout. Verified the installed skills, Client Pack masters and pitch deck exports, and refreshed the knowledge bundle. [Source coverage](project-source-register.md#p60-app-and-website-source-review)

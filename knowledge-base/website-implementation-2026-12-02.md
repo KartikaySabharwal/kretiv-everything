@@ -67,3 +67,7 @@ Private main was verified at 38ef5b8. It includes the earlier source snapshot at
 ## 10 December · Startup recovery source
 
 The private website's default branch advanced to 8eb15e2. The two latest commits address loading and startup recovery. The reviewed change set covers the main app, HTML, public CMS code, stylesheet and startup-loading tests. Live deployment and test results for this commit remain unverified. [Source commit](https://github.com/KartikaySabharwal/kretiv-site/commit/8eb15e25348b4f8fdd69519c25a89c17dda38570)
+
+## 11 December · Kiyo and mobile startup source
+
+Private main was verified at fc06992. The source includes Kiyo’s supplied personality guide and voice updates, along with mobile startup and resource-loading changes. The repository describes demo and live assistant modes. This check confirms the source revision. The deployed site, provider activation and current test results remain unverified here. [Source commit](https://github.com/KartikaySabharwal/kretiv-site/commit/fc06992df370ba984c9c4a4f6f13dd48b54e6785)

@@ -547,3 +547,15 @@ Three matched briefs were run independently with explicit invocation of the prev
 10 December 2026. The user asked to include Kretiv Writing in the repository. Verified all nine files against the installed package, ran the skill validator for all three project and installed skills, and checked the writing package’s relative links. The package and its P55–P57 history are included in the combined checkout and knowledge bundle. The daily sync now covers the three Kretiv skills.
 
 The available ChatGPT history had no chats assigned to the Kretiv Backend project. The writing chat was reviewed through Codex. The latest website commit was downloaded for source review. [Website reference](website-implementation-2026-12-02.md#10-december--startup-recovery-source)
+
+## P59 Shared browser pilot
+
+10 December 2026. User approved building the proposed remote browser for one WhatsApp account and three LinkedIn accounts. [Source and verification](shared-browser-pilot-2026-12-10.md). Local pilot checks passed with synthetic data. The signed dashboard 48 release exposes the menu entry and setup status. Browser hosting and real-account compatibility await an always-on Linux host.
+
+## P60 App and website source review
+
+11 December 2026. Verified the latest app handoff in the Kretiv Backend chat against the maintained pilot report. Dashboard 48 exposes the Shared browser entry, and the authenticated view reports it is waiting for a browser host. Actual account pairing and use remain pending. [App source and release](shared-browser-pilot-2026-12-10.md)
+
+The dedicated website source at fc06992 contains the approved Kiyo character guidance and startup fixes. Hosted behavior remains unverified in this review. [Website source](website-implementation-2026-12-02.md#11-december--kiyo-and-mobile-startup-source)
+
+The recent Codex project messages on writing and lead research concern individual briefs. They establish no new agency-wide market priority or completed send. The available ChatGPT history returned no matching project chats. All three installed skills match the maintained packages.
