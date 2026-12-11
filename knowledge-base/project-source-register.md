@@ -559,3 +559,11 @@ The available ChatGPT history had no chats assigned to the Kretiv Backend projec
 The dedicated website source at fc06992 contains the approved Kiyo character guidance and startup fixes. Hosted behavior remains unverified in this review. [Website source](website-implementation-2026-12-02.md#11-december--kiyo-and-mobile-startup-source)
 
 The recent Codex project messages on writing and lead research concern individual briefs. They establish no new agency-wide market priority or completed send. The available ChatGPT history returned no matching project chats. All three installed skills match the maintained packages.
+
+## P61 Market research and mobile website preview
+
+11 December 2026. The user asked for an approximate market size and industries to consider. The research chat produced an illustrative India serviceable-market model and examples of industry-specific pitches using assets buyers might already have. Buyer eligibility, budgets and agency niche remain open. [Originating market research](codex://threads/01a26403-bdd2-7bd0-9e48-efe1b468f9ae) · [Working estimate](india-market-sizing-2026-12-11.md)
+
+The user requested that mobile mirror the desktop animation sequence in one continuous vertical scroll. The local website preview was verified in the originating chat. The dedicated private default branch is still at fc06992 and the preview checkout has uncommitted edits. [Originating website chat](codex://threads/01a2637a-f064-73d0-b1ba-61cd0a34a041) · [Website source and preview](website-implementation-2026-12-02.md#11-december--mobile-website-preview)
+
+The writing chat contains an individual LinkedIn brief with research and a revision underway. The Treg setup concerns a tool and account, with no confirmed agency-wide workflow. Available ChatGPT history contained no chats assigned to Kretiv Backend. All 22 project skill files matched the installed and combined copies and passed skill validation. The document and design editions matched the specialist repositories.

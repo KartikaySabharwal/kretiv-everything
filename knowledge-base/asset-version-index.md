@@ -223,3 +223,8 @@ The [Kretiv Writing folder](../kretiv-writing/) includes its entry point, Codex 
 ## 10 December shared browser pilot
 
 [P59](shared-browser-pilot-2026-12-10.md). Editable host source: apps/document-studio/work/shared-browser. Private package: outputs/Kretiv_Shared_Browser_Pilot.zip. The source-only bundle excludes the package and all app/session payloads.
+
+## 11 December market research and mobile website preview
+
+- [India market sizing and industry research](india-market-sizing-2026-12-11.md) is the maintained summary. The originating Codex chat holds the working estimates and industry pitch examples.
+- [Mobile website preview](website-implementation-2026-12-02.md#11-december--mobile-website-preview) was verified in the website chat. Its local source is the dedicated Kretiv Website checkout at committed base fc06992 with working-tree edits. Combined knowledge contains the summary.

@@ -1689,5 +1689,16 @@
     "shared_browser_host": "pending",
     "installed_skill_hashes_match": true,
     "combined_visibility_at_review": "public"
+  },
+  "manual_repository_review_2026_12_11": {
+    "source_record": "P61",
+    "project_and_installed_skills_validated": 6,
+    "skill_files_matching_installed_and_combined": 22,
+    "docs_source_and_repo_files_matching": 14,
+    "design_skill_files_matching_after_git_line_endings": 8,
+    "website_default_branch": "fc06992df370ba984c9c4a4f6f13dd48b54e6785",
+    "website_preview": "Uncommitted local source. Originating chat reports 84 tests, typecheck, build and responsive checks.",
+    "market_research": "Illustrative assumptions. Published pricing example verified, company and LLP stock count not independently confirmed.",
+    "chatgpt_project_matches": 0
   }
 }

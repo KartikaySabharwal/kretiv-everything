@@ -341,3 +341,7 @@ Archived the prior records, indexed P59 and refreshed the selected-source bundle
 ### 11 December 2026 · App and website records
 
 Synced the dashboard 48 setup status and latest website source into the combined checkout. Verified the installed skills, Client Pack masters and pitch deck exports, and refreshed the knowledge bundle. [Source coverage](project-source-register.md#p60-app-and-website-source-review)
+
+### 11 December 2026 · Manual repository review
+
+Recorded the India sizing assumptions and industry ideas, and the locally verified mobile website preview. Preserved the preceding maintained files and knowledge bundle. Validated the current project and installed skills and matched the document and design editions to specialist repository contents. [Source coverage](project-source-register.md#p61-market-research-and-mobile-website-preview)

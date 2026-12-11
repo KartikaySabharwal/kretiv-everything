@@ -2402,6 +2402,54 @@
       "sha256": "a0f9dcae9d33d4ae41d88478f5853cbaa0041f7cdcc996b0dd33d555a696f02e",
       "source_record": "P60",
       "review": "11 December repository sync"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 13903,
+      "sha256": "be3e1823a77fd9663883135c63e0bf14758ba1bb8935260e15dfc8ad05367df3",
+      "source_record": "P61",
+      "review": "11 December manual repository review"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 76726,
+      "sha256": "46be551e88c4e589337ab9ba5eb86a82f4ab23c05ee24e0453d2232b1bbfcee0",
+      "source_record": "P61",
+      "review": "11 December manual repository review"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 31861,
+      "sha256": "d4be9a6c36d2a21bd303f2ade21aa7a0a4022e83789512c0a6d0ecae70e79bb0",
+      "source_record": "P61",
+      "review": "11 December manual repository review"
+    },
+    {
+      "source": "knowledge-base/website-implementation-2026-12-02.md",
+      "project_snapshot": "knowledge-base/website-implementation-2026-12-02.md",
+      "bytes": 12093,
+      "sha256": "0b68617cacb9f7449d8d47fba1cf11e269d4331c8cd47b951b8e44db276fa956",
+      "source_record": "P61",
+      "review": "11 December manual repository review"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 35421,
+      "sha256": "6437e4a00e3b1db11c5cf1fca296e730a6c979004217fd7eb2cec8e106999a0f",
+      "source_record": "P61",
+      "review": "11 December manual repository review"
+    },
+    {
+      "source": "knowledge-base/india-market-sizing-2026-12-11.md",
+      "project_snapshot": "knowledge-base/india-market-sizing-2026-12-11.md",
+      "bytes": 1744,
+      "sha256": "4e3be20f0ceade7e71a65e08348ae4128162f410fa106670a20fdd50423f75b9",
+      "source_record": "P61",
+      "review": "11 December manual repository review"
     }
   ],
   "chat_sources": [
@@ -2519,6 +2567,18 @@
       "source": "Kretiv Backend user approved building shared remote browser pilot",
       "source_record": "P59",
       "checked_date": "2026-12-10"
+    },
+    {
+      "source": "India serviceable-market and industries research",
+      "url": "codex://threads/01a26403-bdd2-7bd0-9e48-efe1b468f9ae",
+      "source_record": "P61",
+      "checked_date": "2026-12-11"
+    },
+    {
+      "source": "Kretiv website mobile preview",
+      "url": "codex://threads/01a2637a-f064-73d0-b1ba-61cd0a34a041",
+      "source_record": "P61",
+      "checked_date": "2026-12-11"
     }
   ],
   "baseline_review_date": "2026-11-30",

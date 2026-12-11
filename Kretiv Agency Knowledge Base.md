@@ -117,3 +117,8 @@ Use the [Kretiv Writing skill](kretiv-writing/SKILL.md) with the Kretiv agency s
 ## Shared browser pilot
 
 Dashboard 48 adds Shared browser to the Kretiv menu. It shows Waiting for a browser host. Live WhatsApp and LinkedIn sessions still require an always-on Linux host and account testing. [Pilot scope and checks](knowledge-base/shared-browser-pilot-2026-12-10.md)
+
+## 11 December project review
+
+- **Market research.** The India serviceable-market model is an internal scenario. It uses assumed eligible-buyer shares and one public provider's price as a proxy, with the reported company and LLP count still awaiting independent verification. The industry list is a set of pitches to explore. [Research and assumptions](knowledge-base/india-market-sizing-2026-12-11.md)
+- **Website.** The dedicated local preview implements one continuous vertical mobile page and the desktop About reveal sequence. The website chat reports 84 passing tests, typecheck, build and responsive checks. [Preview scope](knowledge-base/website-implementation-2026-12-02.md#11-december--mobile-website-preview)

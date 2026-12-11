@@ -71,3 +71,9 @@ The private website's default branch advanced to 8eb15e2. The two latest commits
 ## 11 December · Kiyo and mobile startup source
 
 Private main was verified at fc06992. The source includes Kiyo’s supplied personality guide and voice updates, along with mobile startup and resource-loading changes. The repository describes demo and live assistant modes. This check confirms the source revision. The deployed site, provider activation and current test results remain unverified here. [Source commit](https://github.com/KartikaySabharwal/kretiv-site/commit/fc06992df370ba984c9c4a4f6f13dd48b54e6785)
+
+## 11 December · Mobile website preview
+
+The user requested a single vertical mobile page with the desktop About animation sequence. The preview brings the main sections into one continuous scroll. About first shows the centered “What is Kretiv?” title, then reveals the paragraph and the “Why Kretiv?” heading and paragraph in sequence. The motion reverses when scrolling back.
+
+The originating chat reports 84 passing tests plus typecheck and build, with checks in phone portrait and landscape, tablet, desktop and reduced-motion layouts. This sync verified that the dedicated checkout is at fc06992 with uncommitted changes, and that the private default branch still points to fc06992. Live deployment of the preview changes remains unverified. [Originating website chat](codex://threads/01a2637a-f064-73d0-b1ba-61cd0a34a041)
