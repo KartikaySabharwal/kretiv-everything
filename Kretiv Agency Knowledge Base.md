@@ -122,3 +122,9 @@ Dashboard 48 adds Shared browser to the Kretiv menu. It shows Waiting for a brow
 
 - **Market research.** The India serviceable-market model is an internal scenario. It uses assumed eligible-buyer shares and one public provider's price as a proxy, with the reported company and LLP count still awaiting independent verification. The industry list is a set of pitches to explore. [Research and assumptions](knowledge-base/india-market-sizing-2026-12-11.md)
 - **Website.** The dedicated local preview implements one continuous vertical mobile page and the desktop About reveal sequence. The website chat reports 84 passing tests, typecheck, build and responsive checks. [Preview scope](knowledge-base/website-implementation-2026-12-02.md#11-december--mobile-website-preview)
+
+## 12 December lead research brief
+
+The user requested an n8n workflow for morning lead research, targeting 100–200 leads daily and delivering a ten-column Google Sheet. The sample describes one India research filter. The originating chat is still in progress. [Requirements and status](knowledge-base/project-source-register.md#p63-lead-research-automation-brief-and-incoming-templates)
+
+Two incoming files in the Agency Database Templates folder were reviewed as local references. The Instagram onboarding questionnaire needs its account-access section revised before client use. The competitor workbook's origin and adoption are unconfirmed. [Template review](knowledge-base/asset-version-index.md#12-december-incoming-template-review)

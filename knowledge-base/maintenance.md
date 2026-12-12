@@ -349,3 +349,7 @@ Recorded the India sizing assumptions and industry ideas, and the locally verifi
 ### 11 December 2026 · Kiyo public copy correction
 
 Updated the agency context and writing voice reference before syncing the clarified mascot status into the baseline and knowledge. Reviewed the founder drafts and checked the dedicated site and app source commits. Verified all three skill packages and the current document and design copies. The available ChatGPT history showed no Kretiv Backend project. [Source and scope](project-source-register.md#p62-kiyo-in-public-writing)
+
+### 12 December 2026 · Lead research brief and template review
+
+Recorded the requested lead research workflow and its in-progress status after reviewing the project chat and both screenshots. Reviewed two incoming templates and recorded their status and original fingerprints. The maintained and installed skills, reusable Client Pack and design assets still match the previous editions. The private site and app source heads are unchanged. ChatGPT project message history could not be checked in this run. [Source and scope](project-source-register.md#p63-lead-research-automation-brief-and-incoming-templates)

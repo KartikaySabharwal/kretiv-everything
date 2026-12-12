@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-11",
+  "review_date": "2026-12-12",
   "timezone": "Asia/Calcutta",
   "entries": [
     {
@@ -2506,6 +2506,52 @@
       "sha256": "819ad4a846245e46d4d5b120ac6b61ba018b846841056a0b9fa53cdd5c14683f",
       "source_record": "P62",
       "review": "11 December Kiyo public copy correction"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 14768,
+      "sha256": "8ed249c602218f8fd3993e8916c25eb1cf5798ae48611e22c407f7930131f544",
+      "source_record": "P63",
+      "review": "12 December lead research brief and template review"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 79291,
+      "sha256": "72e4bf3fdf8f9788d91d374edadcb57b9d5b7f2ac997e9181e628b90e0d45412",
+      "source_record": "P63",
+      "review": "12 December lead research brief and template review"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 32962,
+      "sha256": "fbc4e14366f22730be01b3c0e2f2a300ca3775458d1302bd8ada6b1fc564158c",
+      "source_record": "P63",
+      "review": "12 December lead research brief and template review"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 36527,
+      "sha256": "48f42e979a8932df75c4e75eac614ab6534999da3be52f326bf73bf287de5744",
+      "source_record": "P63",
+      "review": "12 December lead research brief and template review"
+    },
+    {
+      "source": "Documents/Templates/Onboarding Template.docx",
+      "bytes": 9890,
+      "sha256": "4a6b356bb2098ff53f3f93a3d769d4b24199e25c25951dba8ec82785a54f71eb",
+      "source_record": "P63",
+      "review": "Original-only reference in the Agency Database"
+    },
+    {
+      "source": "Documents/Templates/Copy of Competitor research sheet.xlsx",
+      "bytes": 9761,
+      "sha256": "a300f1d2294c3c9292d5adc94af59f8f16ea53458222db95782e17f23df11963",
+      "source_record": "P63",
+      "review": "Original-only reference in the Agency Database"
     }
   ],
   "chat_sources": [
@@ -2641,6 +2687,12 @@
       "url": "codex://threads/01a25b8f-4de4-7e91-afc2-bcad38bb7ed9",
       "source_record": "P62",
       "checked_date": "2026-12-11"
+    },
+    {
+      "source": "Kretiv lead research automation request",
+      "url": "codex://threads/01a266d6-3918-7ef0-bbbd-c1d025465417",
+      "source_record": "P63",
+      "checked_date": "2026-12-12"
     }
   ],
   "baseline_review_date": "2026-11-30",

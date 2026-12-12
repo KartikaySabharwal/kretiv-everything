@@ -232,3 +232,10 @@ The [Kretiv Writing folder](../kretiv-writing/) includes its entry point, Codex 
 ## 11 December Kiyo public copy guidance
 
 The [voice reference](../kretiv-writing/references/website-voice.md) and [agency skill context](../kretiv/references/project-context.md) record the founder-copy correction. The [personality guide](../Kiyo-Personality-Guide.md) remains the reference for fictional character voice and behavior. [Originating decision](project-source-register.md#p62-kiyo-in-public-writing)
+
+## 12 December incoming template review
+
+- `Documents/Templates/Onboarding Template.docx` is an Instagram intake questionnaire draft with an account-access section. It is a reference at the original location. Review that section and use role-based account access if the questionnaire is adapted for Kretiv.
+- `Documents/Templates/Copy of Competitor research sheet.xlsx` is a blank workbook covering content and competitor research. It is a reference at the original location while origin and adoption are unconfirmed.
+
+Original file fingerprints are in the source manifest. [Review scope](project-source-register.md#p63-lead-research-automation-brief-and-incoming-templates)
