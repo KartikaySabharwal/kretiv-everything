@@ -353,3 +353,7 @@ Updated the agency context and writing voice reference before syncing the clarif
 ### 12 December 2026 · Lead research brief and template review
 
 Recorded the requested lead research workflow and its in-progress status after reviewing the project chat and both screenshots. Reviewed two incoming templates and recorded their status and original fingerprints. The maintained and installed skills, reusable Client Pack and design assets still match the previous editions. The private site and app source heads are unchanged. ChatGPT project message history could not be checked in this run. [Source and scope](project-source-register.md#p63-lead-research-automation-brief-and-incoming-templates)
+
+### 13 December 2026 · Lead workflow publication review
+
+Reconciled the local Gemini pilot summary with the current published schedule, source configuration and reported run results. Preserved the earlier reports and original workflow exports. Checked the current project, installed and combined skill copies and verified the private document and design repository heads. No ChatGPT chats were returned with Kretiv Backend project membership. The combined repository answered an anonymous Git request, so the reviewed update was kept in the local checkout. [Source and scope](project-source-register.md#p64-daily-leads-publication-and-source-coverage)

@@ -239,3 +239,7 @@ The [voice reference](../kretiv-writing/references/website-voice.md) and [agency
 - `Documents/Templates/Copy of Competitor research sheet.xlsx` is a blank workbook covering content and competitor research. It is a reference at the original location while origin and adoption are unconfirmed.
 
 Original file fingerprints are in the source manifest. [Review scope](project-source-register.md#p63-lead-research-automation-brief-and-incoming-templates)
+
+## 13 December lead workflow source versions
+
+The editable operating record is `knowledge-base/lead-generation-automation-2026-12-12.md` in the local Agency Database workspace. `outputs/kretiv-daily-leads/` contains its setup notes and two import exports. The Daily Leads export and setup notes describe the earlier SerpApi configuration. Use the published workflow to check the current configuration. The source manifest records these local fingerprints. [Current workflow status](project-source-register.md#p64-daily-leads-publication-and-source-coverage)

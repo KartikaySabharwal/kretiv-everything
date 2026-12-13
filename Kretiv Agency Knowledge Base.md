@@ -125,6 +125,6 @@ Dashboard 48 adds Shared browser to the Kretiv menu. It shows Waiting for a brow
 
 ## 12 December lead research brief
 
-The user requested an n8n workflow for morning lead research, targeting 100–200 leads daily and delivering a ten-column Google Sheet. The sample describes one India research filter. The originating chat is still in progress. [Requirements and status](knowledge-base/project-source-register.md#p63-lead-research-automation-brief-and-incoming-templates)
+The user requested an n8n workflow for morning lead research, targeting 100–200 leads daily and delivering a ten-column Google Sheet. The sample describes one India research filter. The published workflow is scheduled for 8 a.m. India time. A reported production run saved 200 sourced businesses. Direct decision-maker contact coverage remains limited. [Workflow status](knowledge-base/project-source-register.md#p64-daily-leads-publication-and-source-coverage) · [Original requirements](knowledge-base/project-source-register.md#p63-lead-research-automation-brief-and-incoming-templates)
 
 Two incoming files in the Agency Database Templates folder were reviewed as local references. The Instagram onboarding questionnaire needs its account-access section revised before client use. The competitor workbook's origin and adoption are unconfirmed. [Template review](knowledge-base/asset-version-index.md#12-december-incoming-template-review)

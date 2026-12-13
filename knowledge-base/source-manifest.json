@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-12",
+  "review_date": "2026-12-13",
   "timezone": "Asia/Calcutta",
   "entries": [
     {
@@ -2552,6 +2552,66 @@
       "sha256": "a300f1d2294c3c9292d5adc94af59f8f16ea53458222db95782e17f23df11963",
       "source_record": "P63",
       "review": "Original-only reference in the Agency Database"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 15006,
+      "sha256": "a75d7e4160db3f89d066f8ce9c3a12bdb6a91d3f2b3e35f209bee24da760b9b4",
+      "source_record": "P64",
+      "review": "13 December lead workflow publication review"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 81250,
+      "sha256": "394ddfe7b2ab57526a6c482d06e25b7b704f3f381bb2ec48bc592c29019d5624",
+      "source_record": "P64",
+      "review": "13 December lead workflow publication review"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 33525,
+      "sha256": "14d3b56116b92666acbdd8aff6a5412d3a12087ebc4bf2f0bb7eab225c2a50eb",
+      "source_record": "P64",
+      "review": "13 December lead workflow publication review"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 37185,
+      "sha256": "ce73506278e582520f3af5c5c835386ef654ec1c3835c79078eaf26f8482525a",
+      "source_record": "P64",
+      "review": "13 December lead workflow publication review"
+    },
+    {
+      "source": "knowledge-base/lead-generation-automation-2026-12-12.md",
+      "bytes": 7832,
+      "sha256": "3240ce36a77f7c67680ede5486a65e2f3056ae2264ae4a8918ab30fbf59bd8e2",
+      "source_record": "P64",
+      "review": "Original-only workflow source"
+    },
+    {
+      "source": "outputs/kretiv-daily-leads/README.md",
+      "bytes": 4792,
+      "sha256": "d260793b7478cd49a2abb77d81a104c458c17c5faecd36803f3acb59f89d5d55",
+      "source_record": "P64",
+      "review": "Original-only workflow source"
+    },
+    {
+      "source": "outputs/kretiv-daily-leads/Kretiv Daily Leads.n8n.json",
+      "bytes": 82105,
+      "sha256": "21bedf42268f7bde2423931e89c662d13a0eac51daf00f5fe7de342d6fe6eced",
+      "source_record": "P64",
+      "review": "Original-only workflow source"
+    },
+    {
+      "source": "outputs/kretiv-daily-leads/Kretiv Contact Verification.n8n.json",
+      "bytes": 14740,
+      "sha256": "26451fcac8d49acb03b0a2b2f9d7c9649a46686cc478f75345e36def9ccee5b8",
+      "source_record": "P64",
+      "review": "Original-only workflow source"
     }
   ],
   "chat_sources": [
@@ -2693,6 +2753,12 @@
       "url": "codex://threads/01a266d6-3918-7ef0-bbbd-c1d025465417",
       "source_record": "P63",
       "checked_date": "2026-12-12"
+    },
+    {
+      "source": "Build Kretiv lead automation completion",
+      "url": "codex://threads/01a266d6-3918-7ef0-bbbd-c1d025465417",
+      "source_record": "P64",
+      "checked_date": "2026-12-13"
     }
   ],
   "baseline_review_date": "2026-11-30",
