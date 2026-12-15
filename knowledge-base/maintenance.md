@@ -357,3 +357,7 @@ Recorded the requested lead research workflow and its in-progress status after r
 ### 13 December 2026 · Lead workflow publication review
 
 Reconciled the local Gemini pilot summary with the current published schedule, source configuration and reported run results. Preserved the earlier reports and original workflow exports. Checked the current project, installed and combined skill copies and verified the private document and design repository heads. No ChatGPT chats were returned with Kretiv Backend project membership. The combined repository answered an anonymous Git request, so the reviewed update was kept in the local checkout. [Source and scope](project-source-register.md#p64-daily-leads-publication-and-source-coverage)
+
+### 16 December 2026 · Prospect discovery calls
+
+Recorded the reusable 30-minute discovery guide from the related leads project and synced its agency-skill reference and knowledge bundle. Reviewed the originating user request, the call-map text and the recorded board handoff. Available ChatGPT history showed no Kretiv Backend project chats. [Source and scope](project-source-register.md#p65-prospect-discovery-call-guide)

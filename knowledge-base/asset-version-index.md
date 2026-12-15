@@ -243,3 +243,7 @@ Original file fingerprints are in the source manifest. [Review scope](project-so
 ## 13 December lead workflow source versions
 
 The editable operating record is `knowledge-base/lead-generation-automation-2026-12-12.md` in the local Agency Database workspace. `outputs/kretiv-daily-leads/` contains its setup notes and two import exports. The Daily Leads export and setup notes describe the earlier SerpApi configuration. Use the published workflow to check the current configuration. The source manifest records these local fingerprints. [Current workflow status](project-source-register.md#p64-daily-leads-publication-and-source-coverage)
+
+## 16 December prospect discovery assets
+
+The Kretiv Prospect Discovery Funnel and its editable script are in Miro on the Kretiv Client Market board. The agency playbook carries the reusable call sequence and decision points. [Source and scope](project-source-register.md#p65-prospect-discovery-call-guide)

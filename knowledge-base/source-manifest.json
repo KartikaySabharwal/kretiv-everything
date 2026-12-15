@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-13",
+  "review_date": "2026-12-16",
   "timezone": "Asia/Calcutta",
   "entries": [
     {
@@ -2612,6 +2612,46 @@
       "sha256": "26451fcac8d49acb03b0a2b2f9d7c9649a46686cc478f75345e36def9ccee5b8",
       "source_record": "P64",
       "review": "Original-only workflow source"
+    },
+    {
+      "source": "kretiv/references/agency-playbook.md",
+      "project_snapshot": "kretiv/references/agency-playbook.md",
+      "bytes": 8707,
+      "sha256": "ccfdf4fef9c1f68dc395f6060d93c109a679c1df068b96408000428bea45bbd2",
+      "source_record": "P65",
+      "review": "16 December prospect discovery guide"
+    },
+    {
+      "source": "Kretiv Agency Knowledge Base.md",
+      "project_snapshot": "Kretiv Agency Knowledge Base.md",
+      "bytes": 15383,
+      "sha256": "08cbe23443904f753140af1515913a1543629fb223a1e08cee82bc368c6679e3",
+      "source_record": "P65",
+      "review": "16 December prospect discovery guide"
+    },
+    {
+      "source": "knowledge-base/project-source-register.md",
+      "project_snapshot": "knowledge-base/project-source-register.md",
+      "bytes": 82188,
+      "sha256": "6449a9e089ac5998daab16b4920fb5ce586c29e23712759457c546c75d7ce5a5",
+      "source_record": "P65",
+      "review": "16 December prospect discovery guide"
+    },
+    {
+      "source": "knowledge-base/asset-version-index.md",
+      "project_snapshot": "knowledge-base/asset-version-index.md",
+      "bytes": 33837,
+      "sha256": "e5ef4d1f94037625cc68d16dc6cc14d6dba4cb877e8ad579253f583c81dee4d2",
+      "source_record": "P65",
+      "review": "16 December prospect discovery guide"
+    },
+    {
+      "source": "knowledge-base/maintenance.md",
+      "project_snapshot": "knowledge-base/maintenance.md",
+      "bytes": 37615,
+      "sha256": "bbc90a54975b82d1288504b42ffec57f5e460f60501a87f40cfa07596b810b69",
+      "source_record": "P65",
+      "review": "16 December prospect discovery guide"
     }
   ],
   "chat_sources": [
@@ -2759,6 +2799,11 @@
       "url": "codex://threads/01a266d6-3918-7ef0-bbbd-c1d025465417",
       "source_record": "P64",
       "checked_date": "2026-12-13"
+    },
+    {
+      "source": "Create client meeting funnel · Kretiv Leads Research",
+      "source_record": "P65",
+      "checked_date": "2026-12-16"
     }
   ],
   "baseline_review_date": "2026-11-30",

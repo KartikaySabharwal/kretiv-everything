@@ -31,6 +31,12 @@ For ongoing social/content work, kickoff follows completed onboarding and the ag
 
 ## Sales and outreach
 
+### Prospect discovery calls
+
+Use the 30-minute call guide when a prospect needs help defining the work. Agree what the buyer wants to decide, then ask what should change in the next 90 days. Establish the audience, action, success measure and current baseline. Review the channels, examples and footage they can share. Confirm usage rights, budget range, deadline, approver and review cadence. Summarize the goal and bottleneck, then suggest one starting deliverable under the relevant offer.
+
+Close with one clear next step. Book a scope review with the approver when the prospect is ready. Assign an owner and date when an input is missing. Agree when to reconnect if timing is the issue, or close the conversation if the work falls outside Kretiv's scope. Record who owes each follow-up and by when.
+
 For a short capability overview, use separate process copy for agencies and for businesses and entrepreneurs. Keep each step to a short line. For agencies, cover brief, client style, behind-the-scenes production, review and handoff under the agency’s name. For businesses and entrepreneurs, cover goals, plan, script and production, review and delivery.
 
 When asked for suggestions or drafts, identify one buyer need, the relevant offer and what Kretiv can deliver from available material. Use dated evidence and record unknown budget, vendor eligibility, timing and intent. Keep research ranking separate from buyer-confirmed readiness. Use Kretiv's own work and clearly labeled original concepts in an approved sample set. Obtain explicit authorization before contacting a prospect, importing records or making an agency commitment.
